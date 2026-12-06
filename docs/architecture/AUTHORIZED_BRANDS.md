@@ -1,0 +1,21 @@
+---
+source_file: "src/data/storeProfile.ts"
+type: "code"
+community: "Community 0"
+location: "L74"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_0
+---
+
+# AUTHORIZED_BRANDS
+
+## Connections
+- [[categoryindex.astro]] - `imports` [EXTRACTED]
+- [[about.astro]] - `imports` [EXTRACTED]
+- [[pagesindex.astro]] - `imports` [EXTRACTED]
+- [[productsindex.astro]] - `imports` [EXTRACTED]
+- [[storeProfile.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_0

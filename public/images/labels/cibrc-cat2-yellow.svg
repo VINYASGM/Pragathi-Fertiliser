@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="CIB and RC Category II Yellow Specimen Label Placeholder">
+  <rect width="360" height="220" rx="14" fill="#FAF8F4" stroke="#C5BEB0" stroke-width="2"/>
+  <rect x="14" y="14" width="332" height="28" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="180" y="33" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#92400E">SPECIMEN LABEL PLACEHOLDER · CIB&amp;RC CAT II</text>
+  <g transform="translate(72, 115) rotate(45)">
+    <rect x="-36" y="-36" width="72" height="72" fill="#FFFFFF" stroke="#1C231F" stroke-width="3"/>
+    <polygon points="-34,-34 34,34 -34,34" fill="#FACC15"/>
+  </g>
+  <text x="72" y="109" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#1C231F">POISON</text>
+  <text x="72" y="127" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#1C231F">ವಿಷ</text>
+  <rect x="136" y="54" width="208" height="146" rx="8" fill="#FFFFFF" stroke="#D8D2C5" stroke-width="1.5"/>
+  <text x="148" y="76" font-family="sans-serif" font-size="11" font-weight="700" fill="#1C231F">Highly Toxic · Read Leaflet</text>
+  <text x="148" y="96" font-family="sans-serif" font-size="10" fill="#434B46">• Check CIB&amp;RC Reg. No. on pack</text>
+  <text x="148" y="114" font-family="sans-serif" font-size="10" fill="#434B46">• Observe Pre-Harvest Interval (PHI)</text>
+  <text x="148" y="132" font-family="sans-serif" font-size="10" fill="#434B46">• Antidote &amp; PPE mandatory</text>
+  <text x="148" y="150" font-family="sans-serif" font-size="10" fill="#B5471E">• Keep away from bees/silkworms</text>
+  <text x="148" y="182" font-family="sans-serif" font-size="9" fill="#7A7366">Illustrative compliance guide — verify physical bottle</text>
+</svg>

@@ -1,82 +1,44 @@
-# ToDo / Roadmap: Workspace Safety Guardrails, Memory Substrate & Behavioral Skills
+# ToDo / Roadmap: Pragathi Fertiliser Offline-First Store Platform
 
-## Phase 1: Planning & Documentation [COMPLETED]
-- [x] Create Product Requirements Document (`PRD.md`)
-- [x] Create Technical Requirements Document (`TRD.md`)
-- [x] Create System Architecture Document (`Architecture.md`)
-- [x] Create Roadmap / ToDo list (`ToDo.md`)
-- [x] Initialize Project State (`State.md`)
-- [x] Document Context & Runtime Metadata (`context.md`)
+## Phase 0: Workspace Guardrails, Memory Substrate & Review Gates [COMPLETED]
+- [x] Antigravity lifecycle hooks (`branch-guard.js`, `shell-sandbox.js`, `lint-enforcer.js`, `knowledge-injector.js`, `open-pr-on-goal.js`)
+- [x] Memory substrate (`docs/adr/` ADR-0001 to ADR-0006, `.antigravity/graph.json`, `docs/architecture/`)
+- [x] Behavioral skills suite (`.agents/skills/`) & CodeRabbit review gate (`.coderabbit.yaml`)
+- [x] Automated guardrail test suite (`tests/test-hooks.js` — 52/52 passing)
 
-## Phase 2: Configuration & Directory Setup [COMPLETED]
-- [x] Create `.antigravity/` directory and `.antigravity/scripts/` directory
-- [x] Create `.antigravity/hooks.json` specifying `lint-enforcer`, `branch-guard`, and `shell-sandbox`
-- [x] Establish fallback / compatibility mirror in `.agents/hooks.json`
+## Phase 1: Reconciled Product, Domain & Technical Planning [COMPLETED]
+- [x] Reconcile specification to strictly offline-first, zero-e-commerce retail discovery, agronomic education & store-visit platform
+- [x] Lock 3-division / 18-subcategory taxonomy, 14-attribute PDP + 2025–2026 Indian statutory gates (CIB&RC, FCO, Seeds Act, 10 Karnataka zones)
+- [x] Lock 7 verified offline-capable calculators, 4-state manual-freshness stock model (24h TTL), 13 priority screens + `/admin/stock`, and 14-pillar outdoor daylight design system
+- [x] Select tech stack: Astro 5 (SSR/SSG) + TypeScript + Preact Islands + Tailwind CSS + SQLite + Service Worker PWA
+- [x] Update `PRD.md`, `TRD.md`, `Architecture.md`, `ToDo.md`, `State.md`, and `context.md`
 
-## Phase 3: Hook Handlers Implementation [COMPLETED]
-- [x] Implement `.antigravity/scripts/branch-guard.js`
-- [x] Implement `.antigravity/scripts/shell-sandbox.js`
-- [x] Implement `.antigravity/scripts/lint-enforcer.js`
+## Phase 2: Branching, ADR-0007, Contracts & Task Breakdown [COMPLETED]
+- [x] Switch off protected `main` onto `feature/offline-store-platform`
+- [x] Record `ADR-0007` in `docs/adr/0007-astro-preact-sqlite-pwa-architecture.md` and update `docs/adr/README.md`
+- [x] Generate atomic `prd.json` task breakdown via `to-prd`
+- [x] Define contract-first TypeScript interfaces in `src/contracts/` (`design-an-interface`)
 
-## Phase 4: Verification & Automated Testing [COMPLETED]
-- [x] Execute automated mock input tests for all hooks (`tests/test-hooks.js`)
-- [x] 19 / 19 unit tests passing
+## Phase 3: Project Scaffold & TDD Core Engines (Zero-E-Commerce) [COMPLETED]
+- [x] Initialize Astro 5 + Preact + Tailwind + TypeScript + `better-sqlite3` project & verify build
+- [x] Write failing TDD tests for Compliance Gate & 24h Stock Staleness → implement `src/core/compliance.ts` & `src/core/stockFreshness.ts` (5/5 passing)
+- [x] Write failing TDD tests for all 7 Calculators → implement `src/core/calculators/*` (9/9 passing)
+- [x] Write failing TDD tests for 4-Layer Bilingual + Kanglish Search Engine → implement `src/core/search.ts` (3/3 passing)
 
-## Phase 5: Memory Substrate: Graphify + Obsidian [COMPLETED]
-- [x] Initialize `docs/adr/` directory with Obsidian vault configuration (`.obsidian/app.json`)
-- [x] Create ADR Index (`docs/adr/README.md`) and standard template
-- [x] Record `ADR-0001: Establish Memory Substrate with Graphify + Obsidian`
-- [x] Record `ADR-0002: Antigravity Lifecycle Safety & Quality Guardrails`
-- [x] Record `ADR-0003: Architecture Decision Records Standards & Invariants`
-- [x] Implement `scripts/graphify-cli.js` bridge and register `package.json` bin
-- [x] Execute `npx graphify --output .antigravity/graph.json --obsidian docs/architecture`
-- [x] Verify `.antigravity/graph.json` contains AST nodes and edges
-- [x] Verify `docs/architecture/` contains Obsidian markdown notes and `graph.canvas`
+## Phase 4: Bilingual Data Catalog, 14-Pillar Design System & All 13+1 Screens [COMPLETED]
+- [x] Populate bilingual (`EN` + `KN` + Kanglish) datasets in `src/data/` across all 18 subcategories, 10 Karnataka zones, priority crops & stages, symptom cards, brands & licences
+- [x] Build 14-pillar outdoor daylight design system (`#FAF8F4`, `#1F5137`, `#B5471E`, `#C47D12`, `#126E3C`), 56 px sticky top bar, and 4-tab mobile thumb-zone navigation
+- [x] Implement all 13 farmer screens (`/`, `/products`, `/products/[category]`, `/products/[category]/[slug]`, `/crops`, `/crops/[crop]`, `/problems`, `/calculators/[tool]`, `/calculators/results`, `/stock-check`, `/visit-contact`, `/about`)
+- [x] Implement protected Staff Stock Update Portal (`/admin/stock` + `/api/stock`) backed by SQLite (`data/store.db`)
+- [x] Implement Service Worker PWA (`public/sw.js`), Web Manifest, Static Map Facade (`<35 KB`), and SVG product illustrations
 
-## Phase 6: Antigravity Knowledge Injection & Anti-Hallucination Planning [COMPLETED]
-- [x] Create `.antigravity/settings.json` mounting `docs/` and `.antigravity/graph.json`
-- [x] Create `.agents/settings.json` mirror for standard discovery
-- [x] Implement `.agents/rules/knowledge-substrate.md` and root `GEMINI.md`
-- [x] Implement `.antigravity/scripts/knowledge-injector.js` PreInvocation hook
-- [x] Register `knowledge-injector` in `.antigravity/hooks.json` and `.agents/hooks.json`
-- [x] Mount Knowledge Item in `<appDataDir>\knowledge\pragathi-fertiliser-codebase-topology\metadata.json`
-- [x] Record `ADR-0004: Antigravity Knowledge Injection & Anti-Hallucination Policy`
+## Phase 5: Verification, Bundle Budget & Graphify Refresh [COMPLETED]
+- [x] Run full automated test suite (52/52 hook tests + 21/21 unit/compliance/calculator/search/catalog tests passing)
+- [x] Run `tsc --noEmit` (0 errors) and `astro build` (client JS ~20 KB gzipped on Home, ~48 KB gzipped on Calculators — well under `<80 KB` budget)
+- [x] Verify all 22 live HTTP routes (`200 OK`, zero cart/checkout strings, `/api/stock` 401/200 auth verified)
+- [x] Refresh Graphify AST topology (`npm run graphify -- --output .antigravity/graph.json --obsidian docs/architecture`)
 
-## Phase 7: Comprehensive Behavioral Skills Suite [COMPLETED]
-- [x] Install `.agents/skills/to-prd/SKILL.md` (Requirements -> `prd.json`)
-- [x] Install `.agents/skills/design-an-interface/SKILL.md` (Contract-first interfaces)
-- [x] Install `.agents/skills/tdd/SKILL.md` (Red-Green-Refactor enforcement)
-- [x] Install `.agents/skills/git-guardrails/SKILL.md` (Conventional Commits & Ephemeral Branches)
-- [x] Install `.agents/skills/think-first/SKILL.md` (Rule 1: Think Before Coding)
-- [x] Install `.agents/skills/simplify/SKILL.md` (Rule 2: Simplicity First & De-bloating)
-- [x] Install `.agents/skills/surgical-edits/SKILL.md` (Rule 3: Surgical Changes & Zero Collateral Damage)
-- [x] Install `.agents/skills/goal-driven-dev/SKILL.md` (Rule 4: Goal-Driven Execution & Verification Loops)
-- [x] Record `ADR-0005: Comprehensive Behavioral Skills Suite` in `docs/adr/`
-
-## Phase 8: CodeRabbit Integration & Automated Review Gates [COMPLETED]
-- [x] Initialize Git repository baseline on `main` branch with `.gitignore`
-- [x] Author `.coderabbit.yaml` auditing for cyclomatic complexity (> 10), security, and logic bugs
-- [x] Create `.github/workflows/coderabbit.yml` GitHub Actions automated audit workflow
-- [x] Implement `.antigravity/scripts/open-pr-on-goal.js` auto-PR creator on `Stop` event
-- [x] Implement `.antigravity/scripts/parse-coderabbit-review.js` review-to-`prd.json` parser
-- [x] Install `.agents/skills/coderabbit-remediate/SKILL.md` autonomous remediation runbook
-- [x] Register `goal-pr-creator` in `hooks.json` and configure `reviewGate` in `settings.json`
-- [x] Record `ADR-0006: CodeRabbit Review Gates, Automated PR Dispatch & Autonomous Remediation Pass`
-- [x] Expand automated test suite to 28 / 28 passing tests
-- [x] Refresh codebase topology via Graphify (144 AST nodes, 165 edges, 13 communities)
-- [x] Update all governance documents (`PRD.md`, `TRD.md`, `Architecture.md`, `State.md`, `context.md`, `walkthrough.md`)
-
-## Phase 9: Security, Logic & Complexity Remediation [COMPLETED]
-- [x] Harden `branch-guard.js` against global git flags (`-C`, `--no-pager`), force refspecs (`+main`), and quoted command splitting, and reduce cyclomatic complexity <= 10
-- [x] Harden `shell-sandbox.js` against ReDoS backtracking, attached/split deletion flags (`rmdir /s/q`, `rm -f -r /`), PowerShell `irm | iex`, and arbitrary `\temp\` path spoofing
-- [x] Eliminate shell command injection in `lint-enforcer.js` (`execFileSync`), prune deleted tracked files, and add `write_file`/`edit_file` support in `hooks.json`
-- [x] Fix `open-pr-on-goal.js` stdout JSON corruption (`console.error` on stderr), replace `execSync` interpolation with `execFileSync`, and enforce full protected-branch checks
-- [x] Fix `parse-coderabbit-review.js` shell injection (`execFileSync`), `REMEDIATION-XXX` ID collisions, `reviews` array parsing, and `[WARNING]`/`[SUGGESTION]` severity preservation
-- [x] Fix `scripts/graphify-cli.js` `--out <cwd>` extraction target and flag validation
-- [x] Expand test suite (`tests/test-hooks.js`) to 43 / 43 passing and refresh `.antigravity/graph.json` & `docs/architecture/`
-
-## Phase 10: Sensitive & Unwanted File Exclusion Guardrails [COMPLETED]
-- [x] Expand `.gitignore` to exclude `.env`/secrets, keys, local caches, scratch tests (`tests/temp/`, `tests/test-prd.json`, `*.local.test.*`), `prd.json`, temp artifacts, and Obsidian workspace state
-- [x] Update `branch-guard.js` and `open-pr-on-goal.js` to block staging (`git add`/`git add -f`), committing, and pushing sensitive or ignored files (with `git rm --cached` guidance)
-- [x] Update `.agents/skills/git-guardrails/SKILL.md` with sensitive-file and no-force-staging rules
-- [x] Expand automated test suite to 52 / 52 passing (including Linux/POSIX vs Windows path isolation) and refresh Graphify topology (174 nodes, 237 edges, 13 communities)
+## Next / Field Validation Backlog
+- [ ] Replace placeholder store address, phone/WhatsApp, GPS coordinates, Plus Code, and district licence numbers in `src/data/storeProfile.ts` with final verified shop records
+- [ ] Replace SVG product/store placeholders with genuine daylight WebP storefront & pack photographs
+- [ ] Conduct 12–15 moderated Kannada outdoor daylight usability sessions near Mandya APMC / RSK on ₹8,000-tier Android handsets

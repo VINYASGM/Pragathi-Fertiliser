@@ -1,0 +1,17 @@
+{
+  "name": "Pragathi Fertiliser — ಪ್ರಗತಿ ಫರ್ಟಿಲೈಸರ್",
+  "short_name": "Pragathi Agri",
+  "description": "Bilingual (Kannada & English) offline-first agricultural input discovery, verified calculators, and store stock availability.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#1F5137",
+  "lang": "kn-IN",
+  "icons": [
+    {
+      "src": "/images/products/seed-pack.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

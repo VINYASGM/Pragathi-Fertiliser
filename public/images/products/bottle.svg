@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Crop Protection Bottle">
+  <rect width="240" height="240" rx="16" fill="#F2EFE9"/>
+  <rect x="98" y="32" width="44" height="22" rx="4" fill="#B5471E"/>
+  <path d="M96 54 L144 54 L162 86 L162 200 C162 208 156 214 148 214 L92 214 C84 214 78 208 78 200 L78 86 Z" fill="#FFFFFF" stroke="#1C231F" stroke-width="4"/>
+  <rect x="86" y="102" width="68" height="72" rx="6" fill="#FDF3E3" stroke="#C47D12" stroke-width="2"/>
+  <text x="120" y="134" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1C231F">CIB&amp;RC</text>
+  <text x="120" y="156" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#B5471E">LIQUID</text>
+</svg>

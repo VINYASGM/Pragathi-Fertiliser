@@ -1,25 +1,40 @@
 ---
 type: community
-cohesion: 0.31
-members: 10
+cohesion: 0.08
+members: 25
 ---
 
 # Community 7
 
-**Cohesion:** 0.31 - loosely connected
-**Members:** 10 nodes
+**Cohesion:** 0.08 - loosely connected
+**Members:** 25 nodes
 
 ## Members
-- [[checkGhCli()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[dispatchPr()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[main()_3]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[path_3]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[{ execFileSync }]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[$schema_1]] - code - .antigravity/settings.json
+- [[.antigravitysettings.json]] - code - .antigravity/settings.json
+- [[autoRemediation_1]] - code - .antigravity/settings.json
+- [[automatedReviewEngine_1]] - code - .antigravity/settings.json
+- [[automatedReviewer_1]] - code - .antigravity/settings.json
+- [[baseBranch_1]] - code - .antigravity/settings.json
+- [[configPath_1]] - code - .antigravity/settings.json
+- [[disallowHallucinatedDependencies_1]] - code - .antigravity/settings.json
+- [[enabled_1]] - code - .antigravity/settings.json
+- [[enforceSurgicalEdits_1]] - code - .antigravity/settings.json
+- [[enforceTdd_1]] - code - .antigravity/settings.json
+- [[goalPolicy_1]] - code - .antigravity/settings.json
+- [[instructions_3]] - code - .antigravity/settings.json
+- [[instructions_2]] - code - .antigravity/settings.json
+- [[knowledgeSources_1]] - code - .antigravity/settings.json
+- [[name_1]] - code - .antigravity/settings.json
+- [[openPrOnExhaustion_1]] - code - .antigravity/settings.json
+- [[parserScript_1]] - code - .antigravity/settings.json
+- [[planningPolicy_1]] - code - .antigravity/settings.json
+- [[primaryContextSource_1]] - code - .antigravity/settings.json
+- [[requireGraphTopologyQuery_1]] - code - .antigravity/settings.json
+- [[reviewGate_1]] - code - .antigravity/settings.json
+- [[secondaryContextSource_1]] - code - .antigravity/settings.json
+- [[taskPrefix_1]] - code - .antigravity/settings.json
+- [[version_1]] - code - .antigravity/settings.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +42,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_7
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[open-pr-on-goal.js]] - degree 12, connects to 1 community
-- [[main()_3]] - degree 6, connects to 1 community

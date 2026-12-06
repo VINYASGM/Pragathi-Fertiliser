@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getLocaleFromCookieOrUrl, t } from '../../core/i18n';
+import { CROPS } from '../../data/crops';
+import { PRODUCTS } from '../../data/products';
+import { KARNATAKA_ZONES } from '../../data/zones';
+import { filterCompliantProducts } from '../../core/compliance';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const seasonFilter = Astro.url.searchParams.get('season') ?? 'ALL';
+const groupFilter = Astro.url.searchParams.get('group') ?? 'ALL';
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+
+const filteredCrops = CROPS.filter((c) => {
+  if (seasonFilter !== 'ALL' && !c.seasons.includes(seasonFilter as typeof c.seasons[number])) return false;
+  if (groupFilter !== 'ALL' && c.group !== groupFilter) return false;
+  return true;
+});
+---
+<BaseLayout title={locale === 'kn' ? 'ಬೆಳೆಗಳ ಪ್ರಕಾರ ಹುಡುಕಿ' : 'Shop by Crop'} locale={locale} activeTab="crops">
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-8">
+    <div class="space-y-3">
+      <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+        <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+        <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ಬೆಳೆಗಳು' : 'Shop by Crop'}</span>
+      </nav>
+      <h1 class="text-[26px] lg:text-[34px] font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ಕರ್ನಾಟಕದ ಬೆಳೆಗಳ ಪ್ರಕಾರ ಕೃಷಿ ಮಾರ್ಗದರ್ಶಿ' : 'Shop by Karnataka Crop & Growth Stage'}
+      </h1>
+
+      <!-- Seasonal & Group Filter Pills -->
+      <div class="flex flex-wrap gap-2">
+        {[
+          { k: 'ALL', s: 'ALL', en: 'All Crops', kn: 'ಎಲ್ಲಾ ಬೆಳೆಗಳು' },
+          { k: 'MUNGARU', s: 'MUNGARU', en: 'Mungaru (Kharif)', kn: 'ಮುಂಗಾರು (ಖಾರಿಫ್)' },
+          { k: 'HINGARU', s: 'HINGARU', en: 'Hingaru (Rabi)', kn: 'ಹಿಂಗಾರು (ರಬಿ)' },
+          { k: 'PERENNIAL', s: 'PERENNIAL', en: 'Plantations', kn: 'ತೋಟದ ಬೆಳೆಗಳು' },
+        ].map((pill) => (
+          <a
+            href={`/crops?season=${pill.s}&lang=${locale}`}
+            class:list={[
+              'min-h-[44px] px-4 py-2 rounded-full border text-sm font-semibold inline-flex items-center',
+              seasonFilter === pill.s ? 'bg-[#B5471E] text-white border-[#B5471E]' : 'bg-white border-[#D8D2C5] text-[#1C231F]',
+            ]}
+          >
+            {locale === 'kn' ? pill.kn : pill.en}
+          </a>
+        ))}
+        <a
+          href={`/crops?group=vegetables_fruits&lang=${locale}`}
+          class:list={[
+            'min-h-[44px] px-4 py-2 rounded-full border text-sm font-semibold inline-flex items-center',
+            groupFilter === 'vegetables_fruits' ? 'bg-[#1F5137] text-white border-[#1F5137]' : 'bg-white border-[#D8D2C5] text-[#1C231F]',
+          ]}
+        >
+          {locale === 'kn' ? 'ತರಕಾರಿ ಮತ್ತು ಹಣ್ಣು' : 'Vegetables & Fruits'}
+        </a>
+      </div>
+    </div>
+
+    <!-- Crop Directory Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {filteredCrops.map((crop) => {
+        const mappedCount = compliantProducts.filter((p) => p.recommendedCropIds.includes(crop.id)).length;
+        return (
+          <a href={`/crops/${crop.slug}?lang=${locale}`} class="bg-white border border-[#D8D2C5] rounded-xl p-5 hover:border-[#B5471E] flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="text-lg font-semibold text-[#1C231F]">{t(crop.name, locale)}</h2>
+                <span class="px-2.5 py-0.5 rounded-full bg-[#FDF3E3] text-[#78350F] text-xs font-semibold tabular-nums">
+                  {mappedCount} {locale === 'kn' ? 'ಉತ್ಪನ್ನ' : 'inputs'}
+                </span>
+              </div>
+              <p class="text-xs text-[#434B46] mt-1">
+                <strong>{locale === 'kn' ? 'ತಳಿಗಳು:' : 'Varieties:'}</strong> {crop.popularVarieties.slice(0, 3).join(', ')}
+              </p>
+              <p class="text-xs text-[#1C231F] mt-2 line-clamp-2">{t(crop.seasonalConsiderations, locale)}</p>
+            </div>
+            <div class="text-sm font-semibold text-[#B5471E]">
+              {locale === 'kn' ? 'ಬೆಳೆ ಹಂತ ಮತ್ತು ರೋಗ ನಿರ್ವಹಣೆ ನೋಡಿ →' : 'Open Stage Timeline & Store Inputs →'}
+            </div>
+          </a>
+        );
+      })}
+    </div>
+
+    <!-- 10 Karnataka Agro-Climatic Zones Quick Reference -->
+    <section class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-3">
+      <h2 class="text-lg font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ಕರ್ನಾಟಕದ 10 ಕೃಷಿ-ಹವಾಮಾನ ವಲಯಗಳ ಮಾರ್ಗದರ್ಶಿ' : 'Karnataka 10 Agro-Climatic Zones Guardrails'}
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+        {KARNATAKA_ZONES.map((z) => (
+          <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4] space-y-1">
+            <div class="font-semibold text-[#1F5137]">Zone {z.zoneNumber}: {t(z.name, locale)} ({z.rainfallMm})</div>
+            <div class="text-[#434B46]">{z.districts.join(', ')}</div>
+            <div class="text-[#1C231F]">{t(z.guardrails[0], locale)}</div>
+          </div>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

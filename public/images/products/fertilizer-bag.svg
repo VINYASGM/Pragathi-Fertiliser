@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Fertilizer Bag">
+  <rect width="240" height="240" rx="16" fill="#F2EFE9"/>
+  <path d="M62 46 L178 46 L190 198 C190 206 184 212 176 212 L64 212 C56 212 50 206 50 198 Z" fill="#FFFFFF" stroke="#1F5137" stroke-width="4"/>
+  <rect x="66" y="34" width="108" height="16" rx="4" fill="#1F5137"/>
+  <rect x="66" y="88" width="108" height="62" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+  <text x="120" y="116" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#14532D">NPK / FCO</text>
+  <text x="120" y="138" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#1F5137">45 / 50 kg</text>
+  <line x1="76" y1="176" x2="164" y2="176" stroke="#B5471E" stroke-width="5" stroke-linecap="round"/>
+</svg>

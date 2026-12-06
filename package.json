@@ -1,21 +1,43 @@
 {
   "name": "pragathi-fertiliser-workspace",
-  "version": "1.0.0",
-  "description": "Workspace with Memory Substrate and Antigravity Safety Guardrails",
+  "version": "3.0.0",
+  "description": "Pragathi Fertiliser — Bilingual (KN/EN) Offline-First Agricultural Input Store & Agronomic Platform",
   "main": "index.js",
   "bin": {
     "graphify": "./scripts/graphify-cli.js"
   },
   "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "typecheck": "tsc --noEmit",
     "graphify": "node ./scripts/graphify-cli.js",
-    "test": "node ./tests/test-hooks.js"
+    "test:hooks": "node ./tests/test-hooks.js",
+    "test:unit": "npx tsx --test tests/compliance-stock.test.ts tests/calculators.test.ts tests/search.test.ts tests/routes-and-budget.test.ts",
+    "test": "node ./tests/test-hooks.js && npx tsx --test tests/*.test.ts"
   },
   "keywords": [
     "antigravity",
     "graphify",
     "obsidian",
-    "guardrails"
+    "guardrails",
+    "karnataka",
+    "agritech",
+    "astro",
+    "pwa"
   ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "@astrojs/node": "^9.5.0",
+    "@astrojs/preact": "^4.1.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "astro": "^5.17.1",
+    "better-sqlite3": "^13.2.0",
+    "preact": "^10.26.4",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
 }

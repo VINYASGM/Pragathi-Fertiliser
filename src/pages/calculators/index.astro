@@ -1,0 +1,4 @@
+---
+const lang = Astro.url.searchParams.get('lang') === 'en' ? 'en' : 'kn';
+return Astro.redirect(`/calculators/fertilizer?lang=${lang}`);
+---

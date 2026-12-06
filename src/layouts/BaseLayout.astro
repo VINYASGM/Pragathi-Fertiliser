@@ -1,0 +1,246 @@
+---
+import '../styles/global.css';
+import type { Locale } from '../contracts';
+import { STORE_PROFILE, buildDirectionsUrl, buildWhatsappUrl } from '../data/storeProfile';
+import { UI_LABELS, t } from '../core/i18n';
+
+interface Props {
+  title: string;
+  description?: string;
+  locale: Locale;
+  activeTab?: 'home' | 'products' | 'crops' | 'problems' | 'calculators' | 'stock' | 'visit' | 'about';
+  hideBottomNav?: boolean;
+}
+
+const { title, description, locale, activeTab = 'home', hideBottomNav = false } = Astro.props;
+const currentUrl = Astro.url;
+const altLocale: Locale = locale === 'kn' ? 'en' : 'kn';
+const switchUrl = new URL(currentUrl);
+switchUrl.searchParams.set('lang', altLocale);
+
+const nowHour = new Date().getHours() + new Date().getMinutes() / 60;
+const isSunday = new Date().getDay() === STORE_PROFILE.closedDayIndex;
+const isOpenNow = !isSunday && nowHour >= STORE_PROFILE.openHour24 && nowHour <= STORE_PROFILE.closeHour24;
+const bottomActive =
+  activeTab === 'products'
+    ? 'products'
+    : activeTab === 'calculators'
+      ? 'calculators'
+      : activeTab === 'stock' || activeTab === 'visit'
+        ? 'stock'
+        : 'home';
+---
+<!doctype html>
+<html lang={locale === 'kn' ? 'kn' : 'en'} data-locale={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1F5137" />
+    <title>{title} | {t(STORE_PROFILE.name, locale)}</title>
+    <meta name="description" content={description ?? t(STORE_PROFILE.tagline, locale)} />
+    <link rel="manifest" href="/manifest.webmanifest" />
+  </head>
+  <body class="min-h-screen flex flex-col bg-[#FAF8F4] text-[#1C231F] pb-20 lg:pb-0">
+    <!-- Offline status banner (controlled dynamically) -->
+    <div
+      id="pg-offline-banner"
+      hidden
+      role="status"
+      aria-live="polite"
+      class="bg-[#374151] text-white text-sm px-4 py-2 text-center font-medium"
+    >
+      {locale === 'kn'
+        ? 'ಆಫ್‌ಲೈನ್ ಮೋಡ್ — ಕ್ಯಾಲ್ಕುಲೇಟರ್ ಮತ್ತು ಅಂಗಡಿ ವಿಳಾಸ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆ. ಇಂದಿನ ದಾಸ್ತಾನಿಗಾಗಿ ಕರೆ ಮಾಡಿ.'
+        : 'Offline mode — calculators, crop guides & store address work offline. Connect or call store for today’s stock.'}
+    </div>
+
+    <!-- Mobile 56 px Sticky Top Bar & Desktop 72 px Header -->
+    <header class="sticky top-0 z-40 bg-[#FFFFFF] border-b border-[#D8D2C5] shadow-xs">
+      <div class="max-w-[1200px] mx-auto px-4 lg:px-8 h-14 lg:h-[72px] flex items-center justify-between gap-3">
+        <a href={`/?lang=${locale}`} class="flex items-center gap-2.5 min-w-0">
+          <span class="w-9 h-9 rounded-lg bg-[#1F5137] text-white font-bold flex items-center justify-center shrink-0 text-sm">
+            ಪ್ರ
+          </span>
+          <div class="min-w-0">
+            <div class="font-semibold text-[#1C231F] text-[15px] lg:text-lg leading-tight truncate">
+              {locale === 'kn' ? 'ಪ್ರಗತಿ ಫರ್ಟಿಲೈಸರ್' : 'Pragathi Fertiliser'}
+            </div>
+            <div class="hidden sm:block text-xs text-[#434B46] truncate">
+              {t(STORE_PROFILE.shortAddress, locale)}
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Inline Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-5 text-[15px] font-medium">
+          <a href={`/products?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'products' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
+            {t(UI_LABELS.nav.products, locale)}
+          </a>
+          <a href={`/crops?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'crops' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
+            {t(UI_LABELS.nav.crops, locale)}
+          </a>
+          <a href={`/problems?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'problems' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
+            {t(UI_LABELS.nav.problems, locale)}
+          </a>
+          <a href={`/calculators/fertilizer?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'calculators' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
+            {t(UI_LABELS.nav.calculators, locale)}
+          </a>
+          <a href={`/stock-check?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'stock' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
+            {t(UI_LABELS.nav.stockCheck, locale)}
+          </a>
+          <a href={`/visit-contact?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'visit' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
+            {t(UI_LABELS.nav.visitContact, locale)}
+          </a>
+          <a href={`/about?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'about' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
+            {t(UI_LABELS.nav.about, locale)}
+          </a>
+        </nav>
+
+        <!-- Language Pill Toggle & One-Tap Call -->
+        <div class="flex items-center gap-2 shrink-0">
+          <a
+            href={switchUrl.pathname + switchUrl.search}
+            onclick={`document.cookie='pg_locale=${altLocale};path=/;max-age=31536000'`}
+            class="inline-flex items-center min-h-[40px] px-3 rounded-full border border-[#7A7366] bg-[#FAF8F4] text-sm font-semibold text-[#1C231F] hover:border-[#1F5137]"
+            aria-label={locale === 'kn' ? 'Switch to English' : 'ಕನ್ನಡಕ್ಕೆ ಬದಲಿಸಿ'}
+          >
+            <span class={locale === 'kn' ? 'text-[#1F5137] underline underline-offset-4' : 'text-[#434B46]'}>ಕನ್ನಡ</span>
+            <span class="mx-1.5 text-[#7A7366]">|</span>
+            <span class={locale === 'en' ? 'text-[#1F5137] underline underline-offset-4' : 'text-[#434B46]'}>EN</span>
+          </a>
+
+          <a
+            href={`tel:${STORE_PROFILE.phoneE164}`}
+            class="inline-flex items-center justify-center min-h-[40px] min-w-[40px] lg:px-4 rounded-lg bg-[#1F5137] text-white text-sm font-semibold hover:bg-[#163d29]"
+            aria-label={t(UI_LABELS.actions.callStore, locale)}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span class="hidden lg:inline ml-2">{t(UI_LABELS.actions.callStore, locale)}</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Slim Live Store Status Strip -->
+      <div class="bg-[#F2EFE9] border-t border-[#E6E0D4] text-xs sm:text-[13px] px-4 py-1.5">
+        <div class="max-w-[1200px] mx-auto flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2 font-medium text-[#1C231F]">
+            <span class:list={['inline-block w-2.5 h-2.5 rounded-full', isOpenNow ? 'bg-[#15803D]' : 'bg-[#B45309]']} aria-hidden="true"></span>
+            <span>
+              {isOpenNow
+                ? (locale === 'kn' ? 'ಈಗ ತೆರೆದಿದೆ · ಸಂಜೆ 7:30 ರವರೆಗೆ' : 'Open Now · Till 7:30 PM')
+                : (locale === 'kn' ? 'ಈಗ ಮುಚ್ಚಿದೆ · ಸೋಮ–ಶನಿ ಬೆ. 8–ಸಂ. 7:30' : 'Closed Now · Mon–Sat 8 AM–7:30 PM')}
+            </span>
+            <span class="hidden sm:inline text-[#434B46]">· {t(STORE_PROFILE.landmarks[0], locale)}</span>
+          </div>
+          <a href={buildDirectionsUrl('two-wheeler')} target="_blank" rel="noopener noreferrer" class="font-semibold text-[#1A5296] hover:underline">
+            {locale === 'kn' ? 'ದಾರಿ ತೋರಿಸಿ →' : 'Directions →'}
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <!-- Store Footer -->
+    <footer class="bg-[#FFFFFF] border-t border-[#D8D2C5] mt-12 py-8 px-4">
+      <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+        <div>
+          <h2 class="font-semibold text-base text-[#1C231F] mb-2">{t(STORE_PROFILE.name, locale)}</h2>
+          <p class="text-[#434B46] mb-2">{t(STORE_PROFILE.fullAddress, locale)}</p>
+          <p class="text-xs text-[#434B46]">Plus Code: <strong class="tabular-nums text-[#1C231F]">{STORE_PROFILE.plusCode}</strong></p>
+        </div>
+        <div>
+          <h2 class="font-semibold text-base text-[#1C231F] mb-2">{locale === 'kn' ? 'ಸಮಯ ಮತ್ತು ಪರವಾನಗಿ' : 'Hours & Licences'}</h2>
+          <p class="text-[#434B46]">{t(STORE_PROFILE.openHoursText, locale)}</p>
+          <p class="text-[#434B46] text-xs mt-1">{t(STORE_PROFILE.weeklyHoliday, locale)}</p>
+          <p class="text-xs text-[#1F5137] font-medium mt-2">{t(STORE_PROFILE.daesiCredential, locale)}</p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <a href={`tel:${STORE_PROFILE.phoneE164}`} class="btn-fluid bg-[#1F5137] text-white text-sm">
+            {t(UI_LABELS.actions.callStore, locale)} ({STORE_PROFILE.phoneDisplay})
+          </a>
+          <a
+            href={buildWhatsappUrl(locale === 'kn' ? 'ನಮಸ್ಕಾರ, ಪ್ರಗತಿ ಫರ್ಟಿಲೈಸರ್ ದಾಸ್ತಾನು ಮತ್ತು ಕೃಷಿ ಸಲಹೆ ಬೇಕಾಗಿದೆ.' : 'Namaskara Pragathi Fertiliser, I need product stock & crop advice.')}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-fluid bg-[#126E3C] text-white text-sm"
+          >
+            {t(UI_LABELS.actions.whatsappConfirm, locale)}
+          </a>
+          <div class="flex gap-4 text-xs text-[#434B46] mt-1">
+            <a href={`/about?lang=${locale}`} class="underline">{t(UI_LABELS.nav.about, locale)}</a>
+            <a href={`/admin/stock?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಸಿಬ್ಬಂದಿ ದಾಸ್ತಾನು ನವೀಕರಣ' : 'Staff Stock Update'}</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile 4-Tab Persistent Bottom Thumb-Zone Bar -->
+    {!hideBottomNav && (
+      <nav
+        aria-label="Mobile Bottom Navigation"
+        class="lg:hidden fixed bottom-0 inset-x-0 z-50 bg-[#FFFFFF] border-t border-[#D8D2C5] grid grid-cols-4 min-h-[64px] shadow-lg"
+      >
+        <a
+          href={`/?lang=${locale}`}
+          class:list={[
+            'flex flex-col items-center justify-center py-2 px-1 text-xs font-semibold min-h-[56px]',
+            bottomActive === 'home' ? 'text-[#1F5137] bg-[#DCFCE7]/50' : 'text-[#434B46]',
+          ]}
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span class="mt-0.5 leading-tight text-center">{t(UI_LABELS.nav.home, locale)}</span>
+        </a>
+        <a
+          href={`/products?lang=${locale}`}
+          class:list={[
+            'flex flex-col items-center justify-center py-2 px-1 text-xs font-semibold min-h-[56px]',
+            bottomActive === 'products' ? 'text-[#1F5137] bg-[#DCFCE7]/50' : 'text-[#434B46]',
+          ]}
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          <span class="mt-0.5 leading-tight text-center">{t(UI_LABELS.nav.products, locale)}</span>
+        </a>
+        <a
+          href={`/calculators/fertilizer?lang=${locale}`}
+          class:list={[
+            'flex flex-col items-center justify-center py-2 px-1 text-xs font-semibold min-h-[56px]',
+            bottomActive === 'calculators' ? 'text-[#B5471E] bg-[#FDF3E3]' : 'text-[#434B46]',
+          ]}
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="14" x2="8" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="16" y1="14" x2="16" y2="14"/></svg>
+          <span class="mt-0.5 leading-tight text-center">{t(UI_LABELS.nav.calculators, locale)}</span>
+        </a>
+        <a
+          href={`/stock-check?lang=${locale}`}
+          class:list={[
+            'flex flex-col items-center justify-center py-2 px-1 text-xs font-semibold min-h-[56px]',
+            bottomActive === 'stock' ? 'text-[#1F5137] bg-[#DCFCE7]/50' : 'text-[#434B46]',
+          ]}
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span class="mt-0.5 leading-tight text-center">{t(UI_LABELS.nav.stockAndVisit, locale)}</span>
+        </a>
+      </nav>
+    )}
+
+    <script is:inline>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
+      const syncOnlineBanner = () => {
+        const banner = document.getElementById('pg-offline-banner');
+        if (banner) banner.hidden = navigator.onLine;
+      };
+      window.addEventListener('online', syncOnlineBanner);
+      window.addEventListener('offline', syncOnlineBanner);
+      syncOnlineBanner();
+    </script>
+  </body>
+</html>

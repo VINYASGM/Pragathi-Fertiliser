@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import { getLocaleFromCookieOrUrl, t } from '../../core/i18n';
+import { filterCompliantProducts } from '../../core/compliance';
+import { CROPS } from '../../data/crops';
+import { PROBLEMS } from '../../data/problems';
+import { PRODUCTS } from '../../data/products';
+import { getEffectiveStockMap } from '../../server/stockRepository';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const cropSlug = Astro.params.crop ?? 'paddy';
+const crop = CROPS.find((c) => c.slug === cropSlug) ?? CROPS[0];
+
+const selectedStageId = Astro.url.searchParams.get('stage') ?? crop.stages[0]?.stageId ?? 'basal_sowing';
+const activeStage = crop.stages.find((s) => s.stageId === selectedStageId) ?? crop.stages[0];
+
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+const stockMap = getEffectiveStockMap();
+
+const stageProblems = PROBLEMS.filter((p) => activeStage?.problemIds.includes(p.id));
+const stageProducts = compliantProducts.filter((p) => activeStage?.recommendedProductIds.includes(p.id));
+---
+<BaseLayout title={t(crop.name, locale)} locale={locale} activeTab="crops">
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-6">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <a href={`/crops?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಬೆಳೆಗಳು' : 'Crops'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{t(crop.name, locale)}</span>
+    </nav>
+
+    <!-- Crop Header -->
+    <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+      <div class="space-y-1.5">
+        <div class="text-xs font-semibold uppercase text-[#B5471E]">
+          {crop.seasons.join(' · ')} · RDF {crop.rdfPerAcre.n}:{crop.rdfPerAcre.p2o5}:{crop.rdfPerAcre.k2o} kg/ac
+        </div>
+        <h1 class="text-[26px] lg:text-[32px] font-semibold text-[#1C231F]">{t(crop.name, locale)}</h1>
+        <p class="text-sm text-[#434B46]">
+          <strong>{locale === 'kn' ? 'ಪ್ರಮುಖ ತಳಿಗಳು:' : 'Popular Varieties:'}</strong> {crop.popularVarieties.join(', ')}
+        </p>
+        <p class="text-sm text-[#1C231F] pt-1">{t(crop.seasonalConsiderations, locale)}</p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-2 shrink-0">
+        <a href={`/calculators/fertilizer?lang=${locale}`} class="btn-fluid bg-[#B5471E] text-white text-sm">
+          {locale === 'kn' ? 'ಗೊಬ್ಬರ ಲೆಕ್ಕ ಹಾಕಿ' : 'Fertilizer Calculator'}
+        </a>
+        <a href={`/calculators/seed?lang=${locale}`} class="btn-fluid border-2 border-[#1F5137] text-[#1F5137] bg-white text-sm">
+          {locale === 'kn' ? 'ಬೀಜದ ಲೆಕ್ಕ' : 'Seed Calculator'}
+        </a>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <!-- Growing Stage Timeline -->
+      <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-white border border-[#D8D2C5] rounded-xl p-4 space-y-2">
+        <h2 class="font-semibold text-base text-[#1C231F] mb-2">
+          {locale === 'kn' ? 'ಬೆಳೆಯ ಹಂತ ಆಯ್ಕೆಮಾಡಿ (Stage Timeline)' : 'Select Growing Stage'}
+        </h2>
+        <div class="flex lg:flex-col gap-2 overflow-x-auto pb-1">
+          {crop.stages.map((st) => (
+            <a
+              href={`/crops/${crop.slug}?stage=${st.stageId}&lang=${locale}`}
+              class:list={[
+                'shrink-0 p-3 rounded-lg border text-left transition',
+                activeStage?.stageId === st.stageId
+                  ? 'bg-[#B5471E] text-white border-[#B5471E]'
+                  : 'bg-[#FAF8F4] text-[#1C231F] border-[#D8D2C5] hover:border-[#B5471E]',
+              ]}
+            >
+              <div class="font-semibold text-sm">{t(st.name, locale)}</div>
+              <div class:list={['text-xs mt-0.5', activeStage?.stageId === st.stageId ? 'text-white/90' : 'text-[#434B46]']}>
+                {t(st.dayWindow, locale)}
+              </div>
+            </a>
+          ))}
+        </div>
+      </aside>
+
+      <!-- Stage Diagnostic Workspace -->
+      <div class="lg:col-span-8 space-y-5">
+        {activeStage && (
+          <>
+            <div class="p-4 rounded-xl bg-[#FDF3E3] border border-[#C47D12] space-y-1">
+              <div class="text-xs font-bold uppercase text-[#78350F]">{t(activeStage.name, locale)}</div>
+              <div class="font-semibold text-base text-[#1C231F]">
+                {locale === 'kn' ? 'ಪೋಷಕಾಂಶದ ಅಗತ್ಯ:' : 'Stage Nutrient Needs:'} {t(activeStage.nutrientNeeds, locale)}
+              </div>
+            </div>
+
+            {stageProblems.length > 0 && (
+              <div class="space-y-3">
+                <h2 class="text-lg font-semibold text-[#1C231F]">
+                  {locale === 'kn' ? 'ಈ ಹಂತದ ಸಾಮಾನ್ಯ ಸಮಸ್ಯೆಗಳು ಮತ್ತು IPM' : 'Common Problems & Cultural IPM'}
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {stageProblems.map((pr) => (
+                    <a href={`/problems?problem=${pr.id}&lang=${locale}`} class="bg-white border border-[#D8D2C5] rounded-xl p-4 hover:border-[#B5471E]">
+                      <div class="text-xs font-semibold text-[#B5471E]">{pr.category.replace('_', ' ')}</div>
+                      <div class="font-semibold text-base text-[#1C231F] mt-0.5">{t(pr.title, locale)}</div>
+                      <p class="text-xs text-[#434B46] mt-1">{t(pr.differentiatingRule, locale)}</p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            <div class="space-y-3">
+              <h2 class="text-lg font-semibold text-[#1C231F]">
+                {locale === 'kn' ? 'ಅಂಗಡಿಯಲ್ಲಿ ಲಭ್ಯವಿರುವ ದೃಢೀಕೃತ ಉತ್ಪನ್ನಗಳು' : 'Verified Store Inputs for This Stage'}
+              </h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {stageProducts.map((p) => (
+                  <ProductCard product={p} stockMap={stockMap} locale={locale} />
+                ))}
+              </div>
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  </div>
+</BaseLayout>

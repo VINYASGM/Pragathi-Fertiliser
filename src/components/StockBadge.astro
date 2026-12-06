@@ -1,0 +1,50 @@
+---
+import type { EffectiveStockView, Locale, StockStatus } from '../contracts';
+import { UI_LABELS, t } from '../core/i18n';
+import { formatFreshnessTimestamp } from '../core/stockFreshness';
+
+interface Props {
+  stock?: EffectiveStockView;
+  locale: Locale;
+  compact?: boolean;
+}
+
+const { stock, locale, compact = false } = Astro.props;
+const status: StockStatus = stock?.effectiveStatus ?? 'CONFIRMATION_REQUIRED';
+
+const badgeStyles: Record<StockStatus, string> = {
+  IN_STOCK: 'text-[#14532D] bg-[#DCFCE7] border-[#15803D]',
+  LIMITED_STOCK: 'text-[#78350F] bg-[#FEF3C7] border-[#B45309]',
+  OUT_OF_STOCK: 'text-[#374151] bg-[#F3F4F6] border-[#6B7280]',
+  CONFIRMATION_REQUIRED: 'text-[#1E3A8A] bg-[#DBEAFE] border-[#1D4ED8]',
+};
+---
+<div class="flex flex-col gap-1">
+  <span class:list={['inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border text-[13px] font-semibold w-fit', badgeStyles[status]]}>
+    {status === 'IN_STOCK' && (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+    )}
+    {status === 'LIMITED_STOCK' && (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    )}
+    {status === 'OUT_OF_STOCK' && (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+    )}
+    {status === 'CONFIRMATION_REQUIRED' && (
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    )}
+    <span>{t(UI_LABELS.stock[status], locale)}</span>
+  </span>
+
+  {!compact && stock && (
+    <div class="text-xs text-[#434B46] leading-snug tabular-nums">
+      <div>{formatFreshnessTimestamp(stock.lastUpdatedIso, locale)}</div>
+      <div>{t(stock.manualCadenceNote, locale)}</div>
+      {stock.isStaleOver24h && (
+        <div class="text-[#1E3A8A] font-medium">
+          {locale === 'kn' ? '24 ಗಂಟೆಗಿಂತ ಹಳೆಯ ದಾಖಲೆ — ಕರೆ ಮಾಡಿ ಖಚಿತಪಡಿಸಿ' : 'Record >24h old — please call store to confirm'}
+        </div>
+      )}
+    </div>
+  )}
+</div>

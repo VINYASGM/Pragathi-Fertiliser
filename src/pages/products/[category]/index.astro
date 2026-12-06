@@ -1,0 +1,193 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ProductCard from '../../../components/ProductCard.astro';
+import { getLocaleFromCookieOrUrl, t } from '../../../core/i18n';
+import { filterCompliantProducts } from '../../../core/compliance';
+import { PRODUCTS } from '../../../data/products';
+import { CROPS } from '../../../data/crops';
+import { DIVISIONS, SUBCATEGORIES } from '../../../data/taxonomy';
+import { AUTHORIZED_BRANDS } from '../../../data/storeProfile';
+import { getEffectiveStockMap } from '../../../server/stockRepository';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const categoryParam = Astro.params.category ?? 'all';
+const brandFilter = Astro.url.searchParams.get('brand') ?? '';
+const cropFilter = Astro.url.searchParams.get('crop') ?? '';
+const activeFilter = Astro.url.searchParams.get('active') ?? '';
+const inStockOnly = Astro.url.searchParams.get('instock') === '1';
+const sortMode = Astro.url.searchParams.get('sort') ?? 'default';
+
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+const stockMap = getEffectiveStockMap();
+
+const divisionMeta = DIVISIONS.find((d) => d.id === categoryParam);
+const subcatMeta = SUBCATEGORIES.find((s) => s.id === categoryParam);
+
+let items = compliantProducts.filter((p) => {
+  if (categoryParam !== 'all') {
+    if (divisionMeta && p.division !== divisionMeta.id) return false;
+    if (subcatMeta && p.subcategory !== subcatMeta.id) return false;
+  }
+  if (brandFilter && p.brandId !== brandFilter) return false;
+  if (cropFilter && !p.recommendedCropIds.includes(cropFilter)) return false;
+  if (activeFilter && p.activeKey !== activeFilter) return false;
+  if (inStockOnly && !p.packVariants.some((v) => stockMap[v.skuId]?.effectiveStatus === 'IN_STOCK')) return false;
+  return true;
+});
+
+if (sortMode === 'price_asc') {
+  items = [...items].sort((a, b) => a.packVariants[0].indicativePriceInr - b.packVariants[0].indicativePriceInr);
+} else if (sortMode === 'price_desc') {
+  items = [...items].sort((a, b) => b.packVariants[0].indicativePriceInr - a.packVariants[0].indicativePriceInr);
+}
+
+const pageTitle = subcatMeta
+  ? t(subcatMeta.name, locale)
+  : divisionMeta
+    ? t(divisionMeta.name, locale)
+    : (locale === 'kn' ? 'ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳು' : 'All Store Products');
+
+const buildFilterUrl = (overrides: Record<string, string>) => {
+  const u = new URL(Astro.url);
+  for (const [k, v] of Object.entries(overrides)) {
+    if (!v) u.searchParams.delete(k);
+    else u.searchParams.set(k, v);
+  }
+  return u.pathname + u.search;
+};
+---
+<BaseLayout title={pageTitle} locale={locale} activeTab="products">
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-5">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <a href={`/products?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಉತ್ಪನ್ನಗಳು' : 'Products'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{pageTitle}</span>
+    </nav>
+
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h1 class="text-[26px] lg:text-[32px] font-semibold text-[#1C231F]">{pageTitle}</h1>
+        {subcatMeta && <p class="text-sm text-[#434B46] mt-1">{t(subcatMeta.shortDesc, locale)}</p>}
+      </div>
+      <a href={`/products/all?lang=${locale}`} class="text-sm font-semibold text-[#1F5137] underline">
+        {locale === 'kn' ? 'ಎಲ್ಲಾ ವಿಭಾಗಗಳನ್ನು ನೋಡಿ →' : 'View All Categories →'}
+      </a>
+    </div>
+
+    <!-- Applied Filters Overview Strip -->
+    {(brandFilter || cropFilter || activeFilter || inStockOnly) && (
+      <div class="flex flex-wrap items-center gap-2 p-3 rounded-xl bg-white border border-[#D8D2C5]" aria-label="Applied Filters">
+        <span class="text-xs font-semibold text-[#434B46]">{locale === 'kn' ? 'ಅನ್ವಯಿಸಿದ ಫಿಲ್ಟರ್:' : 'Applied Filters:'}</span>
+        {brandFilter && (
+          <a href={buildFilterUrl({ brand: '' })} class="px-2.5 py-1 rounded-full bg-[#DCFCE7] text-[#14532D] text-xs font-semibold">
+            Brand: {brandFilter} ×
+          </a>
+        )}
+        {cropFilter && (
+          <a href={buildFilterUrl({ crop: '' })} class="px-2.5 py-1 rounded-full bg-[#FDF3E3] text-[#78350F] text-xs font-semibold">
+            Crop: {cropFilter} ×
+          </a>
+        )}
+        {activeFilter && (
+          <a href={buildFilterUrl({ active: '' })} class="px-2.5 py-1 rounded-full bg-[#DBEAFE] text-[#1E3A8A] text-xs font-semibold">
+            Active: {activeFilter} ×
+          </a>
+        )}
+        {inStockOnly && (
+          <a href={buildFilterUrl({ instock: '' })} class="px-2.5 py-1 rounded-full bg-[#DCFCE7] text-[#14532D] text-xs font-semibold">
+            In Stock Only ×
+          </a>
+        )}
+        <a href={`/products/${categoryParam}?lang=${locale}`} class="text-xs font-semibold text-[#B5471E] underline ml-auto">
+          {locale === 'kn' ? 'ಎಲ್ಲಾ ತೆರವುಗೊಳಿಸಿ' : 'Clear All'}
+        </a>
+      </div>
+    )}
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <!-- Desktop Persistent Facet Sidebar + Mobile Collapsible Filter Sheet -->
+      <aside class="lg:col-span-3 bg-white border border-[#D8D2C5] rounded-xl p-4 space-y-4">
+        <details open class="space-y-3">
+          <summary class="font-semibold text-base text-[#1C231F] cursor-pointer">
+            {locale === 'kn' ? 'ಫಿಲ್ಟರ್‌ಗಳು (Filters)' : 'Filter Products'} ({items.length})
+          </summary>
+
+          <div class="pt-2 space-y-3 text-sm">
+            <a
+              href={buildFilterUrl({ instock: inStockOnly ? '' : '1' })}
+              class:list={[
+                'flex items-center justify-between p-2.5 rounded-lg border font-semibold',
+                inStockOnly ? 'bg-[#DCFCE7] border-[#15803D] text-[#14532D]' : 'bg-[#FAF8F4] border-[#D8D2C5]',
+              ]}
+            >
+              <span>{locale === 'kn' ? 'ದಾಸ್ತಾನು ಲಭ್ಯವಿರುವವು ಮಾತ್ರ' : 'In Stock Only'}</span>
+              <span>{inStockOnly ? '✓' : ''}</span>
+            </a>
+
+            <div>
+              <div class="text-xs font-semibold uppercase text-[#B5471E] mb-1.5">{locale === 'kn' ? 'ಬೆಳೆ (Crop)' : 'Crop'}</div>
+              <div class="flex flex-wrap gap-1.5">
+                {CROPS.map((c) => (
+                  <a
+                    href={buildFilterUrl({ crop: cropFilter === c.id ? '' : c.id })}
+                    class:list={[
+                      'px-2.5 py-1 rounded-full text-xs border font-medium',
+                      cropFilter === c.id ? 'bg-[#B5471E] text-white border-[#B5471E]' : 'bg-[#FAF8F4] border-[#D8D2C5]',
+                    ]}
+                  >
+                    {t(c.name, locale)}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-semibold uppercase text-[#1F5137] mb-1.5">{locale === 'kn' ? 'ಬ್ರಾಂಡ್ (Brand)' : 'Brand'}</div>
+              <div class="flex flex-wrap gap-1.5">
+                {AUTHORIZED_BRANDS.map((b) => (
+                  <a
+                    href={buildFilterUrl({ brand: brandFilter === b.id ? '' : b.id })}
+                    class:list={[
+                      'px-2.5 py-1 rounded-full text-xs border font-medium',
+                      brandFilter === b.id ? 'bg-[#1F5137] text-white border-[#1F5137]' : 'bg-[#FAF8F4] border-[#D8D2C5]',
+                    ]}
+                  >
+                    {t(b.name, locale)}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-semibold uppercase text-[#434B46] mb-1.5">{locale === 'kn' ? 'ವಿಂಗಡಣೆ (Sort)' : 'Sort By'}</div>
+              <div class="flex flex-col gap-1 text-xs">
+                <a href={buildFilterUrl({ sort: 'price_asc' })} class="underline">{locale === 'kn' ? 'ಕಡಿಮೆ ಬೆಲೆಯಿಂದ ಹೆಚ್ಚು' : 'Price: Low to High'}</a>
+                <a href={buildFilterUrl({ sort: 'price_desc' })} class="underline">{locale === 'kn' ? 'ಹೆಚ್ಚು ಬೆಲೆಯಿಂದ ಕಡಿಮೆ' : 'Price: High to Low'}</a>
+              </div>
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <!-- Product Grid -->
+      <div class="lg:col-span-9">
+        {items.length === 0 ? (
+          <div class="bg-white border border-[#D8D2C5] rounded-xl p-8 text-center space-y-3">
+            <p class="font-semibold text-[#1C231F]">
+              {locale === 'kn' ? 'ಈ ಫಿಲ್ಟರ್‌ಗೆ ಉತ್ಪನ್ನಗಳು ಸಿಗಲಿಲ್ಲ.' : 'No products match the selected filters.'}
+            </p>
+            <a href={`/products/all?lang=${locale}`} class="btn-fluid bg-[#1F5137] text-white text-sm">
+              {locale === 'kn' ? 'ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳನ್ನು ನೋಡಿ' : 'View All Products'}
+            </a>
+          </div>
+        ) : (
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {items.map((p) => (
+              <ProductCard product={p} stockMap={stockMap} locale={locale} />
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+</BaseLayout>

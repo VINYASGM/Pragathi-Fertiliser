@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #FAF8F4;
+    --bg-card: #FFFFFF;
+    --bg-media: #F2EFE9;
+    --ink-primary: #1C231F;
+    --ink-secondary: #434B46;
+    --brand-green: #1F5137;
+    --terracotta: #B5471E;
+    --ochre: #C47D12;
+    --ochre-bg: #FDF3E3;
+    --whatsapp-green: #126E3C;
+    --maps-blue: #1A5296;
+    --border-warm: #D8D2C5;
+    --border-input: #7A7366;
+    --cibrc-red: #C81E1E;
+  }
+
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: 'Noto Sans Kannada UI', 'Noto Sans Kannada', 'Inter', 'Noto Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  [data-locale="kn"] body,
+  .kn-text {
+    font-size: 16px;
+    line-height: 1.69;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Ensure fluid buttons and no ottakshara clipping */
+  .btn-fluid {
+    min-height: 48px;
+    padding-block: 12px;
+    padding-inline: 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    line-height: 1.45;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #1F5137;
+    outline-offset: 2px;
+  }
+}

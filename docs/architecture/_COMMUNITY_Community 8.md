@@ -1,24 +1,37 @@
 ---
 type: community
-cohesion: 0.22
-members: 9
+cohesion: 0.09
+members: 22
 ---
 
 # Community 8
 
-**Cohesion:** 0.22 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.09 - loosely connected
+**Members:** 22 nodes
 
 ## Members
-- [[autoRemediation]] - code - .agents/settings.json
-- [[automatedReviewEngine]] - code - .agents/settings.json
-- [[configPath]] - code - .agents/settings.json
-- [[enabled]] - code - .agents/settings.json
-- [[enforceSurgicalEdits]] - code - .agents/settings.json
-- [[enforceTdd]] - code - .agents/settings.json
-- [[parserScript]] - code - .agents/settings.json
-- [[reviewGate]] - code - .agents/settings.json
-- [[taskPrefix]] - code - .agents/settings.json
+- [[.astro]] - concept - tsconfig.json
+- [[astrotsconfigsstrict]] - concept - tsconfig.json
+- [[compilerOptions]] - code - tsconfig.json
+- [[dist]] - concept - tsconfig.json
+- [[exclude]] - code - tsconfig.json
+- [[extends]] - code - tsconfig.json
+- [[include]] - code - tsconfig.json
+- [[jsx]] - code - tsconfig.json
+- [[jsxImportSource]] - code - tsconfig.json
+- [[module]] - code - tsconfig.json
+- [[moduleResolution]] - code - tsconfig.json
+- [[noImplicitAny]] - code - tsconfig.json
+- [[node_modules]] - concept - tsconfig.json
+- [[paths]] - code - tsconfig.json
+- [[skipLibCheck]] - code - tsconfig.json
+- [[src.astro]] - concept - tsconfig.json
+- [[src.ts]] - concept - tsconfig.json
+- [[src.tsx]] - concept - tsconfig.json
+- [[strict]] - code - tsconfig.json
+- [[target]] - code - tsconfig.json
+- [[tests.ts]] - concept - tsconfig.json
+- [[tsconfig.json]] - code - tsconfig.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +39,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_8
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 3]]
-
-## Top bridge nodes
-- [[reviewGate]] - degree 4, connects to 1 community
