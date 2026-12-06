@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrative DAESI Agronomy Advice Desk Placeholder">
+  <rect width="640" height="360" fill="#EAE6DC"/>
+  <rect x="36" y="36" width="568" height="288" rx="12" fill="#FAF8F4" stroke="#C5BEB0" stroke-width="2"/>
+  <text x="320" y="72" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#1F5137">DAESI Agronomy &amp; Soil Health Card Desk</text>
+  <rect x="76" y="110" width="150" height="130" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="151" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">SHC Review</text>
+  <text x="151" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E3A8A">pH · EC · NPK</text>
+  <rect x="246" y="110" width="150" height="130" rx="10" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+  <text x="321" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#14532D">Pest Diagnosis</text>
+  <text x="321" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#14532D">IPM &amp; Label Check</text>
+  <rect x="416" y="110" width="150" height="130" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="491" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#92400E">WALES Mix</text>
+  <text x="491" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#92400E">Safe Spray Plan</text>
+  <rect x="140" y="264" width="360" height="36" rx="6" fill="#F2EFE9" stroke="#C5BEB0" stroke-width="1.5"/>
+  <text x="320" y="287" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#434B46">Placeholder Illustration — Bilingual KN/EN Guidance</text>
+</svg>

@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LazyMapIsland from '../components/islands/LazyMapIsland';
+import EnquiryFormIsland from '../components/islands/EnquiryFormIsland';
+import { getLocaleFromCookieOrUrl, t } from '../core/i18n';
+import { SUBCATEGORIES } from '../data/taxonomy';
+import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../data/storeProfile';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+---
+<BaseLayout
+  title={locale === 'kn' ? 'ಅಂಗಡಿ ವಿಳಾಸ ಮತ್ತು ಸಂಪರ್ಕ' : 'Store Locator & Contact'}
+  locale={locale}
+  activeTab="visit"
+>
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-6">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ವಿಳಾಸ ಮತ್ತು ಸಂಪರ್ಕ' : 'Visit & Contact'}</span>
+    </nav>
+
+    <div class="space-y-2">
+      <h1 class="text-[26px] lg:text-[34px] font-semibold text-[#1C231F]">
+        {t(STORE_PROFILE.name, locale)}
+      </h1>
+      <p class="text-base text-[#434B46]">{t(STORE_PROFILE.fullAddress, locale)}</p>
+    </div>
+
+    <!-- Primary Action Triad -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <a href={`tel:${STORE_PROFILE.phoneE164}`} class="btn-fluid bg-[#1F5137] text-white text-sm">
+        {locale === 'kn' ? `ಕರೆ ಮಾಡಿ (${STORE_PROFILE.phoneDisplay})` : `Call Store (${STORE_PROFILE.phoneDisplay})`}
+      </a>
+      <a
+        href={buildWhatsappUrl(locale === 'kn' ? 'ನಮಸ್ಕಾರ, ಪ್ರಗತಿ ಫರ್ಟಿಲೈಸರ್ ದಾಸ್ತಾನು ಮತ್ತು ಬೆಲೆ ವಿವರ ಬೇಕಾಗಿದೆ.' : 'Namaskara Pragathi Fertiliser, I need stock & store visit details.')}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-fluid bg-[#126E3C] text-white text-sm"
+      >
+        {locale === 'kn' ? 'ವಾಟ್ಸಾಪ್ ಸಂದೇಶ' : 'WhatsApp Store'}
+      </a>
+      <a href={buildDirectionsUrl('two-wheeler')} target="_blank" rel="noopener noreferrer" class="btn-fluid bg-[#1A5296] text-white text-sm">
+        {locale === 'kn' ? 'ಗೂಗಲ್ ಮ್ಯಾಪ್ ದಾರಿ' : 'Get Directions'}
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div class="lg:col-span-7 space-y-5">
+        <LazyMapIsland client:load locale={locale} />
+
+        <!-- Spoken Rural Landmarks -->
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-3">
+          <h2 class="text-lg font-semibold text-[#1C231F]">
+            {locale === 'kn' ? 'ಹತ್ತಿರದ ಗುರುತುಗಳು (Rural Landmarks)' : 'Spoken Local Landmarks & Parking'}
+          </h2>
+          <ul class="list-disc pl-5 space-y-1.5 text-sm text-[#1C231F]">
+            {STORE_PROFILE.landmarks.map((lm) => (
+              <li>{t(lm, locale)}</li>
+            ))}
+          </ul>
+        </div>
+
+        <!-- Stocked Categories Summary -->
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-3">
+          <h2 class="text-lg font-semibold text-[#1C231F]">
+            {locale === 'kn' ? 'ಅಂಗಡಿಯಲ್ಲಿ ಲಭ್ಯವಿರುವ ವಿಭಾಗಗಳು' : 'All Stocked Input Categories'}
+          </h2>
+          <div class="flex flex-wrap gap-2">
+            {SUBCATEGORIES.map((s) => (
+              <a href={`/products/${s.id}?lang=${locale}`} class="px-3 py-1 rounded-full bg-[#FAF8F4] border border-[#D8D2C5] text-xs font-semibold hover:border-[#1F5137]">
+                {t(s.name, locale)}
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 space-y-5">
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-2 text-sm">
+          <h2 class="text-lg font-semibold text-[#1C231F]">{locale === 'kn' ? 'ತೆರೆಯುವ ಸಮಯ ಮತ್ತು ರಜೆ' : 'Opening Hours & Weekly Holiday'}</h2>
+          <p class="font-medium text-[#1F5137]">{t(STORE_PROFILE.openHoursText, locale)}</p>
+          <p class="text-[#78350F] bg-[#FEF3C7] px-3 py-2 rounded-lg border border-[#B45309] text-xs font-semibold">
+            {t(STORE_PROFILE.weeklyHoliday, locale)}
+          </p>
+        </div>
+
+        <EnquiryFormIsland client:load locale={locale} />
+      </div>
+    </div>
+  </div>
+</BaseLayout>

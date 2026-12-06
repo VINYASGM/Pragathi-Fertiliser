@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getLocaleFromCookieOrUrl, t } from '../core/i18n';
+import { AUTHORIZED_BRANDS, buildDirectionsUrl, STORE_PROFILE } from '../data/storeProfile';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+---
+<BaseLayout title={locale === 'kn' ? 'ನಮ್ಮ ಬಗ್ಗೆ ಮತ್ತು ಪರವಾನಗಿ' : 'About Store & Trust Proof'} locale={locale} activeTab="about">
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-8">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ನಮ್ಮ ಬಗ್ಗೆ' : 'About'}</span>
+    </nav>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <h1 class="text-[26px] lg:text-[34px] font-semibold text-[#1C231F]">
+          {t(STORE_PROFILE.name, locale)}
+        </h1>
+        <p class="text-base text-[#434B46]">
+          {locale === 'kn'
+            ? `${STORE_PROFILE.establishedYear} ರಿಂದ ಮಂಡ್ಯ ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ರೈತರಿಗೆ ಅಸಲಿ ಸೀಲ್ಡ್ ಕೃಷಿ ಸಾಮಗ್ರಿಗಳು, ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಗೊಬ್ಬರಗಳ ಆಧಾರ್-ಐಪೋಸ್ ಬಿಲ್ಲಿಂಗ್ ಹಾಗೂ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಆಧಾರಿತ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತಿದ್ದೇವೆ.`
+            : `Serving farmers since ${STORE_PROFILE.establishedYear} with genuine company-sealed inputs, transparent Aadhaar-biometric iPOS fertilizer billing, and Soil Health Card & CIB&RC label-verified agronomic guidance.`}
+        </p>
+
+        <div class="p-4 rounded-xl bg-[#DCFCE7]/50 border border-[#15803D] space-y-2">
+          <h2 class="font-semibold text-[#14532D] text-base">
+            {locale === 'kn' ? 'ಅಸಲಿ ಸೀಲ್ಡ್ ಸ್ಟಾಕ್ ಮತ್ತು ಬಿಲ್ ಭರವಸೆ' : 'Sealed Genuine Stock & Printed Bill Pledge'}
+          </h2>
+          <p class="text-sm text-[#1C231F]">
+            {locale === 'kn'
+              ? 'ಪ್ರತಿ ಖರೀದಿಗೂ ಕಂಪನಿಯ ಅಸಲಿ ಸೀಲ್ಡ್ ಪ್ಯಾಕ್ ಮತ್ತು ಅಧಿಕೃತ GST / ಆಧಾರ್ iPOS ರಸೀದಿ ನೀಡಲಾಗುತ್ತದೆ. ಯಾವುದೇ ಕಡ್ಡಾಯ ಬಂಡಲಿಂಗ್ ಇರುವುದಿಲ್ಲ.'
+              : 'Every sale carries an intact company seal and printed GST / Aadhaar iPOS receipt. Zero forced bundling on Urea, DAP, or MOP (S.O. 2106(E)).'}
+          </p>
+        </div>
+
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-3">
+          <h2 class="text-lg font-semibold text-[#1C231F]">
+            {locale === 'kn' ? 'ಅಂಗಡಿಯಲ್ಲಿ ಲಭ್ಯವಿರುವ ರೈತ ಸೇವೆಗಳು' : 'In-Store Farmer Services'}
+          </h2>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
+              <strong>Aadhaar-Biometric iPOS Billing</strong>
+              <p class="text-xs text-[#434B46] mt-0.5">Authorized GoI subsidized Urea, DAP &amp; MOP counter with printed subsidy receipt.</p>
+            </li>
+            <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
+              <strong>Free Soil Health Card (SHC) Reading</strong>
+              <p class="text-xs text-[#434B46] mt-0.5">Translate lab pH, EC &amp; NPK numbers into exact bag counts.</p>
+            </li>
+            <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
+              <strong>CIB&amp;RC Label-Verified Advice</strong>
+              <p class="text-xs text-[#434B46] mt-0.5">Tank-mixing order &amp; Pre-Harvest Interval guidance from DAESI-trained staff.</p>
+            </li>
+            <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
+              <strong>RSK &amp; District KVK Referrals</strong>
+              <p class="text-xs text-[#434B46] mt-0.5">Guidance toward Raitha Samparka Kendra subsidies &amp; KVK Mandya soil labs.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Regulatory Trust Panel -->
+      <aside class="lg:col-span-5 bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-4">
+        <h2 class="text-lg font-semibold text-[#1F5137]">
+          {locale === 'kn' ? 'ಅಧಿಕೃತ ಪರವಾನಗಿ ಮತ್ತು ಅರ್ಹತೆಗಳು' : 'Verified Credentials & Government Licences'}
+        </h2>
+        <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5] text-sm font-medium text-[#1C231F]">
+          {t(STORE_PROFILE.daesiCredential, locale)}
+        </div>
+        <div class="space-y-2.5">
+          {STORE_PROFILE.licences.map((lic) => (
+            <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4] text-xs sm:text-sm">
+              <div class="font-semibold text-[#1C231F]">{t(lic.title, locale)}</div>
+              <div class="font-bold text-[#1F5137] tabular-nums mt-0.5">{lic.number}</div>
+              <div class="text-xs text-[#434B46]">{t(lic.authority, locale)}</div>
+            </div>
+          ))}
+        </div>
+        <div class="text-xs text-[#434B46] pt-2 border-t border-[#EFECE4] tabular-nums">
+          <strong>GSTIN:</strong> {STORE_PROFILE.gstin}
+        </div>
+      </aside>
+    </div>
+
+    <!-- Authorized Brand Wall -->
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ನಮ್ಮ ಮಳಿಗೆಯಲ್ಲಿ ಅಧಿಕೃತವಾಗಿ ಲಭ್ಯವಿರುವ ಬ್ರಾಂಡ್‌ಗಳು' : 'Authorized Brand Wall'}
+      </h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+        {AUTHORIZED_BRANDS.map((b) => (
+          <a href={`/products/all?brand=${b.id}&lang=${locale}`} class="bg-white border border-[#D8D2C5] rounded-xl p-3 hover:border-[#1F5137]">
+            <div class="font-semibold text-sm text-[#1C231F]">{t(b.name, locale)}</div>
+            <div class="text-[11px] text-[#1F5137] font-medium mt-0.5">{b.authorizationType}</div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <div class="p-5 rounded-xl bg-[#1F5137] text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div>
+        <div class="font-semibold text-lg">{locale === 'kn' ? 'ಇಂದಿನ ದಾಸ್ತಾನು ನೋಡಿ ಅಂಗಡಿಗೆ ಭೇಟಿ ನೀಡಿ' : 'Check Today’s Stock & Visit Store'}</div>
+        <div class="text-sm text-white/90">{t(STORE_PROFILE.shortAddress, locale)}</div>
+      </div>
+      <div class="flex gap-2">
+        <a href={`/stock-check?lang=${locale}`} class="btn-fluid bg-white text-[#1F5137] text-sm">
+          {locale === 'kn' ? 'ದಾಸ್ತಾನು ನೋಡಿ' : 'Check Stock'}
+        </a>
+        <a href={buildDirectionsUrl('two-wheeler')} target="_blank" rel="noopener noreferrer" class="btn-fluid bg-[#1A5296] text-white text-sm border border-white/30">
+          {locale === 'kn' ? 'ದಾರಿ ತೋರಿಸಿ' : 'Directions'}
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

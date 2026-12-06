@@ -1,0 +1,243 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToxicityDiamond from '../../../components/ToxicityDiamond.astro';
+import PackStockSelectorIsland from '../../../components/islands/PackStockSelectorIsland';
+import { getLocaleFromCookieOrUrl, t } from '../../../core/i18n';
+import { filterCompliantProducts } from '../../../core/compliance';
+import { PRODUCTS } from '../../../data/products';
+import { SUBCATEGORIES } from '../../../data/taxonomy';
+import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../../../data/storeProfile';
+import { getEffectiveStockMap } from '../../../server/stockRepository';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const { category, slug } = Astro.params;
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+const product = compliantProducts.find((p) => p.slug === slug);
+
+if (!product) {
+  return Astro.redirect(`/products/${category ?? 'all'}?lang=${locale}`);
+}
+
+const stockMap = getEffectiveStockMap();
+const subcatMeta = SUBCATEGORIES.find((s) => s.id === product.subcategory);
+
+const alternatives = compliantProducts.filter(
+  (other) =>
+    other.id !== product.id &&
+    other.activeKey === product.activeKey &&
+    other.packVariants.some((v) => stockMap[v.skuId]?.effectiveStatus === 'IN_STOCK')
+);
+
+const waQuick = buildWhatsappUrl(
+  locale === 'kn'
+    ? `ನಮಸ್ಕಾರ, "${product.name.kn}" (${product.packVariants[0].packLabel}) ದಾಸ್ತಾನು ಮತ್ತು ಬಳಕೆ ಮಾಹಿತಿ ಬೇಕಾಗಿದೆ.`
+    : `Namaskara, checking availability and usage details for ${product.name.en} (${product.packVariants[0].packLabel}).`
+);
+---
+<BaseLayout title={t(product.name, locale)} locale={locale} activeTab="products">
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-6 pb-24 lg:pb-10">
+    <!-- Breadcrumbs -->
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <a href={`/products?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಉತ್ಪನ್ನಗಳು' : 'Products'}</a> /{' '}
+      <a href={`/products/${product.subcategory}?lang=${locale}`} class="underline">
+        {subcatMeta ? t(subcatMeta.name, locale) : product.subcategory}
+      </a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{t(product.name, locale)}</span>
+    </nav>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <!-- Left Sticky Media & Label Panel (45%) -->
+      <div class="lg:col-span-5 lg:sticky lg:top-24 space-y-4">
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-6 aspect-square flex items-center justify-center">
+          <img src={product.packImageSrc} alt={t(product.name, locale)} width="320" height="320" class="w-full h-full object-contain" />
+        </div>
+        <details class="bg-white border border-[#D8D2C5] rounded-xl p-4 text-sm">
+          <summary class="font-semibold text-[#1F5137] cursor-pointer">
+            {locale === 'kn' ? 'ಮುದ್ರಿತ ಪ್ಯಾಕ್ ಲೇಬಲ್ / ಮಿಶ್ರಣ ಸೂಚನೆ ತೆರೆಯಿರಿ' : 'View Printed Pack Label & Formulation Cue'}
+          </summary>
+          <div class="mt-3 pt-3 border-t border-[#EFECE4] space-y-2 text-xs text-[#434B46]">
+            <p><strong>{product.formulation.code}:</strong> {t(product.formulation.mixingCue, locale)}</p>
+            <p>{locale === 'kn' ? 'ತಯಾರಕರು:' : 'Manufacturer:'} {t(product.manufacturerInfo, locale)}</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Right Specification, Statutory Panel & Pack Matrix (55%) -->
+      <div class="lg:col-span-7 space-y-5">
+        <div class="space-y-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <a href={`/products/all?brand=${product.brandId}&lang=${locale}`} class="text-xs font-bold uppercase tracking-wide text-[#B5471E] underline">
+              {t(product.brandName, locale)}
+            </a>
+            <span class="px-2 py-0.5 rounded bg-[#FAF8F4] border border-[#D8D2C5] text-xs font-semibold">
+              {product.formulation.code}
+            </span>
+            {product.nutrientGrade && (
+              <span class="px-2 py-0.5 rounded bg-[#DCFCE7] text-[#14532D] text-xs font-semibold tabular-nums">
+                {product.nutrientGrade}
+              </span>
+            )}
+          </div>
+          <h1 class="text-[26px] lg:text-[32px] font-semibold leading-tight text-[#1C231F]">
+            {t(product.name, locale)}
+          </h1>
+          <p class="text-sm text-[#434B46]">{t(product.activeIngredients, locale)}</p>
+          <p class="text-xs font-medium text-[#1F5137] bg-[#DCFCE7]/40 px-3 py-2 rounded-lg border border-[#15803D]/20">
+            {t(product.formulation.mixingCue, locale)}
+          </p>
+        </div>
+
+        <!-- Category-Adaptive Statutory Disclosure -->
+        {product.framework === 'CIBRC' && (
+          <div class="space-y-2.5">
+            <ToxicityDiamond category={product.toxicityCategory} locale={locale} />
+            <div class="p-3 rounded-lg bg-white border border-[#D8D2C5] grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div><strong>CIB&amp;RC Reg No:</strong> <span class="tabular-nums">{product.cibrcRegNo}</span></div>
+              <div><strong>Pre-Harvest Interval (PHI):</strong> <span class="tabular-nums">{product.phiDays ?? 0} days</span></div>
+              {product.antidoteNote && (
+                <div class="sm:col-span-2"><strong>{locale === 'kn' ? 'ಪ್ರತಿವಿಷ / ಚಿಕಿತ್ಸೆ:' : 'Antidote:'}</strong> {t(product.antidoteNote, locale)}</div>
+              )}
+            </div>
+          </div>
+        )}
+
+        {product.framework === 'FCO' && (
+          <div class="p-4 rounded-xl bg-[#FDF3E3] border border-[#C47D12] space-y-1.5 text-xs sm:text-sm">
+            <div class="font-semibold text-[#78350F]">
+              {locale === 'kn' ? 'FCO 1985 ರಸಗೊಬ್ಬರ ನಿಯಮ ಮತ್ತು ಆಧಾರ್ ಬಿಲ್ಲಿಂಗ್' : 'FCO 1985 Statutory Notice & Store Billing'}
+            </div>
+            {product.fcoAadhaarIposRequired && (
+              <p class="text-[#1C231F]">
+                {locale === 'kn'
+                  ? 'ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಗೊಬ್ಬರಕ್ಕೆ ಅಂಗಡಿಯಲ್ಲಿ ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ iPOS ಬಿಲ್ಲಿಂಗ್ ಕಡ್ಡಾಯ. ಯಾವುದೇ ಬಲವಂತದ ಬಂಡಲಿಂಗ್ ಇಲ್ಲ.'
+                  : 'Requires physical Aadhaar-biometric iPOS billing at store counter. Standalone purchase allowed with zero forced bundling (S.O. 2106(E)).'}
+              </p>
+            )}
+          </div>
+        )}
+
+        {product.framework === 'SEEDS_ACT' && product.seedMeta && (
+          <div class="p-4 rounded-xl bg-[#DBEAFE]/50 border border-[#1D4ED8] space-y-1 text-xs sm:text-sm">
+            <div class="font-semibold text-[#1E3A8A]">
+              {product.seedMeta.tagColor === 'AZURE_BLUE'
+                ? 'Seeds Act: Azure Blue SSCA Certified Seed Tag (9-Month Validity)'
+                : 'Seeds Act: Opal Green Truthfully Labelled (TL) Seed Tag'}
+            </div>
+            <div class="tabular-nums text-[#1C231F]">
+              Min. Germination: <strong>{product.seedMeta.minGerminationPct}%</strong> · Physical Purity: <strong>{product.seedMeta.physicalPurityPct}%</strong>
+            </div>
+          </div>
+        )}
+
+        <!-- Interactive Pack Size + Stock Freshness Island -->
+        <PackStockSelectorIsland
+          client:load
+          locale={locale}
+          product={product}
+          stockMap={stockMap}
+          alternatives={alternatives}
+        />
+
+        <!-- Incompatibility Alerts -->
+        {product.incompatibilityAlerts.length > 0 && (
+          <div class="p-4 rounded-xl bg-[#FEF3C7] border-l-4 border-[#B45309] space-y-1 text-sm text-[#78350F]">
+            <div class="font-semibold">{locale === 'kn' ? 'ಮಿಶ್ರಣ ಎಚ್ಚರಿಕೆ (Incompatibility Alert)' : 'Mixing & Incompatibility Alert'}</div>
+            {product.incompatibilityAlerts.map((alert) => (
+              <p>{t(alert, locale)}</p>
+            ))}
+          </div>
+        )}
+
+        <!-- 2x2 Quick Spec Grid + Dosage Table -->
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-4 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <div class="p-3 rounded-lg bg-[#FAF8F4]">
+              <div class="text-xs font-semibold text-[#434B46]">{locale === 'kn' ? 'ಶಿಫಾರಸು ಮಾಡಿದ ಬೆಳೆಗಳು' : 'Recommended Crops'}</div>
+              <div class="font-medium capitalize mt-0.5">{product.recommendedCropIds.join(', ')}</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#FAF8F4]">
+              <div class="text-xs font-semibold text-[#434B46]">{locale === 'kn' ? 'ಬಳಸುವ ವಿಧಾನ' : 'Application Method'}</div>
+              <div class="font-medium mt-0.5">{t(product.applicationMethod, locale)}</div>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-semibold text-base text-[#1C231F]">
+                {locale === 'kn' ? 'ಪ್ರಮಾಣ ಮತ್ತು ಬಳಕೆಯ ವಿವರ' : 'Verified Dosage & Usage Instructions'}
+              </h2>
+              <a
+                href={product.framework === 'CIBRC' ? `/calculators/pesticide?lang=${locale}` : `/calculators/fertilizer?lang=${locale}`}
+                class="text-sm font-semibold text-[#B5471E] underline"
+              >
+                {locale === 'kn' ? 'ನಿಮ್ಮ ಜಮೀನಿಗೆ ನಿಖರ ಪ್ರಮಾಣ ಲೆಕ್ಕ ಹಾಕಿ →' : 'Calculate Exact Dose for Your Land →'}
+              </a>
+            </div>
+            <p class="text-sm text-[#1C231F]">{t(product.dosageInstructions, locale)}</p>
+
+            {(product.labelDosages?.length ?? 0) > 0 && (
+              <div class="overflow-x-auto">
+                <table class="w-full text-xs sm:text-sm border border-[#D8D2C5] tabular-nums">
+                  <thead class="bg-[#F2EFE9]">
+                    <tr>
+                      <th class="p-2 text-left">Crop</th>
+                      <th class="p-2 text-left">Target</th>
+                      <th class="p-2 text-right">Label Dose/Acre</th>
+                      <th class="p-2 text-right">Water (L/ac)</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#EFECE4]">
+                    {(product.labelDosages ?? []).map((d) => (
+                      <tr>
+                        <td class="p-2 capitalize font-medium">{d.cropId}</td>
+                        <td class="p-2 capitalize">{d.targetProblemId.replace(/-/g, ' ')}</td>
+                        <td class="p-2 text-right font-semibold">
+                          {d.dosePerAcreMin === d.dosePerAcreMax ? d.dosePerAcreMin : `${d.dosePerAcreMin}–${d.dosePerAcreMax}`} {d.doseUnit}
+                        </td>
+                        <td class="p-2 text-right">{d.waterVolumePerAcreL} L</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+        </div>
+
+        <!-- Safety Precautions, PPE & Manufacturer -->
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-4 space-y-2 text-sm">
+          <h2 class="font-semibold text-base text-[#1C231F]">
+            {locale === 'kn' ? 'ಸುರಕ್ಷತಾ ಕ್ರಮಗಳು ಮತ್ತು ತಯಾರಕರ ವಿವರ' : 'Safety Precautions, PPE & Manufacturer'}
+          </h2>
+          <p class="text-[#1C231F]">{t(product.safetyPrecautions, locale)}</p>
+          {product.ppeRequired.length > 0 && (
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              {product.ppeRequired.map((ppe) => (
+                <span class="px-2.5 py-0.5 rounded-full bg-[#FAF8F4] border border-[#D8D2C5] text-xs font-semibold">{ppe}</span>
+              ))}
+            </div>
+          )}
+          <div class="text-xs text-[#434B46] pt-2 border-t border-[#EFECE4]">
+            <strong>{locale === 'kn' ? 'ತಯಾರಕರು:' : 'Manufacturer:'}</strong> {t(product.manufacturerInfo, locale)}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Bottom Offline Action Bar (Zero Cart / Zero Checkout) -->
+    <div class="fixed bottom-16 lg:bottom-0 inset-x-0 z-30 bg-white border-t border-[#D8D2C5] px-4 py-2.5 shadow-lg">
+      <div class="max-w-[1200px] mx-auto grid grid-cols-3 gap-2">
+        <a href={`tel:${STORE_PROFILE.phoneE164}`} class="btn-fluid bg-[#1F5137] text-white text-xs sm:text-sm">
+          {locale === 'kn' ? 'ಕರೆ ಮಾಡಿ' : 'Call Store'}
+        </a>
+        <a href={buildDirectionsUrl('two-wheeler')} target="_blank" rel="noopener noreferrer" class="btn-fluid bg-[#1A5296] text-white text-xs sm:text-sm">
+          {locale === 'kn' ? 'ದಾರಿ ತೋರಿಸಿ' : 'Directions'}
+        </a>
+        <a href={waQuick} target="_blank" rel="noopener noreferrer" class="btn-fluid bg-[#126E3C] text-white text-xs sm:text-sm">
+          {locale === 'kn' ? 'ವಾಟ್ಸಾಪ್' : 'WhatsApp'}
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

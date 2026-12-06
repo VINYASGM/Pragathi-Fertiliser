@@ -1,82 +1,76 @@
-# Architecture Document: Workspace Guardrails, Memory Substrate & Automated Review Gates
+# System Architecture Document: Pragathi Fertiliser
 
-## 1. High-Level Architecture Overview
+**Version:** 3.0.0  
+**Status:** Approved Stack & Architecture (`ADR-0007`)  
+**Stack:** Astro 5 (SSR/SSG) + TypeScript + Preact Islands + Tailwind CSS + SQLite + Service Worker PWA  
 
-The workspace integrates a complete closed-loop engineering system:
-1. **Antigravity Lifecycle Hooks**: Real-time safety gating, branch locking, shell sandboxing, syntax checking, and goal-exhaustion PR dispatch.
-2. **Memory Substrate**: Graphify AST topology (`.antigravity/graph.json`) and Obsidian Architecture Decision Records (`docs/adr/`).
-3. **Project Settings & Knowledge Injection**: Persistent knowledge mounting in Antigravity 2.0 with anti-hallucination planning invariants.
-4. **Behavioral Skills Suite**: 9 modular skills spanning Delivery Workflows, Cognitive Discipline, and Review Remediation.
-5. **Automated Review Gates (CodeRabbit)**: Automated PR creation on goal completion, static & AI auditing, and closed-loop remediation via `prd.json`.
+---
+
+## 1. Architectural Principles
+
+1. **Offline-First Retail Discovery, Zero E-Commerce**: Every route, component, and CTA drives physical store visits, phone calls, and WhatsApp consultations. Cart, checkout, payment, and online delivery abstractions are structurally absent.
+2. **Compliance-as-Middleware**: Statutory gates (CIB&RC bans, Rule 19(8) greenwash filter, FCO ceilings/incompatibilities, Seeds Act tags, 24h stock staleness degradation) run in shared pure TypeScript modules before rendering or calculation.
+3. **Astro Islands & `<80 KB` JS Budget**: Pages render as semantic SSR/SSG HTML with native `<details>` accordions and `0 KB` `tel:`/`wa.me` links; Preact islands hydrate only where interactivity is essential (Calculators, Search/Voice, Pack Stock Switcher, Bilingual Toggle, Lazy Map Facade).
+4. **Deterministic Pure Core**: All 7 calculators (`fertilizer`, `pesticide`, `seed`, `area`, `spray`, `cost`, `shc`) and search/compliance logic live in framework-agnostic TypeScript modules under `src/core/`, shared identically between Node TDD tests, Astro SSR pages, and offline PWA islands.
+5. **Bilingual Parity & Outdoor Ergonomics**: English (`EN`) and Kannada (`KN`) strings live in structured domain records (`LocalizedText`), paired with outdoor-contrast tokens (`#FAF8F4` alabaster, `#1C231F` charcoal-pine, `#1F5137` botanical green, `#126E3C` WhatsApp green) and fluid `≥48 px` touch targets.
+
+---
+
+## 2. High-Level System Topology
 
 ```mermaid
 flowchart TD
-    subgraph Antigravity Project Settings & Knowledge Mounting
-        Settings[".antigravity/settings.json"] -->|Mount Source 1| GJSON[".antigravity/graph.json"]
-        Settings -->|Mount Source 2| OADR["docs/adr/"]
-        Settings -->|Mount Source 3| OArch["docs/architecture/"]
-        Settings -->|Enforce Policy| PlanPol["requireGraphTopologyQuery = true"]
-        Settings -->|Configure Review Gate| RG["reviewGate + goalPolicy"]
+    Farmer["Farmer Browser (Budget Android / 3G-4G / Offline PWA)"] --> SW["Service Worker Cache (App Shell + 7 Calcs + Crops + Map Facade)"]
+    Farmer --> AstroEdge["Astro SSR / Static Router (13 Farmer Screens + /admin/stock)"]
+
+    subgraph Islands["Preact Interactive Islands (<80 KB gzip total)"]
+        SearchIsland["Bilingual + Kanglish + kn-IN Voice Search"]
+        PackStockIsland["PDP Pack-Size Selector & Live Freshness Stamp"]
+        CalcIslands["7 Offline-Capable Calculators + localStorage Drafts"]
+        StockCheckerIsland["/stock-check Matrix & In-Stock Substitutes"]
+        MapFacadeIsland["Static WebP Map Facade + Lazy Map Loader"]
     end
 
-    subgraph Behavioral Skills Suite [.agents/skills/]
-        W1["to-prd"] --> W2["design-an-interface"]
-        W2 --> W3["tdd"]
-        W3 --> W4["git-guardrails"]
-        
-        Remed["coderabbit-remediate"] --> W1
+    AstroEdge --> Islands
+
+    subgraph PureCore["Pure TypeScript Domain & Compliance Core (src/core/)"]
+        Compliance["Compliance Gate (S.O. 4294/5234(E), Rule 19(8), FCO Caps)"]
+        SearchCore["4-Layer Index & Kanglish Transliteration Engine"]
+        Agronomy["10 Karnataka Zones, Crop Stages & Symptom Matcher"]
+        Calcs["7 Verified Calculators + 2A 15G RTC Guardrail"]
+        StockTTL["4-State Stock & 24h Auto-Staleness Engine"]
     end
 
-    subgraph Memory & Context Substrate
-        Codebase[Source Code & Files] -->|AST Analysis| GExt[Graphify Engine]
-        GExt -->|JSON Graph| GJSON
-        GExt -->|Vault Notes & Canvas| OArch
-        
-        Dev[Architects / Developers] -->|Author & Maintain| OADR
-        OADR -.->|Wikilinks| OArch
+    Islands --> PureCore
+    AstroEdge --> PureCore
+
+    subgraph DataLayer["Data & Persistence Layer"]
+        SeedCatalog["Bilingual Catalogue, Crops, Zones, Brands, Licences (src/data/)"]
+        SQLiteDB["SQLite Store Stock DB (data/store.db) + /api/stock"]
     end
 
-    subgraph Execution Loop & Automated Review Gates
-        Model[Agent LLM Model] --> W1
-        PreInv[PreInvocation: knowledge-injector.js] -->|Inject Knowledge & Policy| Model
-        
-        W4 --> ToolDecision[Tool Step: git / run_command]
-        ToolDecision --> HookDispatch{Lifecycle Guard}
-        
-        HookDispatch -- PreToolUse --> BG[branch-guard.js]
-        HookDispatch -- PreToolUse --> SS[shell-sandbox.js]
-        HookDispatch -- PreToolUse (Commit) --> LE1[lint-enforcer.js]
-        
-        BG -->|Allow / Deny| Exec[Execute Tool]
-        SS -->|Allow / Deny / Ask| Exec
-        LE1 -->|Allow / Deny| Exec
-        
-        Exec --> PostCheck[PostToolUse: lint-enforcer.js]
-        PostCheck --> Model
-        
-        Model -- /goal Queue Exhausted --> StopHook{Stop Hooks}
-        StopHook --> LE2[lint-enforcer.js (stop)]
-        StopHook --> PRDisp["open-pr-on-goal.js<br/>(Push Feature Branch & Open PR)"]
-        
-        PRDisp --> GHPR["GitHub Pull Request"]
-        GHPR --> CR["CodeRabbit AI Review<br/>(.coderabbit.yaml)"]
-        CR -->|Review Comments: Complexity, Security, Bugs| CRLink["Review URL / Comments"]
-        CRLink --> Remed
-    end
+    PureCore --> SeedCatalog
+    StockTTL --> SQLiteDB
+    Staff["Store Staff (/admin/stock)"] --> SQLiteDB
 ```
 
 ---
 
-## 2. Review Gate & Remediation Subsystem
+## 3. Directory & Module Boundaries
 
-1. **Auto-PR Dispatch (`open-pr-on-goal.js`)**:
-   - Executes during the `Stop` event when `fullyIdle: true`.
-   - Confirms active branch is a feature branch and verifies commit history.
-   - Pushes branch and invokes `gh pr create` with `@coderabbitai review` tag.
-2. **CodeRabbit Audit Engine (`.coderabbit.yaml`)**:
-   - Audits cyclomatic complexity (> 10 threshold).
-   - Scans for security vulnerabilities and injection flaws.
-   - Flags logic bugs and unhandled exceptions with structured comments (`[CRITICAL]`, `[WARNING]`, `[SUGGESTION]`).
-3. **Review Parser & Remediation Pass (`parse-coderabbit-review.js` & `coderabbit-remediate`)**:
-   - Translates line-level findings into atomic `REMEDIATION-XXX` tasks in `prd.json`.
-   - Executes autonomous TDD remediation pass and pushes fixes back to the PR.
+- `src/contracts/`: Canonical TypeScript interfaces (`product.ts`, `stock.ts`, `calculator.ts`, `agronomy.ts`, `store.ts`).
+- `src/core/`: Pure domain logic (`compliance.ts`, `stockFreshness.ts`, `search.ts`, `calculators/{fertilizer,pesticide,seed,area,spray,cost,shc}.ts`).
+- `src/data/`: Agronomically grounded bilingual store datasets (`storeProfile.ts`, `taxonomy.ts`, `zones.ts`, `crops.ts`, `problems.ts`, `products.ts`, `brands.ts`, `stock-seed.json`).
+- `src/server/`: SQLite repository (`stockRepository.ts`) with automatic 24h TTL calculation and PIN-protected stock updates.
+- `src/components/`: Reusable Astro static UI (Layout, Mobile 4-Tab Thumb Nav, Top Header, Product Card, Toxicity Diamond, Alerts, Footer) + Preact islands (`islands/`).
+- `src/pages/`: All 13 farmer screens (`/`, `/products`, `/products/[category]`, `/products/[category]/[slug]`, `/crops`, `/crops/[crop]`, `/problems`, `/calculators/[tool]`, `/calculators/results`, `/stock-check`, `/visit-contact`, `/about`) + `/admin/stock` + `/api/stock`.
+- `public/`: `sw.js` (offline Service Worker), `manifest.webmanifest`, static WebP/SVG category & crop illustrations, and `<35 KB` Static Map Facade.
+- `tests/`: Automated unit, compliance, calculator, staleness, search, and route verification tests.
+
+---
+
+## 4. Workspace Governance & Safety Substrate
+
+- **Lifecycle Hooks (`.antigravity/hooks.json`)**: `branch-guard.js` (protects `main`), `shell-sandbox.js`, `lint-enforcer.js`, `knowledge-injector.js`, `open-pr-on-goal.js`.
+- **Memory Substrate**: `.antigravity/graph.json`, `docs/adr/` (`ADR-0001`–`ADR-0007`), `docs/architecture/`.
+- **Review Gates**: `.coderabbit.yaml` + `.agents/skills/`.

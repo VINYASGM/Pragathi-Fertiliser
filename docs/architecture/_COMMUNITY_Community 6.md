@@ -1,26 +1,40 @@
 ---
 type: community
-cohesion: 0.31
-members: 11
+cohesion: 0.08
+members: 25
 ---
 
 # Community 6
 
-**Cohesion:** 0.31 - loosely connected
-**Members:** 11 nodes
+**Cohesion:** 0.08 - loosely connected
+**Members:** 25 nodes
 
 ## Members
-- [[ASK_CONFIRMATION_PATTERNS]] - code - .antigravity/scripts/shell-sandbox.js
-- [[BLOCKED_COMMAND_PATTERNS]] - code - .antigravity/scripts/shell-sandbox.js
-- [[evaluateCommand()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isAuthorizedScratchDir()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isPathWithinWorkspace()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isSubPath()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isWindowsPath()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[main()_5]] - code - .antigravity/scripts/shell-sandbox.js
-- [[os]] - code - .antigravity/scripts/shell-sandbox.js
-- [[path_5]] - code - .antigravity/scripts/shell-sandbox.js
-- [[shell-sandbox.js]] - code - .antigravity/scripts/shell-sandbox.js
+- [[$schema]] - code - .agents/settings.json
+- [[.agentssettings.json]] - code - .agents/settings.json
+- [[autoRemediation]] - code - .agents/settings.json
+- [[automatedReviewEngine]] - code - .agents/settings.json
+- [[automatedReviewer]] - code - .agents/settings.json
+- [[baseBranch]] - code - .agents/settings.json
+- [[configPath]] - code - .agents/settings.json
+- [[disallowHallucinatedDependencies]] - code - .agents/settings.json
+- [[enabled]] - code - .agents/settings.json
+- [[enforceSurgicalEdits]] - code - .agents/settings.json
+- [[enforceTdd]] - code - .agents/settings.json
+- [[goalPolicy]] - code - .agents/settings.json
+- [[instructions_1]] - code - .agents/settings.json
+- [[instructions]] - code - .agents/settings.json
+- [[knowledgeSources]] - code - .agents/settings.json
+- [[name]] - code - .agents/settings.json
+- [[openPrOnExhaustion]] - code - .agents/settings.json
+- [[parserScript]] - code - .agents/settings.json
+- [[planningPolicy]] - code - .agents/settings.json
+- [[primaryContextSource]] - code - .agents/settings.json
+- [[requireGraphTopologyQuery]] - code - .agents/settings.json
+- [[reviewGate]] - code - .agents/settings.json
+- [[secondaryContextSource]] - code - .agents/settings.json
+- [[taskPrefix]] - code - .agents/settings.json
+- [[version]] - code - .agents/settings.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +42,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_6
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[shell-sandbox.js]] - degree 11, connects to 1 community
-- [[isPathWithinWorkspace()]] - degree 5, connects to 1 community

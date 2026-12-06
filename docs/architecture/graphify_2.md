@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Community 2"
-location: "L13"
+community: "Community 1"
+location: "L19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # graphify
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[keywords]] - `extends` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_1

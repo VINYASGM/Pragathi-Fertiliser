@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CalculatorResultsIsland from '../../components/islands/CalculatorResultsIsland';
+import { getLocaleFromCookieOrUrl } from '../../core/i18n';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+---
+<BaseLayout
+  title={locale === 'kn' ? 'ಕೃಷಿ ಸಾಮಗ್ರಿ ಯೋಜನೆ ಪಟ್ಟಿ' : 'Farm Input Plan Sheet'}
+  locale={locale}
+  activeTab="calculators"
+>
+  <div class="max-w-[1000px] mx-auto px-4 lg:px-8 py-6 space-y-5">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <a href={`/calculators/fertilizer?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಗಣಕಯಂತ್ರ' : 'Calculators'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ಯೋಜನೆ ಪಟ್ಟಿ' : 'Plan Summary'}</span>
+    </nav>
+
+    <h1 class="text-[26px] lg:text-[32px] font-semibold text-[#1C231F]">
+      {locale === 'kn' ? 'ನಿಮ್ಮ ಹೊಲದ ಗೊಬ್ಬರ ಮತ್ತು ಸಿಂಪಡಣೆ ಯೋಜನೆ' : 'Printable Farm Input Plan Sheet'}
+    </h1>
+
+    <CalculatorResultsIsland client:load locale={locale} />
+  </div>
+</BaseLayout>

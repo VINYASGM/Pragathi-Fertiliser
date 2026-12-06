@@ -1,0 +1,120 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchBarIsland from '../../components/islands/SearchBarIsland';
+import ProductCard from '../../components/ProductCard.astro';
+import { getLocaleFromCookieOrUrl, t } from '../../core/i18n';
+import { filterCompliantProducts } from '../../core/compliance';
+import { PRODUCTS } from '../../data/products';
+import { CROPS } from '../../data/crops';
+import { PROBLEMS } from '../../data/problems';
+import { DIVISIONS, SUBCATEGORIES } from '../../data/taxonomy';
+import { AUTHORIZED_BRANDS } from '../../data/storeProfile';
+import { getEffectiveStockMap } from '../../server/stockRepository';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+const stockMap = getEffectiveStockMap();
+
+const uniqueActives = Array.from(
+  new Map(compliantProducts.map((p) => [p.activeKey, p.activeIngredients])).entries()
+);
+const inStockPopular = compliantProducts
+  .filter((p) => p.packVariants.some((v) => stockMap[v.skuId]?.effectiveStatus === 'IN_STOCK'))
+  .slice(0, 6);
+---
+<BaseLayout title={locale === 'kn' ? 'ಉತ್ಪನ್ನಗಳ ಪಟ್ಟಿ' : 'Product Catalogue'} locale={locale} activeTab="products">
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-8">
+    <div class="space-y-3">
+      <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+        <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+        <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ಉತ್ಪನ್ನಗಳ ಪಟ್ಟಿ' : 'Products'}</span>
+      </nav>
+      <h1 class="text-[26px] lg:text-[34px] font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ಅಂಗಡಿ ಉತ್ಪನ್ನಗಳ ಪಟ್ಟಿ (18 ವಿಭಾಗಗಳು)' : 'Store Product Catalogue (18 Subcategories)'}
+      </h1>
+      <SearchBarIsland client:load locale={locale} products={compliantProducts} crops={CROPS} problems={PROBLEMS} />
+    </div>
+
+    <!-- 3 Major Division Cards -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+      {DIVISIONS.map((div) => {
+        const subcats = SUBCATEGORIES.filter((s) => s.division === div.id);
+        return (
+          <section class="bg-white border border-[#D8D2C5] rounded-xl p-5 flex flex-col justify-between gap-4">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-2">
+                <h2 class="text-xl font-semibold text-[#1F5137]">{t(div.name, locale)}</h2>
+                <span class="px-2 py-0.5 rounded bg-[#FAF8F4] border border-[#D8D2C5] text-xs font-semibold tabular-nums">
+                  {subcats.length}
+                </span>
+              </div>
+              <p class="text-sm text-[#434B46]">{t(div.description, locale)}</p>
+              <ul class="divide-y divide-[#EFECE4] border-t border-[#EFECE4]">
+                {subcats.map((sub) => {
+                  const count = compliantProducts.filter((p) => p.subcategory === sub.id).length;
+                  return (
+                    <li>
+                      <a href={`/products/${sub.id}?lang=${locale}`} class="flex items-center justify-between py-2.5 text-sm hover:text-[#1F5137]">
+                        <span class="font-medium text-[#1C231F]">{t(sub.name, locale)}</span>
+                        <span class="text-xs text-[#434B46] tabular-nums">{count} →</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+            <a href={`/products/${div.id}?lang=${locale}`} class="btn-fluid bg-[#1F5137] text-white text-sm w-full">
+              {locale === 'kn' ? `ಎಲ್ಲಾ ${div.name.kn} ನೋಡಿ` : `View All ${div.name.en}`}
+            </a>
+          </section>
+        );
+      })}
+    </div>
+
+    <!-- Multi-Facet Discovery Shortcuts (Brand, Active Ingredient, Crop, Problem) -->
+    <section class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-4">
+      <h2 class="text-lg font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ಬ್ರಾಂಡ್, ರಾಸಾಯನಿಕ, ಬೆಳೆ ಅಥವಾ ಸಮಸ್ಯೆ ಮೂಲಕ ಹುಡುಕಿ' : 'Explore by Brand, Active Ingredient, Crop or Problem'}
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <h3 class="text-xs font-semibold uppercase text-[#B5471E] mb-2">{locale === 'kn' ? 'ಬ್ರಾಂಡ್ ಮೂಲಕ (By Brand)' : 'By Brand'}</h3>
+          <div class="flex flex-wrap gap-1.5">
+            {AUTHORIZED_BRANDS.map((b) => (
+              <a href={`/products/all?brand=${b.id}&lang=${locale}`} class="px-3 py-1.5 rounded-full bg-[#FAF8F4] border border-[#D8D2C5] text-xs font-semibold hover:border-[#1F5137]">
+                {t(b.name, locale)}
+              </a>
+            ))}
+          </div>
+        </div>
+        <div>
+          <h3 class="text-xs font-semibold uppercase text-[#1F5137] mb-2">{locale === 'kn' ? 'ಮೂಲ ರಾಸಾಯನಿಕ (Active Molecule)' : 'By Active Ingredient'}</h3>
+          <div class="flex flex-wrap gap-1.5">
+            {uniqueActives.slice(0, 12).map(([key, label]) => (
+              <a href={`/products/all?active=${encodeURIComponent(key)}&lang=${locale}`} class="px-3 py-1.5 rounded-full bg-[#DCFCE7]/50 border border-[#15803D]/30 text-xs font-medium text-[#14532D] hover:border-[#15803D]">
+                {t(label, locale)}
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- In-Stock Showcase -->
+    <section class="space-y-3">
+      <div class="flex items-center justify-between">
+        <h2 class="text-xl font-semibold text-[#1C231F]">
+          {locale === 'kn' ? 'ಅಂಗಡಿಯಲ್ಲಿ ಈಗ ಲಭ್ಯವಿರುವ ಉತ್ಪನ್ನಗಳು' : 'Currently In-Stock Store Picks'}
+        </h2>
+        <a href={`/products/all?lang=${locale}`} class="text-sm font-semibold text-[#1F5137] underline">
+          {locale === 'kn' ? 'ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳು →' : 'View All Products →'}
+        </a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {inStockPopular.map((p) => (
+          <ProductCard product={p} stockMap={stockMap} locale={locale} />
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

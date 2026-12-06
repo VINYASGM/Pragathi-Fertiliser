@@ -18,9 +18,12 @@ secrets/
 
 # Cache & Build outputs
 .antigravity/.cache/
+.astro/
 graphify-out/
 dist/
 build/
+data/*.db
+data/*.db-*
 
 # Temporary / Scratch Tests & Coverage
 tests/temp/

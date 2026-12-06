@@ -1,31 +1,53 @@
 ---
 type: community
-cohesion: 0.12
-members: 16
+cohesion: 0.11
+members: 38
 ---
 
 # Community 3
 
-**Cohesion:** 0.12 - loosely connected
-**Members:** 16 nodes
+**Cohesion:** 0.11 - loosely connected
+**Members:** 38 nodes
 
 ## Members
-- [[$schema]] - code - .agents/settings.json
-- [[.agentssettings.json]] - code - .agents/settings.json
-- [[automatedReviewer]] - code - .agents/settings.json
-- [[baseBranch]] - code - .agents/settings.json
-- [[disallowHallucinatedDependencies]] - code - .agents/settings.json
-- [[goalPolicy]] - code - .agents/settings.json
-- [[instructions_1]] - code - .agents/settings.json
-- [[instructions]] - code - .agents/settings.json
-- [[knowledgeSources]] - code - .agents/settings.json
-- [[name]] - code - .agents/settings.json
-- [[openPrOnExhaustion]] - code - .agents/settings.json
-- [[planningPolicy]] - code - .agents/settings.json
-- [[primaryContextSource]] - code - .agents/settings.json
-- [[requireGraphTopologyQuery]] - code - .agents/settings.json
-- [[secondaryContextSource]] - code - .agents/settings.json
-- [[version]] - code - .agents/settings.json
+- [[ACTION_CHECKERS]] - code - .antigravity/scripts/branch-guard.js
+- [[GIT_GLOBAL_VALUE_FLAGS]] - code - .antigravity/scripts/branch-guard.js
+- [[PROTECTED_BRANCHES]] - code - .antigravity/scripts/branch-guard.js
+- [[SAFE_ENV_TEMPLATES]] - code - .antigravity/scripts/branch-guard.js
+- [[SENSITIVE_PATH_PATTERNS]] - code - .antigravity/scripts/branch-guard.js
+- [[branch-guard.js]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGhCli()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[checkGitAdd()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitCommit()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitPush()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitReset()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushDelete()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushRefspec()]] - code - .antigravity/scripts/branch-guard.js
+- [[dispatchPr()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[extractGitInvocation()]] - code - .antigravity/scripts/branch-guard.js
+- [[findSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[findTrackedSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[getCurrentGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[getDelimiterLength()]] - code - .antigravity/scripts/branch-guard.js
+- [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[getGitFileList()]] - code - .antigravity/scripts/branch-guard.js
+- [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[hasAnyCommits()]] - code - .antigravity/scripts/branch-guard.js
+- [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[inspectCommand()]] - code - .antigravity/scripts/branch-guard.js
+- [[isForcePushFlag()]] - code - .antigravity/scripts/branch-guard.js
+- [[isProtectedBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[isSensitiveFile()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[path]] - code - .antigravity/scripts/branch-guard.js
+- [[path_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[splitShellCommands()]] - code - .antigravity/scripts/branch-guard.js
+- [[{ execFileSync }]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[{ execSync, execFileSync }]] - code - .antigravity/scripts/branch-guard.js
+- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +55,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_3
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 8]]
-
-## Top bridge nodes
-- [[.agentssettings.json]] - degree 7, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # package.json
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[author]] - `contains` [EXTRACTED]
 - [[bin]] - `contains` [EXTRACTED]
+- [[dependencies]] - `contains` [EXTRACTED]
 - [[description]] - `contains` [EXTRACTED]
 - [[keywords]] - `contains` [EXTRACTED]
 - [[license]] - `contains` [EXTRACTED]
@@ -22,4 +23,4 @@ tags:
 - [[scripts]] - `contains` [EXTRACTED]
 - [[version_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

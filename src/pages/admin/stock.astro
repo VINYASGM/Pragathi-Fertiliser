@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AdminStockIsland from '../../components/islands/AdminStockIsland';
+import { getLocaleFromCookieOrUrl } from '../../core/i18n';
+import { filterCompliantProducts } from '../../core/compliance';
+import { PRODUCTS } from '../../data/products';
+import { getEffectiveStockMap } from '../../server/stockRepository';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+const stockMap = getEffectiveStockMap();
+---
+<BaseLayout title="Staff Stock Update Portal" locale={locale} activeTab="stock" hideBottomNav={true}>
+  <div class="max-w-[1000px] mx-auto px-4 lg:px-8 py-6 space-y-5">
+    <div class="p-4 rounded-xl bg-[#FDF3E3] border border-[#C47D12] space-y-1">
+      <h1 class="text-2xl font-semibold text-[#1C231F]">Store Staff Stock Update Portal (9 AM &amp; 3 PM)</h1>
+      <p class="text-sm text-[#434B46]">
+        Protected internal tool to update physical shelf &amp; godown stock. Every save stamps the exact current time; items older than 24 hours auto-degrade on the public site.
+      </p>
+    </div>
+
+    <AdminStockIsland client:load locale={locale} products={compliantProducts} initialStockMap={stockMap} />
+  </div>
+</BaseLayout>

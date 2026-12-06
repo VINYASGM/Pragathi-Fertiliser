@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="FCO 1985 Subsidized Fertilizer Bag Specimen Label Placeholder">
+  <rect width="360" height="220" rx="14" fill="#FAF8F4" stroke="#C5BEB0" stroke-width="2"/>
+  <rect x="14" y="14" width="332" height="30" rx="6" fill="#1F5137"/>
+  <text x="180" y="34" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">SPECIMEN BAG TAG · FCO 1985 &amp; iPOS</text>
+  <rect x="18" y="56" width="324" height="144" rx="8" fill="#FFFFFF" stroke="#D8D2C5" stroke-width="1.5"/>
+  <text x="32" y="80" font-family="sans-serif" font-size="12" font-weight="700" fill="#1F5137">Statutory Nutrient Grade &amp; MRP Notice</text>
+  <text x="32" y="102" font-family="sans-serif" font-size="10.5" fill="#1C231F">• Subsidized NPK / Urea billed via Aadhaar iPOS</text>
+  <text x="32" y="122" font-family="sans-serif" font-size="10.5" fill="#1C231F">• Zero Forced Bundling (S.O. 2106(E) Compliant)</text>
+  <text x="32" y="142" font-family="sans-serif" font-size="10.5" fill="#1C231F">• Do NOT mix DAP / Phosphate with ZnSO₄</text>
+  <rect x="32" y="156" width="296" height="28" rx="5" fill="#DCFCE7"/>
+  <text x="180" y="174" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#14532D">Verify printed bag MRP &amp; seal before loading</text>
+</svg>

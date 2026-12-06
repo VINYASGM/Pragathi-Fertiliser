@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="Seeds Act 1966 Certified and TL Seed Tag Specimen Placeholder">
+  <rect width="360" height="220" rx="14" fill="#FAF8F4" stroke="#C5BEB0" stroke-width="2"/>
+  <rect x="14" y="14" width="332" height="30" rx="6" fill="#1D4ED8"/>
+  <text x="180" y="34" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">SPECIMEN SEED TAG · SEEDS ACT 1966</text>
+  <rect x="20" y="56" width="152" height="142" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="96" y="82" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E3A8A">AZURE BLUE TAG</text>
+  <text x="96" y="104" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1E3A8A">Certified Seed</text>
+  <text x="96" y="130" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1E3A8A">Germination %</text>
+  <text x="96" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1E3A8A">Physical Purity %</text>
+  <text x="96" y="166" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1E3A8A">9-Month Validity</text>
+  <rect x="186" y="56" width="154" height="142" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+  <text x="263" y="82" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#14532D">OPAL GREEN TAG</text>
+  <text x="263" y="104" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#14532D">Truthfully Labelled</text>
+  <text x="263" y="130" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#14532D">Verify Lot Number</text>
+  <text x="263" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#14532D">&amp; Test Date</text>
+  <text x="263" y="176" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#14532D">Specimen Placeholder</text>
+</svg>

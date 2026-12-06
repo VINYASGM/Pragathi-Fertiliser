@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StockCheckerIsland from '../components/islands/StockCheckerIsland';
+import { getLocaleFromCookieOrUrl } from '../core/i18n';
+import { filterCompliantProducts } from '../core/compliance';
+import { PRODUCTS } from '../data/products';
+import { getEffectiveStockMap } from '../server/stockRepository';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+const stockMap = getEffectiveStockMap();
+---
+<BaseLayout
+  title={locale === 'kn' ? 'ದಾಸ್ತಾನು ಪರಿಶೀಲನೆ' : 'Product Availability Checker'}
+  locale={locale}
+  activeTab="stock"
+>
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-5">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ದಾಸ್ತಾನು ಪರಿಶೀಲನೆ' : 'Stock Checker'}</span>
+    </nav>
+
+    <div>
+      <h1 class="text-[26px] lg:text-[32px] font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ಪ್ಯಾಕ್ ಗಾತ್ರದ ಪ್ರಕಾರ ಅಂಗಡಿ ದಾಸ್ತಾನು ಪರಿಶೀಲಿಸಿ' : 'Check Store Availability by Exact Pack Size'}
+      </h1>
+      <p class="text-sm text-[#434B46] mt-1">
+        {locale === 'kn'
+          ? 'ಟ್ರ್ಯಾಕ್ಟರ್ ಅಥವಾ ಬೈಕ್‌ನಲ್ಲಿ ಹೊರಡುವ ಮುನ್ನ ಗೋದಾಮು ಮತ್ತು ಅಂಗಡಿಯ ಇಂದಿನ ದಾಸ್ತಾನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.'
+          : 'Verify pack-level shelf availability before travelling. Out-of-stock rows display verified in-stock equivalents.'}
+      </p>
+    </div>
+
+    <StockCheckerIsland
+      client:load
+      locale={locale}
+      products={compliantProducts}
+      initialStockMap={stockMap}
+      compactWidget={false}
+    />
+  </div>
+</BaseLayout>
