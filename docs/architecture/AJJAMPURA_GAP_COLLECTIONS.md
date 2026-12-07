@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/ajjampuraAgronomy.ts"
 type: "code"
-community: "Community 11"
+community: "Community 10"
 location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_10
 ---
 
 # AJJAMPURA_GAP_COLLECTIONS
@@ -15,4 +15,4 @@ tags:
 - [[ajjampura-agronomy.test.ts]] - `imports` [EXTRACTED]
 - [[ajjampuraAgronomy.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_10

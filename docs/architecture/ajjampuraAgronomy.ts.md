@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/ajjampuraAgronomy.ts"
 type: "code"
-community: "Community 11"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_10
 ---
 
 # ajjampuraAgronomy.ts
@@ -23,8 +23,7 @@ tags:
 - [[AjjampuraSoilProfile]] - `contains` [EXTRACTED]
 - [[SHC_MATCHER_RULES]] - `contains` [EXTRACTED]
 - [[ShcMatcherRule]] - `contains` [EXTRACTED]
-- [[SoilCropFinderIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[ajjampura-agronomy.test.ts]] - `imports_from` [EXTRACTED]
 - [[getActiveAjjampuraSeason()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_10

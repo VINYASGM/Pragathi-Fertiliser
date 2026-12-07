@@ -1,17 +1,19 @@
 ---
 type: community
-cohesion: 1.00
-members: 2
+cohesion: 0.50
+members: 4
 ---
 
 # Community 26
 
-**Cohesion:** 1.00 - tightly connected
-**Members:** 2 nodes
+**Cohesion:** 0.50 - moderately connected
+**Members:** 4 nodes
 
 ## Members
-- [[PRECACHE_URLS]] - code - public/sw.js
-- [[sw.js]] - code - public/sw.js
+- [[compatOptions]] - code - src/pages/calculators/compatibility.astro
+- [[compatibility.astro]] - code - src/pages/calculators/compatibility.astro
+- [[compliantProducts_2]] - code - src/pages/calculators/compatibility.astro
+- [[locale_3]] - code - src/pages/calculators/compatibility.astro
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +21,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_26
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 16]]
+
+## Top bridge nodes
+- [[compatibility.astro]] - degree 4, connects to 1 community

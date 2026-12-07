@@ -10,8 +10,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET()_1]] - code - src/pages/api/stock.ts
-- [[apistock.ts]] - code - src/pages/api/stock.ts
+- [[astro.config.mjs]] - code - astro.config.mjs
+- [[prefixStaticHtmlWithBase()]] - code - astro.config.mjs
 
 ## Live Query (requires Dataview plugin)
 

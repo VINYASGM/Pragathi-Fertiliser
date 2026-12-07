@@ -1,25 +1,22 @@
 ---
 type: community
-cohesion: 0.20
-members: 10
+cohesion: 0.29
+members: 7
 ---
 
 # Community 18
 
-**Cohesion:** 0.20 - loosely connected
-**Members:** 10 nodes
+**Cohesion:** 0.29 - loosely connected
+**Members:** 7 nodes
 
 ## Members
-- [[__dirname]] - code - tests/e2e/run-e2e.mjs
-- [[__filename]] - code - tests/e2e/run-e2e.mjs
-- [[forwardedArgs]] - code - tests/e2e/run-e2e.mjs
-- [[hasSkipBuildFlag]] - code - tests/e2e/run-e2e.mjs
-- [[rawArgs]] - code - tests/e2e/run-e2e.mjs
-- [[repoRoot]] - code - tests/e2e/run-e2e.mjs
-- [[run-e2e.mjs]] - code - tests/e2e/run-e2e.mjs
-- [[serverEntryPath]] - code - tests/e2e/run-e2e.mjs
-- [[testResult]] - code - tests/e2e/run-e2e.mjs
-- [[tierFiles]] - code - tests/e2e/run-e2e.mjs
+- [[app.json]] - code - docs/adr/.obsidian/app.json
+- [[attachmentFolderPath]] - code - docs/adr/.obsidian/app.json
+- [[livePreview]] - code - docs/adr/.obsidian/app.json
+- [[newFileLocation]] - code - docs/adr/.obsidian/app.json
+- [[promptDelete]] - code - docs/adr/.obsidian/app.json
+- [[showLineNumber]] - code - docs/adr/.obsidian/app.json
+- [[useMarkdownLinks]] - code - docs/adr/.obsidian/app.json
 
 ## Live Query (requires Dataview plugin)
 

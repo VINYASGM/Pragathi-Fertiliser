@@ -1,21 +1,17 @@
 ---
-source_file: "src/components/islands/SearchBarIsland.tsx"
+source_file: "src/components/islands/AdminStockIsland.tsx"
 type: "code"
-community: "Community 1"
-location: "L6"
+community: "Community 4"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # Props
 
 ## Connections
-- [[CropProfile]] - `references` [EXTRACTED]
-- [[Locale]] - `references` [EXTRACTED]
-- [[ProblemCard]] - `references` [EXTRACTED]
-- [[ProductRecord]] - `references` [EXTRACTED]
-- [[SearchBarIsland.tsx]] - `contains` [EXTRACTED]
+- [[AdminStockIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

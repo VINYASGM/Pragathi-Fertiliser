@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import type { Locale } from '../../contracts';
 import { buildWhatsappUrl } from '../../data/storeProfile';
+import { withBase } from '../../core/basePath';
 
 interface Props {
   locale: Locale;
@@ -42,7 +43,7 @@ export default function EnquiryFormIsland({ locale }: Props) {
     e.preventDefault();
     if (!name.trim() || !/^\d{10}$/.test(phone.trim())) return;
     try {
-      await fetch('/api/enquiry', {
+      await fetch(withBase('/api/enquiry'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

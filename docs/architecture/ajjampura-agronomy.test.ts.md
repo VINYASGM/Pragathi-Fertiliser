@@ -1,12 +1,12 @@
 ---
 source_file: "tests/ajjampura-agronomy.test.ts"
 type: "code"
-community: "Community 11"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_10
 ---
 
 # ajjampura-agronomy.test.ts
@@ -27,4 +27,4 @@ tags:
 - [[searchCatalog()]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_10

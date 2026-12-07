@@ -1,62 +1,62 @@
 ---
 type: community
-cohesion: 0.04
+cohesion: 0.12
 members: 47
 ---
 
 # Community 3
 
-**Cohesion:** 0.04 - loosely connected
+**Cohesion:** 0.12 - loosely connected
 **Members:** 47 nodes
 
 ## Members
-- [[@astrojsnode_1]] - concept - package.json
-- [[@astrojsnode]] - code - package.json
-- [[@astrojspreact_1]] - concept - package.json
-- [[@astrojspreact]] - code - package.json
-- [[@tailwindcssvite]] - code - package.json
-- [[@tailwindcssvite_1]] - concept - package.json
-- [[@typesbetter-sqlite3]] - code - package.json
-- [[@typesbetter-sqlite3_1]] - concept - package.json
-- [[agritech]] - concept - package.json
-- [[antigravity]] - concept - package.json
-- [[astro_1]] - concept - package.json
-- [[astro]] - code - package.json
-- [[author]] - code - package.json
-- [[better-sqlite3_1]] - concept - package.json
-- [[better-sqlite3]] - code - package.json
-- [[bin]] - code - package.json
-- [[build]] - code - package.json
-- [[dependencies]] - code - package.json
-- [[description]] - code - package.json
-- [[dev]] - code - package.json
-- [[graphify]] - code - package.json
-- [[graphify_1]] - code - package.json
-- [[graphify_2]] - concept - package.json
-- [[guardrails]] - concept - package.json
-- [[karnataka]] - concept - package.json
-- [[keywords]] - code - package.json
-- [[license]] - code - package.json
-- [[main]] - code - package.json
-- [[name_2]] - code - package.json
-- [[obsidian]] - concept - package.json
-- [[package.json]] - code - package.json
-- [[preact]] - code - package.json
-- [[preact_1]] - concept - package.json
-- [[preview]] - code - package.json
-- [[pwa]] - concept - package.json
-- [[scripts]] - code - package.json
-- [[tailwindcss]] - code - package.json
-- [[tailwindcss_1]] - concept - package.json
-- [[test]] - code - package.json
-- [[testhooks]] - code - package.json
-- [[testunit]] - code - package.json
-- [[tsx]] - code - package.json
-- [[tsx_1]] - concept - package.json
-- [[typecheck]] - code - package.json
-- [[typescript]] - code - package.json
-- [[typescript_1]] - concept - package.json
-- [[version_2]] - code - package.json
+- [[AnchorInfo]] - code - tests/e2e/harness.ts
+- [[HtmlFetchResult]] - code - tests/e2e/harness.ts
+- [[IslandInfo]] - code - tests/e2e/harness.ts
+- [[IsolatedServer]] - code - tests/e2e/harness.ts
+- [[JsonFetchResult]] - code - tests/e2e/harness.ts
+- [[PackSelectorProps]] - code - tests/e2e/tier1.test.ts
+- [[REPO_ROOT]] - code - tests/e2e/harness.ts
+- [[STORE_CONSTANTS]] - code - tests/e2e/harness.ts
+- [[SearchIslandProps]] - code - tests/e2e/tier1.test.ts
+- [[SearchIslandProps_1]] - code - tests/e2e/tier2.test.ts
+- [[SearchIslandProps_2]] - code - tests/e2e/tier3.test.ts
+- [[StockApiItem]] - code - tests/e2e/tier1.test.ts
+- [[StockApiItem_1]] - code - tests/e2e/tier2.test.ts
+- [[StockApiItem_2]] - code - tests/e2e/tier3.test.ts
+- [[StockApiItem_3]] - code - tests/e2e/tier4.test.ts
+- [[StockStatusValue]] - code - tests/e2e/harness.ts
+- [[__dirname_1]] - code - tests/e2e/harness.ts
+- [[__filename_1]] - code - tests/e2e/harness.ts
+- [[assertHasKannadaUnicode()]] - code - tests/e2e/harness.ts
+- [[assertNoGreenwash()]] - code - tests/e2e/harness.ts
+- [[assertNoThirdPartyTrackers()]] - code - tests/e2e/harness.ts
+- [[assertSafeExternalLinks()]] - code - tests/e2e/harness.ts
+- [[assertZeroEcommerce()]] - code - tests/e2e/harness.ts
+- [[decodeHtmlEntities()]] - code - tests/e2e/harness.ts
+- [[extractAnchors()]] - code - tests/e2e/harness.ts
+- [[extractHtmlLang()]] - code - tests/e2e/harness.ts
+- [[extractIframes()]] - code - tests/e2e/harness.ts
+- [[extractImgSrcs()]] - code - tests/e2e/harness.ts
+- [[extractIslandProps()]] - code - tests/e2e/harness.ts
+- [[extractIslands()]] - code - tests/e2e/harness.ts
+- [[extractMainHtml()]] - code - tests/e2e/harness.ts
+- [[extractPasswordInputs()]] - code - tests/e2e/harness.ts
+- [[extractStylesheetHrefs()]] - code - tests/e2e/harness.ts
+- [[extractSwPrecacheUrls()]] - code - tests/e2e/harness.ts
+- [[extractTitle()]] - code - tests/e2e/harness.ts
+- [[getAttr()]] - code - tests/e2e/harness.ts
+- [[harness.ts]] - code - tests/e2e/harness.ts
+- [[measureRouteBundleGz()]] - code - tests/e2e/harness.ts
+- [[reviveArray()]] - code - tests/e2e/harness.ts
+- [[reviveObject()]] - code - tests/e2e/harness.ts
+- [[reviveTuple()]] - code - tests/e2e/harness.ts
+- [[startIsolatedServer()]] - code - tests/e2e/harness.ts
+- [[stripHtmlTags()]] - code - tests/e2e/harness.ts
+- [[tier1.test.ts]] - code - tests/e2e/tier1.test.ts
+- [[tier2.test.ts]] - code - tests/e2e/tier2.test.ts
+- [[tier3.test.ts]] - code - tests/e2e/tier3.test.ts
+- [[tier4.test.ts]] - code - tests/e2e/tier4.test.ts
 
 ## Live Query (requires Dataview plugin)
 

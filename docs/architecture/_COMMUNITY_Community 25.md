@@ -10,10 +10,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[UI_LABELS]] - code - src/core/i18n.ts
-- [[getLocaleFromCookieOrUrl()]] - code - src/core/i18n.ts
-- [[i18n.ts]] - code - src/core/i18n.ts
-- [[t()]] - code - src/core/i18n.ts
+- [[compliantProducts]] - code - src/pages/admin/stock.astro
+- [[locale_1]] - code - src/pages/admin/stock.astro
+- [[stock.astro]] - code - src/pages/admin/stock.astro
+- [[stockMap]] - code - src/pages/admin/stock.astro
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[i18n.ts]] - degree 6, connects to 3 communities
+- [[stock.astro]] - degree 4, connects to 1 community

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'preact/hooks';
 import type { Locale, ProductRecord } from '../../contracts';
+import { withBase } from '../../core/basePath';
 import {
   AJJAMPURA_SOIL_PROFILES,
   SHC_MATCHER_RULES,
@@ -115,7 +116,7 @@ export default function SoilCropFinderIsland({ locale, products }: Props) {
               : 'Find Exact Inputs for Your Crop, Soil & Soil Health Card'}
           </h2>
         </div>
-        <a href={`/crops/${activeCrop.slug}?lang=${locale}`} class="text-sm font-semibold text-[#B5471E] underline">
+        <a href={withBase(`/crops/${activeCrop.slug}?lang=${locale}`)} class="text-sm font-semibold text-[#B5471E] underline">
           {locale === 'kn'
             ? `${activeCrop.name.kn} ಸಂಪೂರ್ಣ ಹಂತ ನೋಡಿ →`
             : `Full ${activeCrop.name.en} Stage Guide →`}
@@ -225,7 +226,7 @@ export default function SoilCropFinderIsland({ locale, products }: Props) {
               >
                 <div>
                   <a
-                    href={`/products/${prod.subcategory}/${prod.slug}?lang=${locale}`}
+                    href={withBase(`/products/${prod.subcategory}/${prod.slug}?lang=${locale}`)}
                     class="font-semibold text-sm text-[#1C231F] hover:underline block"
                   >
                     {locale === 'kn' ? prod.name.kn : prod.name.en}
@@ -236,7 +237,7 @@ export default function SoilCropFinderIsland({ locale, products }: Props) {
                 </div>
                 <div class="flex items-center justify-between gap-2 pt-1">
                   <a
-                    href={`/products/${prod.subcategory}/${prod.slug}?lang=${locale}`}
+                    href={withBase(`/products/${prod.subcategory}/${prod.slug}?lang=${locale}`)}
                     class="text-xs font-semibold text-[#1F5137] underline"
                   >
                     {locale === 'kn' ? 'ವಿವರ ನೋಡಿ' : 'Details'}
@@ -315,7 +316,7 @@ export default function SoilCropFinderIsland({ locale, products }: Props) {
               return (
                 <a
                   key={prod.id}
-                  href={`/products/${prod.subcategory}/${prod.slug}?lang=${locale}`}
+                  href={withBase(`/products/${prod.subcategory}/${prod.slug}?lang=${locale}`)}
                   class="px-3 py-1.5 rounded-lg bg-white border border-[#1D4ED8]/30 text-xs font-semibold text-[#1E3A8A] hover:border-[#1E3A8A]"
                 >
                   {locale === 'kn' ? prod.name.kn : prod.name.en} ({v.packLabel} · ₹{v.indicativePriceInr}) →

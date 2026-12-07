@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/stock.ts"
 type: "code"
-community: "Community 13"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_12
 ---
 
 # contracts/stock.ts
@@ -28,4 +28,4 @@ tags:
 - [[StockUpdateResult]] - `contains` [EXTRACTED]
 - [[contractsindex.ts]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_12

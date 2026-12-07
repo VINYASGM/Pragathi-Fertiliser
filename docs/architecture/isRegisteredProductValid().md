@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/pure.ts"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L546"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # isRegisteredProductValid()
@@ -17,4 +17,4 @@ tags:
 - [[pure.ts]] - `contains` [EXTRACTED]
 - [[validateProductCompliance()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

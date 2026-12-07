@@ -1,21 +1,20 @@
 ---
 type: community
-cohesion: 0.47
-members: 6
+cohesion: 0.40
+members: 5
 ---
 
 # Community 22
 
-**Cohesion:** 0.47 - moderately connected
-**Members:** 6 nodes
+**Cohesion:** 0.40 - moderately connected
+**Members:** 5 nodes
 
 ## Members
-- [[LandAreaInput]] - code - src/contracts/calculator.ts
-- [[LandConversionResult]] - code - src/contracts/calculator.ts
-- [[ROUND2()]] - code - src/core/calculators/area.ts
-- [[ROUND4()]] - code - src/core/calculators/area.ts
-- [[area.ts]] - code - src/core/calculators/area.ts
-- [[convertLandArea()]] - code - src/core/calculators/area.ts
+- [[BASE]] - code - public/sw.js
+- [[PRECACHE_ROUTES]] - code - public/sw.js
+- [[PRECACHE_URLS]] - code - public/sw.js
+- [[sw.js]] - code - public/sw.js
+- [[withSwBase()]] - code - public/sw.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +22,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_22
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[area.ts]] - degree 7, connects to 2 communities
-- [[LandConversionResult]] - degree 3, connects to 2 communities
-- [[LandAreaInput]] - degree 2, connects to 1 community

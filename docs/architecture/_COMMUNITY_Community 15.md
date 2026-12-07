@@ -1,30 +1,25 @@
 ---
 type: community
-cohesion: 0.21
-members: 15
+cohesion: 0.24
+members: 10
 ---
 
 # Community 15
 
-**Cohesion:** 0.21 - loosely connected
-**Members:** 15 nodes
+**Cohesion:** 0.24 - loosely connected
+**Members:** 10 nodes
 
 ## Members
-- [[BIO_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
-- [[CHEM_CLASS_LABELS]] - code - src/core/calculators/compatibilityPure.ts
-- [[COMPATIBILITY_RULES]] - code - src/core/calculators/compatibilityPure.ts
-- [[CompatibilityRule]] - code - src/core/calculators/compatibilityPure.ts
-- [[PHOSPHATE_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
-- [[STANDARD_WALES_MIXING_ORDER]] - code - src/core/calculators/compatibilityPure.ts
-- [[SULPHATE_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
-- [[checkTankMixCompatibility()]] - code - src/core/calculators/compatibility.ts
-- [[checkTankMixCompatibilityWithCatalog()]] - code - src/core/calculators/compatibilityPure.ts
-- [[classifyFertilizerOrConditioner()]] - code - src/core/calculators/compatibilityPure.ts
-- [[classifyProduct()]] - code - src/core/calculators/compatibilityPure.ts
-- [[compatibility.ts]] - code - src/core/calculators/compatibility.ts
-- [[compatibilityPure.ts]] - code - src/core/calculators/compatibilityPure.ts
-- [[evaluateEnvironmentCautions()]] - code - src/core/calculators/compatibilityPure.ts
-- [[getWalesBucket()]] - code - src/core/calculators/compatibilityPure.ts
+- [[..componentsProductCard.astro]] - code - src/components/ProductCard.astro
+- [[..componentsSeasonalBanner.astro]] - code - src/components/SeasonalBanner.astro
+- [[..datastoreProfile]] - code - src/data/storeProfile
+- [[categoryindex.astro]] - code - src/pages/products/[category]/index.astro
+- [[crop.astro]] - code - src/pages/crops/[crop].astro
+- [[about.astro]] - code - src/pages/about.astro
+- [[getStaticPaths()_1]] - code - src/pages/crops/[crop].astro
+- [[getStaticPaths()_3]] - code - src/pages/products/[category]/index.astro
+- [[pagesindex.astro]] - code - src/pages/index.astro
+- [[productsindex.astro]] - code - src/pages/products/index.astro
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,7 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[compatibility.ts]] - degree 6, connects to 1 community
+- [[..datastoreProfile]] - degree 8, connects to 4 communities
+- [[..componentsProductCard.astro]] - degree 5, connects to 1 community
+- [[pagesindex.astro]] - degree 4, connects to 1 community
+- [[categoryindex.astro]] - degree 4, connects to 1 community
+- [[crop.astro]] - degree 3, connects to 1 community

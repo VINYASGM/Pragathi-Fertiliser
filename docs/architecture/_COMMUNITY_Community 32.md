@@ -1,16 +1,17 @@
 ---
 type: community
 cohesion: 1.00
-members: 1
+members: 2
 ---
 
 # Community 32
 
 **Cohesion:** 1.00 - tightly connected
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[..stylesglobal.css]] - code - src/styles/global.css
+- [[GET()_1]] - code - src/pages/api/stock.ts
+- [[apistock.ts]] - code - src/pages/api/stock.ts
 
 ## Live Query (requires Dataview plugin)
 

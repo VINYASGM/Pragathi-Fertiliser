@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'preact/hooks';
 import type { CropProfile, Locale, ProblemCard, ProductRecord } from '../../contracts';
 import { searchCatalog } from '../../core/search';
+import { withBase } from '../../core/basePath';
 import { buildWhatsappUrl } from '../../data/storeProfile';
 
 interface Props {
@@ -165,7 +166,7 @@ export default function SearchBarIsland({
                     {results.products.slice(0, 6).map((p) => (
                       <li key={p.id}>
                         <a
-                          href={`/products/${p.subcategory}/${p.slug}?lang=${locale}`}
+                          href={withBase(`/products/${p.subcategory}/${p.slug}?lang=${locale}`)}
                           class="flex items-center justify-between py-2.5 hover:bg-[#FAF8F4] px-2 rounded"
                         >
                           <div>
@@ -191,7 +192,7 @@ export default function SearchBarIsland({
                     {results.activeIngredients.map((a) => (
                       <a
                         key={a.activeKey}
-                        href={`/products?q=${encodeURIComponent(a.activeKey)}&lang=${locale}`}
+                        href={withBase(`/products?q=${encodeURIComponent(a.activeKey)}&lang=${locale}`)}
                         class="px-2.5 py-1 rounded-full bg-[#DCFCE7] text-[#14532D] text-xs font-semibold"
                       >
                         {a.label} ({a.productCount})
@@ -210,7 +211,7 @@ export default function SearchBarIsland({
                     {results.crops.map((c) => (
                       <a
                         key={c.id}
-                        href={`/crops/${c.slug}?lang=${locale}`}
+                        href={withBase(`/crops/${c.slug}?lang=${locale}`)}
                         class="px-3 py-1.5 rounded-lg bg-[#FDF3E3] border border-[#C47D12] text-xs font-semibold text-[#1C231F]"
                       >
                         {locale === 'kn' ? c.name.kn : c.name.en}
@@ -229,7 +230,7 @@ export default function SearchBarIsland({
                     {results.problems.map((pr) => (
                       <li key={pr.id}>
                         <a
-                          href={`/problems?problem=${pr.id}&lang=${locale}`}
+                          href={withBase(`/problems?problem=${pr.id}&lang=${locale}`)}
                           class="block px-2 py-1.5 rounded bg-[#FAF8F4] hover:bg-[#F2EFE9] font-medium text-[#1C231F]"
                         >
                           {locale === 'kn' ? pr.title.kn : pr.title.en}

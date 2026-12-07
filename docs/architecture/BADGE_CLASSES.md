@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/PackStockSelectorIsland.tsx"
 type: "code"
-community: "Community 1"
-location: "L13"
+community: "Community 4"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # BADGE_CLASSES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PackStockSelectorIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,5 +1,8 @@
-const CACHE_NAME = 'pragathi-agri-v5';
-const PRECACHE_URLS = [
+const CACHE_NAME = 'pragathi-agri-v6';
+const BASE = self.location.pathname.replace(/\/sw\.js$/, '');
+const withSwBase = (p) => `${BASE}${p === '/' ? '/' : p}`;
+
+const PRECACHE_ROUTES = [
   '/',
   '/products',
   '/crops',
@@ -21,6 +24,7 @@ const PRECACHE_URLS = [
   '/images/products/pouch.svg',
   '/images/products/accessory.svg',
 ];
+const PRECACHE_URLS = PRECACHE_ROUTES.map(withSwBase);
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -42,13 +46,15 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  // Stock endpoints stay network-first so stale stock is never silently masked
-  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/stock-check') || url.pathname.startsWith('/admin')) {
+  if (
+    url.pathname.startsWith(withSwBase('/api/')) ||
+    url.pathname.startsWith(withSwBase('/stock-check')) ||
+    url.pathname.startsWith(withSwBase('/admin'))
+  ) {
     event.respondWith(fetch(req).catch(() => caches.match(req)));
     return;
   }
 
-  // Static assets & agronomic / calculator pages: stale-while-revalidate
   event.respondWith(
     caches.match(req).then((cached) => {
       const networkFetch = fetch(req)

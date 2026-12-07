@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/SoilCropFinderIsland.tsx"
 type: "code"
-community: "Community 11"
-location: "L34"
+community: "Community 4"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_4
 ---
 
 # FINDER_CROPS
@@ -15,4 +15,4 @@ tags:
 - [[SoilCropFinderIsland()]] - `references` [EXTRACTED]
 - [[SoilCropFinderIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_4

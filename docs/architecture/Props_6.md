@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/islands/EnquiryFormIsland.tsx"
+source_file: "src/components/islands/PackStockSelectorIsland.tsx"
 type: "code"
-community: "Community 1"
-location: "L5"
+community: "Community 4"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # Props
 
 ## Connections
-- [[EnquiryFormIsland.tsx]] - `contains` [EXTRACTED]
+- [[PackStockSelectorIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

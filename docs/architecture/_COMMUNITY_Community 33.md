@@ -10,7 +10,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[calculatorsindex.astro]] - code - src/pages/calculators/index.astro
+- [[.StockBadge.astro]] - code - src/components/StockBadge.astro
 
 ## Live Query (requires Dataview plugin)
 

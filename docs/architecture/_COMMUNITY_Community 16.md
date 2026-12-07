@@ -1,28 +1,25 @@
 ---
 type: community
-cohesion: 0.18
-members: 13
+cohesion: 0.20
+members: 10
 ---
 
 # Community 16
 
-**Cohesion:** 0.18 - loosely connected
-**Members:** 13 nodes
+**Cohesion:** 0.20 - loosely connected
+**Members:** 10 nodes
 
 ## Members
-- [[AgroClimaticZone]] - code - src/contracts/agronomy.ts
-- [[CalculatorCropOption]] - code - src/contracts/calculator.ts
-- [[CostCalcOutput]] - code - src/contracts/calculator.ts
-- [[CostCarrierComparisonRow]] - code - src/contracts/calculator.ts
-- [[CropGroupId]] - code - src/contracts/agronomy.ts
-- [[CropStageGuide]] - code - src/contracts/agronomy.ts
-- [[FertilizerCalcOutput]] - code - src/contracts/calculator.ts
-- [[FertilizerLineResult]] - code - src/contracts/calculator.ts
-- [[KarnatakaZoneNumber]] - code - src/contracts/agronomy.ts
-- [[LocalizedText]] - code - src/contracts/product.ts
-- [[ProblemCategory]] - code - src/contracts/agronomy.ts
-- [[SeasonId]] - code - src/contracts/agronomy.ts
-- [[agronomy.ts]] - code - src/contracts/agronomy.ts
+- [[..corei18n]] - code - src/core/i18n
+- [[compliantProducts_4]] - code - src/pages/soil-finder.astro
+- [[cropsindex.astro]] - code - src/pages/crops/index.astro
+- [[locale_4]] - code - src/pages/calculators/results.astro
+- [[locale_6]] - code - src/pages/soil-finder.astro
+- [[locale_8]] - code - src/pages/visit-contact.astro
+- [[results.astro]] - code - src/pages/calculators/results.astro
+- [[soil-finder.astro]] - code - src/pages/soil-finder.astro
+- [[t()_1]] - code - src/pages/crops/index.astro
+- [[visit-contact.astro]] - code - src/pages/visit-contact.astro
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[LocalizedText]] - degree 23, connects to 7 communities
-- [[agronomy.ts]] - degree 11, connects to 2 communities
-- [[CalculatorCropOption]] - degree 2, connects to 1 community
-- [[CostCalcOutput]] - degree 2, connects to 1 community
-- [[CostCarrierComparisonRow]] - degree 2, connects to 1 community
+- [[..corei18n]] - degree 16, connects to 8 communities
+- [[visit-contact.astro]] - degree 3, connects to 1 community

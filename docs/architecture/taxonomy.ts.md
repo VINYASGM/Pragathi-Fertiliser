@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/taxonomy.ts"
 type: "code"
-community: "Community 2"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_7
 ---
 
 # taxonomy.ts
@@ -16,4 +16,4 @@ tags:
 - [[SUBCATEGORIES]] - `contains` [EXTRACTED]
 - [[routes-and-budget.test.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_7

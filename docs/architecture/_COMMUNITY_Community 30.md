@@ -1,16 +1,17 @@
 ---
 type: community
 cohesion: 1.00
-members: 1
+members: 2
 ---
 
 # Community 30
 
 **Cohesion:** 1.00 - tightly connected
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[astro.config.mjs]] - code - astro.config.mjs
+- [[KARNATAKA_ZONES]] - code - src/data/zones.ts
+- [[zones.ts]] - code - src/data/zones.ts
 
 ## Live Query (requires Dataview plugin)
 

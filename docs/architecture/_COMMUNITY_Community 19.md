@@ -1,22 +1,22 @@
 ---
 type: community
-cohesion: 0.29
+cohesion: 0.38
 members: 7
 ---
 
 # Community 19
 
-**Cohesion:** 0.29 - loosely connected
+**Cohesion:** 0.38 - loosely connected
 **Members:** 7 nodes
 
 ## Members
-- [[app.json]] - code - docs/adr/.obsidian/app.json
-- [[attachmentFolderPath]] - code - docs/adr/.obsidian/app.json
-- [[livePreview]] - code - docs/adr/.obsidian/app.json
-- [[newFileLocation]] - code - docs/adr/.obsidian/app.json
-- [[promptDelete]] - code - docs/adr/.obsidian/app.json
-- [[showLineNumber]] - code - docs/adr/.obsidian/app.json
-- [[useMarkdownLinks]] - code - docs/adr/.obsidian/app.json
+- [[fs_3]] - code - scripts/graphify-cli.js
+- [[graphify-cli.js]] - code - scripts/graphify-cli.js
+- [[main()_6]] - code - scripts/graphify-cli.js
+- [[parseArgs()]] - code - scripts/graphify-cli.js
+- [[path_6]] - code - scripts/graphify-cli.js
+- [[runPython()]] - code - scripts/graphify-cli.js
+- [[{ spawnSync }]] - code - scripts/graphify-cli.js
 
 ## Live Query (requires Dataview plugin)
 

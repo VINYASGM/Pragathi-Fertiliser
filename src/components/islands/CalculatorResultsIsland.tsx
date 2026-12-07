@@ -7,6 +7,7 @@ import type {
   SprayCalcOutput,
 } from '../../contracts';
 import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../../data/storeProfile';
+import { withBase } from '../../core/basePath';
 
 interface Props {
   locale: Locale;
@@ -42,7 +43,7 @@ export default function CalculatorResultsIsland({ locale }: Props) {
             ? 'ಯಾವುದೇ ಉಳಿಸಿದ ಲೆಕ್ಕಾಚಾರ ಕಂಡುಬಂದಿಲ್ಲ. ಮೊದಲು ಗೊಬ್ಬರ ಅಥವಾ ಕೀಟನಾಶಕ ಕ್ಯಾಲ್ಕುಲೇಟರ್ ಬಳಸಿ.'
             : 'No saved calculation found yet. Run the Fertilizer or Pesticide Calculator first.'}
         </p>
-        <a href={`/calculators/fertilizer?lang=${locale}`} class="btn-fluid bg-[#1F5137] text-white text-sm">
+        <a href={withBase(`/calculators/fertilizer?lang=${locale}`)} class="btn-fluid bg-[#1F5137] text-white text-sm">
           {locale === 'kn' ? 'ಕ್ಯಾಲ್ಕುಲೇಟರ್ ತೆರೆಯಿರಿ' : 'Open Fertilizer Calculator'}
         </a>
       </div>
@@ -66,7 +67,7 @@ export default function CalculatorResultsIsland({ locale }: Props) {
           </h2>
         </div>
         <div class="flex gap-2">
-          <a href={`/calculators/fertilizer?lang=${locale}`} class="min-h-[44px] px-4 rounded-lg border border-[#7A7366] text-sm font-semibold inline-flex items-center">
+          <a href={withBase(`/calculators/fertilizer?lang=${locale}`)} class="min-h-[44px] px-4 rounded-lg border border-[#7A7366] text-sm font-semibold inline-flex items-center">
             {locale === 'kn' ? 'ತಿದ್ದುಪಡಿ ಮಾಡಿ' : 'Edit Inputs'}
           </a>
           <button type="button" onClick={() => window.print()} class="min-h-[44px] px-4 rounded-lg bg-[#FAF8F4] border border-[#1F5137] text-[#1F5137] text-sm font-semibold">

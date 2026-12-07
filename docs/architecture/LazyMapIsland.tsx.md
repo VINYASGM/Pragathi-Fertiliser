@@ -1,23 +1,20 @@
 ---
 source_file: "src/components/islands/LazyMapIsland.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # LazyMapIsland.tsx
 
 ## Connections
 - [[LazyMapIsland()]] - `contains` [EXTRACTED]
-- [[Locale]] - `imports` [EXTRACTED]
-- [[Props]] - `contains` [EXTRACTED]
-- [[STORE_PROFILE]] - `imports` [EXTRACTED]
-- [[buildDirectionsUrl()]] - `imports` [EXTRACTED]
-- [[contractsindex.ts]] - `imports_from` [EXTRACTED]
-- [[storeProfile.ts]] - `imports_from` [EXTRACTED]
+- [[Props_5]] - `contains` [EXTRACTED]
+- [[basePath.ts]] - `imports_from` [EXTRACTED]
+- [[withBase()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks';
 import type { Locale } from '../../contracts';
 import { buildDirectionsUrl, STORE_PROFILE } from '../../data/storeProfile';
+import { withBase } from '../../core/basePath';
 
 interface Props {
   locale: Locale;
@@ -26,7 +27,7 @@ export default function LazyMapIsland({ locale }: Props) {
         {!liveMapLoaded ? (
           <>
             <img
-              src={STORE_PROFILE.mapFacadeSrc}
+              src={withBase(STORE_PROFILE.mapFacadeSrc)}
               alt={locale === 'kn' ? 'ಪ್ರಗತಿ ಫರ್ಟಿಲೈಸರ್ ನಕ್ಷೆ' : 'Pragathi Fertiliser Store Map'}
               class="w-full h-full object-cover"
               width="640"

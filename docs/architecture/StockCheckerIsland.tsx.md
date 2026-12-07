@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/StockCheckerIsland.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # StockCheckerIsland.tsx
@@ -16,12 +16,8 @@ tags:
 - [[BADGE_LABEL]] - `contains` [EXTRACTED]
 - [[Props_9]] - `contains` [EXTRACTED]
 - [[QUICK_CHIPS]] - `contains` [EXTRACTED]
-- [[STORE_PROFILE]] - `imports` [EXTRACTED]
 - [[StockCheckerIsland()]] - `contains` [EXTRACTED]
-- [[buildDirectionsUrl()]] - `imports` [EXTRACTED]
-- [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
-- [[search.ts]] - `imports_from` [EXTRACTED]
-- [[searchCatalog()]] - `imports` [EXTRACTED]
-- [[storeProfile.ts]] - `imports_from` [EXTRACTED]
+- [[basePath.ts]] - `imports_from` [EXTRACTED]
+- [[withBase()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

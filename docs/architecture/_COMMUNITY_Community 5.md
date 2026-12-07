@@ -1,62 +1,53 @@
 ---
 type: community
-cohesion: 0.12
-members: 47
+cohesion: 0.11
+members: 38
 ---
 
 # Community 5
 
-**Cohesion:** 0.12 - loosely connected
-**Members:** 47 nodes
+**Cohesion:** 0.11 - loosely connected
+**Members:** 38 nodes
 
 ## Members
-- [[AnchorInfo]] - code - tests/e2e/harness.ts
-- [[HtmlFetchResult]] - code - tests/e2e/harness.ts
-- [[IslandInfo]] - code - tests/e2e/harness.ts
-- [[IsolatedServer]] - code - tests/e2e/harness.ts
-- [[JsonFetchResult]] - code - tests/e2e/harness.ts
-- [[PackSelectorProps]] - code - tests/e2e/tier1.test.ts
-- [[REPO_ROOT]] - code - tests/e2e/harness.ts
-- [[STORE_CONSTANTS]] - code - tests/e2e/harness.ts
-- [[SearchIslandProps]] - code - tests/e2e/tier1.test.ts
-- [[SearchIslandProps_1]] - code - tests/e2e/tier2.test.ts
-- [[SearchIslandProps_2]] - code - tests/e2e/tier3.test.ts
-- [[StockApiItem]] - code - tests/e2e/tier1.test.ts
-- [[StockApiItem_1]] - code - tests/e2e/tier2.test.ts
-- [[StockApiItem_2]] - code - tests/e2e/tier3.test.ts
-- [[StockApiItem_3]] - code - tests/e2e/tier4.test.ts
-- [[StockStatusValue]] - code - tests/e2e/harness.ts
-- [[__dirname_1]] - code - tests/e2e/harness.ts
-- [[__filename_1]] - code - tests/e2e/harness.ts
-- [[assertHasKannadaUnicode()]] - code - tests/e2e/harness.ts
-- [[assertNoGreenwash()]] - code - tests/e2e/harness.ts
-- [[assertNoThirdPartyTrackers()]] - code - tests/e2e/harness.ts
-- [[assertSafeExternalLinks()]] - code - tests/e2e/harness.ts
-- [[assertZeroEcommerce()]] - code - tests/e2e/harness.ts
-- [[decodeHtmlEntities()]] - code - tests/e2e/harness.ts
-- [[extractAnchors()]] - code - tests/e2e/harness.ts
-- [[extractHtmlLang()]] - code - tests/e2e/harness.ts
-- [[extractIframes()]] - code - tests/e2e/harness.ts
-- [[extractImgSrcs()]] - code - tests/e2e/harness.ts
-- [[extractIslandProps()]] - code - tests/e2e/harness.ts
-- [[extractIslands()]] - code - tests/e2e/harness.ts
-- [[extractMainHtml()]] - code - tests/e2e/harness.ts
-- [[extractPasswordInputs()]] - code - tests/e2e/harness.ts
-- [[extractStylesheetHrefs()]] - code - tests/e2e/harness.ts
-- [[extractSwPrecacheUrls()]] - code - tests/e2e/harness.ts
-- [[extractTitle()]] - code - tests/e2e/harness.ts
-- [[getAttr()]] - code - tests/e2e/harness.ts
-- [[harness.ts]] - code - tests/e2e/harness.ts
-- [[measureRouteBundleGz()]] - code - tests/e2e/harness.ts
-- [[reviveArray()]] - code - tests/e2e/harness.ts
-- [[reviveObject()]] - code - tests/e2e/harness.ts
-- [[reviveTuple()]] - code - tests/e2e/harness.ts
-- [[startIsolatedServer()]] - code - tests/e2e/harness.ts
-- [[stripHtmlTags()]] - code - tests/e2e/harness.ts
-- [[tier1.test.ts]] - code - tests/e2e/tier1.test.ts
-- [[tier2.test.ts]] - code - tests/e2e/tier2.test.ts
-- [[tier3.test.ts]] - code - tests/e2e/tier3.test.ts
-- [[tier4.test.ts]] - code - tests/e2e/tier4.test.ts
+- [[ACTION_CHECKERS]] - code - .antigravity/scripts/branch-guard.js
+- [[GIT_GLOBAL_VALUE_FLAGS]] - code - .antigravity/scripts/branch-guard.js
+- [[PROTECTED_BRANCHES]] - code - .antigravity/scripts/branch-guard.js
+- [[SAFE_ENV_TEMPLATES]] - code - .antigravity/scripts/branch-guard.js
+- [[SENSITIVE_PATH_PATTERNS]] - code - .antigravity/scripts/branch-guard.js
+- [[branch-guard.js]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGhCli()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[checkGitAdd()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitCommit()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitPush()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitReset()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushDelete()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushRefspec()]] - code - .antigravity/scripts/branch-guard.js
+- [[dispatchPr()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[extractGitInvocation()]] - code - .antigravity/scripts/branch-guard.js
+- [[findSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[findTrackedSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[getCurrentGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[getDelimiterLength()]] - code - .antigravity/scripts/branch-guard.js
+- [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[getGitFileList()]] - code - .antigravity/scripts/branch-guard.js
+- [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[hasAnyCommits()]] - code - .antigravity/scripts/branch-guard.js
+- [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[inspectCommand()]] - code - .antigravity/scripts/branch-guard.js
+- [[isForcePushFlag()]] - code - .antigravity/scripts/branch-guard.js
+- [[isProtectedBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[isSensitiveFile()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[path]] - code - .antigravity/scripts/branch-guard.js
+- [[path_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[splitShellCommands()]] - code - .antigravity/scripts/branch-guard.js
+- [[{ execFileSync }]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[{ execSync, execFileSync }]] - code - .antigravity/scripts/branch-guard.js
+- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
 
 ## Live Query (requires Dataview plugin)
 

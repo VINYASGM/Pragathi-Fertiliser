@@ -3,6 +3,7 @@ import type { EffectiveStockView, Locale, ProductRecord, StockStatus } from '../
 import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../../data/storeProfile';
 import { formatFreshnessTimestamp } from '../../core/stockFreshness';
 import { searchCatalog } from '../../core/search';
+import { withBase } from '../../core/basePath';
 
 interface Props {
   locale: Locale;
@@ -112,13 +113,13 @@ export default function StockCheckerIsland({
                     {locale === 'kn' ? product.brandName.kn : product.brandName.en}
                   </div>
                   <h3 class="text-base sm:text-lg font-semibold text-[#1C231F]">
-                    <a href={`/products/${product.subcategory}/${product.slug}?lang=${locale}`} class="hover:underline">
+                    <a href={withBase(`/products/${product.subcategory}/${product.slug}?lang=${locale}`)} class="hover:underline">
                       {locale === 'kn' ? product.name.kn : product.name.en}
                     </a>
                   </h3>
                 </div>
                 <a
-                  href={`/products/${product.subcategory}/${product.slug}?lang=${locale}`}
+                  href={withBase(`/products/${product.subcategory}/${product.slug}?lang=${locale}`)}
                   class="text-xs font-semibold text-[#1F5137] underline"
                 >
                   {locale === 'kn' ? 'ಸಂಪೂರ್ಣ ವಿವರ →' : 'Full Spec →'}
@@ -193,7 +194,7 @@ export default function StockCheckerIsland({
                     {alternatives.map((alt) => (
                       <a
                         key={alt.id}
-                        href={`/products/${alt.subcategory}/${alt.slug}?lang=${locale}`}
+                        href={withBase(`/products/${alt.subcategory}/${alt.slug}?lang=${locale}`)}
                         class="font-semibold text-[#1F5137] underline mr-2"
                       >
                         {locale === 'kn' ? alt.name.kn : alt.name.en} (₹{alt.packVariants[0].indicativePriceInr})
@@ -207,7 +208,7 @@ export default function StockCheckerIsland({
       </div>
 
       {compactWidget && (
-        <a href={`/stock-check?lang=${locale}`} class="btn-fluid w-full border-2 border-[#1F5137] text-[#1F5137] bg-white text-sm">
+        <a href={withBase(`/stock-check?lang=${locale}`)} class="btn-fluid w-full border-2 border-[#1F5137] text-[#1F5137] bg-white text-sm">
           {locale === 'kn' ? 'ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳ ದಾಸ್ತಾನು ನೋಡಿ →' : 'Open Full Pack-Size Stock Checker →'}
         </a>
       )}
