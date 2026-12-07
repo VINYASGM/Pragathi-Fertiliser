@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/crops.ts"
 type: "code"
-community: "Community 0"
+community: "Community 13"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_13
 ---
 
 # CROPS
@@ -23,6 +23,7 @@ tags:
 - [[m1-catalog-integrity.test.ts]] - `imports` [EXTRACTED]
 - [[pagesindex.astro]] - `imports` [EXTRACTED]
 - [[problemsindex.astro]] - `imports` [EXTRACTED]
+- [[productsindex.astro]] - `imports` [EXTRACTED]
 - [[search.test.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_13

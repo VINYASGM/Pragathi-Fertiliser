@@ -104,8 +104,8 @@ describe('Tier 4 — Realistic Mandya Farmer & Store-Staff End-to-End Journeys (
       const visit = await isolated.fetchHtml('/visit-contact?lang=kn');
       assert.equal(visit.status, 200);
       const visitText = stripHtmlTags(visit.html);
-      assert.ok(visitText.includes('ಎಪಿಎಂಸಿ ಮುಖ್ಯ ದ್ವಾರದ ಎದುರು'));
-      assert.ok(visitText.includes(STORE_CONSTANTS.plusCode));
+      assert.ok(visitText.includes('ಬಸ್ ನಿಲ್ದಾಣ ಹತ್ತಿರ'), 'Expected Ajjampura Bus Stand Kannada landmark');
+      assert.ok(visitText.includes(STORE_CONSTANTS.plusCode), 'Expected Ajjampura Plus Code');
       assert.ok(extractImgSrcs(visit.html).includes('/images/map-facade.svg'));
       assert.equal(extractIframes(visit.html).length, 0);
       assert.ok(visit.html.includes(`tel:${STORE_CONSTANTS.phoneE164}`));

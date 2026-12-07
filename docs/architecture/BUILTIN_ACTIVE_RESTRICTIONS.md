@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/compliance.ts"
 type: "code"
-community: "Community 1"
+community: "Community 20"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_20
 ---
 
 # BUILTIN_ACTIVE_RESTRICTIONS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[compliance.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_20

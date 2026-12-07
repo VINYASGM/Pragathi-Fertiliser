@@ -1,12 +1,12 @@
 ---
 source_file: "tests/e2e/tier2.test.ts"
 type: "code"
-community: "Community 4"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_2
 ---
 
 # tier2.test.ts
@@ -15,8 +15,8 @@ tags:
 - [[IsolatedServer]] - `imports` [EXTRACTED]
 - [[REPO_ROOT]] - `imports` [EXTRACTED]
 - [[STORE_CONSTANTS]] - `imports` [EXTRACTED]
-- [[SearchIslandProps_2]] - `contains` [EXTRACTED]
-- [[StockApiItem_3]] - `contains` [EXTRACTED]
+- [[SearchIslandProps_1]] - `contains` [EXTRACTED]
+- [[StockApiItem_1]] - `contains` [EXTRACTED]
 - [[assertNoGreenwash()]] - `imports` [EXTRACTED]
 - [[assertNoThirdPartyTrackers()]] - `imports` [EXTRACTED]
 - [[assertSafeExternalLinks()]] - `imports` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[startIsolatedServer()]] - `imports` [EXTRACTED]
 - [[stripHtmlTags()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_2

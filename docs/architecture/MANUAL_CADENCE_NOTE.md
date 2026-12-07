@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/stockFreshness.ts"
 type: "code"
-community: "Community 12"
+community: "Community 15"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_15
 ---
 
 # MANUAL_CADENCE_NOTE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[stockFreshness.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_15

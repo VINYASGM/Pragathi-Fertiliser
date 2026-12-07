@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/products.ts"
 type: "code"
-community: "Community 0"
+community: "Community 13"
 location: "L1154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_13
 ---
 
 # PRODUCTS
@@ -18,6 +18,7 @@ tags:
 - [[tool.astro]] - `imports` [EXTRACTED]
 - [[ajjampura-agronomy.test.ts]] - `imports` [EXTRACTED]
 - [[calculators.test.ts]] - `imports` [EXTRACTED]
+- [[compatibility.astro]] - `imports` [EXTRACTED]
 - [[compatibility.ts]] - `imports` [EXTRACTED]
 - [[cropsindex.astro]] - `imports` [EXTRACTED]
 - [[findProductIdForSku()]] - `references` [EXTRACTED]
@@ -26,6 +27,7 @@ tags:
 - [[pesticide.ts]] - `imports` [EXTRACTED]
 - [[problemsindex.astro]] - `imports` [EXTRACTED]
 - [[products.ts]] - `contains` [EXTRACTED]
+- [[productsindex.astro]] - `imports` [EXTRACTED]
 - [[routes-and-budget.test.ts]] - `imports` [EXTRACTED]
 - [[search.test.ts]] - `imports` [EXTRACTED]
 - [[soil-finder.astro]] - `imports` [EXTRACTED]
@@ -33,4 +35,4 @@ tags:
 - [[stock.astro]] - `imports` [EXTRACTED]
 - [[stockRepository.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_13

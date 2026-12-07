@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/graphify-cli.js"
 type: "code"
-community: "Community 20"
+community: "Community 24"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_24
 ---
 
 # runPython()
@@ -15,4 +15,4 @@ tags:
 - [[graphify-cli.js]] - `contains` [EXTRACTED]
 - [[main()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_24

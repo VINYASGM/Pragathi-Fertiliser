@@ -1,12 +1,12 @@
 ---
 source_file: "tests/compliance-stock.test.ts"
 type: "code"
-community: "Community 6"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_4
 ---
 
 # compliance-stock.test.ts
@@ -29,4 +29,4 @@ tags:
 - [[updatePackStock()]] - `imports` [EXTRACTED]
 - [[validateProductCompliance()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_4

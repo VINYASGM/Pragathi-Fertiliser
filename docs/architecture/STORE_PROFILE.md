@@ -1,17 +1,18 @@
 ---
 source_file: "src/data/storeProfile.ts"
 type: "code"
-community: "Community 0"
+community: "Community 7"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_7
 ---
 
 # STORE_PROFILE
 
 ## Connections
+- [[BaseLayout.astro]] - `imports` [EXTRACTED]
 - [[CalculatorResultsIsland.tsx]] - `imports` [EXTRACTED]
 - [[CalculatorSuiteIsland.tsx]] - `imports` [EXTRACTED]
 - [[LazyMapIsland.tsx]] - `imports` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[storeProfile.ts]] - `contains` [EXTRACTED]
 - [[visit-contact.astro]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/SoilCropFinderIsland.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 10"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_10
 ---
 
 # SOIL_STYLES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SoilCropFinderIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_10

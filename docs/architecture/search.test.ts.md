@@ -1,12 +1,12 @@
 ---
 source_file: "tests/search.test.ts"
 type: "code"
-community: "Community 0"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_13
 ---
 
 # search.test.ts
@@ -21,4 +21,4 @@ tags:
 - [[search.ts]] - `imports_from` [EXTRACTED]
 - [[searchCatalog()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_13

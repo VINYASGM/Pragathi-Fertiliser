@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/SoilCropFinderIsland.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_10
 ---
 
 # SoilCropFinderIsland.tsx
@@ -16,7 +16,7 @@ tags:
 - [[AjjampuraSoilId]] - `imports` [EXTRACTED]
 - [[CROP_SOIL_EXTRA_PRODUCTS]] - `contains` [EXTRACTED]
 - [[FINDER_CROPS]] - `contains` [EXTRACTED]
-- [[Props_7]] - `contains` [EXTRACTED]
+- [[Props_8]] - `contains` [EXTRACTED]
 - [[SHC_MATCHER_RULES]] - `imports` [EXTRACTED]
 - [[SOIL_STYLES]] - `contains` [EXTRACTED]
 - [[SlimFinderCrop]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[pagesindex.astro]] - `imports_from` [EXTRACTED]
 - [[soil-finder.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_10

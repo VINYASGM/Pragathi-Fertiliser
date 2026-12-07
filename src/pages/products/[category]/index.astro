@@ -14,6 +14,7 @@ const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('co
 const categoryParam = Astro.params.category ?? 'all';
 const brandFilter = Astro.url.searchParams.get('brand') ?? '';
 const cropFilter = Astro.url.searchParams.get('crop') ?? '';
+const problemFilter = Astro.url.searchParams.get('problem') ?? '';
 const activeFilter = Astro.url.searchParams.get('active') ?? '';
 const inStockOnly = Astro.url.searchParams.get('instock') === '1';
 const sortMode = Astro.url.searchParams.get('sort') ?? 'default';
@@ -37,6 +38,7 @@ let items = compliantProducts.filter((p) => {
   }
   if (brandFilter && p.brandId !== brandFilter) return false;
   if (cropFilter && !p.recommendedCropIds.includes(cropFilter)) return false;
+  if (problemFilter && !p.targetProblemIds.includes(problemFilter)) return false;
   if (activeFilter && p.activeKey !== activeFilter) return false;
   if (inStockOnly && !p.packVariants.some((v) => stockMap[v.skuId]?.effectiveStatus === 'IN_STOCK')) return false;
   return true;
@@ -90,7 +92,7 @@ const buildFilterUrl = (overrides: Record<string, string>) => {
     </div>
 
     <!-- Applied Filters Overview Strip -->
-    {(brandFilter || cropFilter || activeFilter || inStockOnly) && (
+    {(brandFilter || cropFilter || problemFilter || activeFilter || inStockOnly) && (
       <div class="flex flex-wrap items-center gap-2 p-3 rounded-xl bg-white border border-[#D8D2C5]" aria-label="Applied Filters">
         <span class="text-xs font-semibold text-[#434B46]">{locale === 'kn' ? 'ಅನ್ವಯಿಸಿದ ಫಿಲ್ಟರ್:' : 'Applied Filters:'}</span>
         {brandFilter && (
@@ -101,6 +103,11 @@ const buildFilterUrl = (overrides: Record<string, string>) => {
         {cropFilter && (
           <a href={buildFilterUrl({ crop: '' })} class="px-2.5 py-1 rounded-full bg-[#FDF3E3] text-[#78350F] text-xs font-semibold">
             Crop: {cropFilter} ×
+          </a>
+        )}
+        {problemFilter && (
+          <a href={buildFilterUrl({ problem: '' })} class="px-2.5 py-1 rounded-full bg-[#FEE2E2] text-[#7F1D1D] text-xs font-semibold">
+            Problem: {problemFilter} ×
           </a>
         )}
         {activeFilter && (

@@ -1,19 +1,19 @@
 ---
 source_file: "src/pages/visit-contact.astro"
 type: "code"
-community: "Community 2"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_14
 ---
 
 # visit-contact.astro
 
 ## Connections
-- [[....corei18n]] - `imports_from` [EXTRACTED]
-- [[....datastoreProfile]] - `imports_from` [EXTRACTED]
+- [[..corei18n]] - `imports_from` [EXTRACTED]
+- [[..datastoreProfile]] - `imports_from` [EXTRACTED]
 - [[EnquiryFormIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[LazyMapIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[STORE_PROFILE]] - `imports` [EXTRACTED]
@@ -22,9 +22,9 @@ tags:
 - [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
 - [[getLocaleFromCookieOrUrl()]] - `imports` [EXTRACTED]
 - [[i18n.ts]] - `imports_from` [EXTRACTED]
-- [[locale_4]] - `contains` [EXTRACTED]
+- [[locale_3]] - `contains` [EXTRACTED]
 - [[storeProfile.ts]] - `imports_from` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 - [[taxonomy.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,26 +1,31 @@
 ---
 type: community
-cohesion: 0.20
-members: 11
+cohesion: 0.17
+members: 16
 ---
 
 # Community 17
 
-**Cohesion:** 0.20 - loosely connected
-**Members:** 11 nodes
+**Cohesion:** 0.17 - loosely connected
+**Members:** 16 nodes
 
 ## Members
-- [[BrandRecord]] - code - src/contracts/product.ts
-- [[DivisionId]] - code - src/contracts/product.ts
-- [[FormulationGuide]] - code - src/contracts/product.ts
-- [[PackVariant]] - code - src/contracts/product.ts
-- [[PpeItem]] - code - src/contracts/product.ts
-- [[RegulatoryFramework]] - code - src/contracts/product.ts
-- [[StoreProfile]] - code - src/contracts/store.ts
-- [[SubcategoryMeta]] - code - src/contracts/product.ts
-- [[contractsindex.ts]] - code - src/contracts/index.ts
-- [[product.ts]] - code - src/contracts/product.ts
-- [[store.ts]] - code - src/contracts/store.ts
+- [[BADGE_CLASS]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[BADGE_LABEL]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[KANGLISH_SYNONYMS]] - code - src/core/search.ts
+- [[Props_9]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[QUICK_CHIPS]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[SearchBarIsland()]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SearchIndexData]] - code - src/core/search.ts
+- [[SearchResults]] - code - src/core/search.ts
+- [[StockCheckerIsland()]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[StockCheckerIsland.tsx]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[aliasMatches()]] - code - src/core/search.ts
+- [[escapeRegex()]] - code - src/core/search.ts
+- [[matchesAnyToken()]] - code - src/core/search.ts
+- [[normalizeQuery()]] - code - src/core/search.ts
+- [[search.ts]] - code - src/core/search.ts
+- [[searchCatalog()]] - code - src/core/search.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,19 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[contractsindex.ts]] - degree 15, connects to 10 communities
-- [[product.ts]] - degree 18, connects to 3 communities
-- [[store.ts]] - degree 4, connects to 1 community
-- [[StoreProfile]] - degree 2, connects to 1 community
+- [[search.ts]] - degree 14, connects to 4 communities
+- [[StockCheckerIsland.tsx]] - degree 13, connects to 3 communities
+- [[searchCatalog()]] - degree 10, connects to 3 communities
+- [[SearchBarIsland()]] - degree 3, connects to 2 communities
+- [[StockCheckerIsland()]] - degree 4, connects to 1 community

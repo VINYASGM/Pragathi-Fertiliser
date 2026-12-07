@@ -1,27 +1,34 @@
 ---
 type: community
-cohesion: 0.20
-members: 12
+cohesion: 0.12
+members: 19
 ---
 
 # Community 15
 
-**Cohesion:** 0.20 - loosely connected
-**Members:** 12 nodes
+**Cohesion:** 0.12 - loosely connected
+**Members:** 19 nodes
 
 ## Members
-- [[AgroClimaticZone]] - code - src/contracts/agronomy.ts
-- [[CalculatorCropOption]] - code - src/contracts/calculator.ts
-- [[CostCalcOutput]] - code - src/contracts/calculator.ts
-- [[CostCarrierComparisonRow]] - code - src/contracts/calculator.ts
-- [[CropGroupId]] - code - src/contracts/agronomy.ts
-- [[CropStageGuide]] - code - src/contracts/agronomy.ts
-- [[FertilizerLineResult]] - code - src/contracts/calculator.ts
-- [[KarnatakaZoneNumber]] - code - src/contracts/agronomy.ts
-- [[LocalizedText]] - code - src/contracts/product.ts
-- [[ProblemCategory]] - code - src/contracts/agronomy.ts
-- [[SeasonId]] - code - src/contracts/agronomy.ts
-- [[agronomy.ts]] - code - src/contracts/agronomy.ts
+- [[EffectiveStockView]] - code - src/contracts/stock.ts
+- [[FarmerEnquiry]] - code - src/contracts/stock.ts
+- [[FarmerEnquiryCreateResult]] - code - src/contracts/stock.ts
+- [[FarmerEnquiryInput]] - code - src/contracts/stock.ts
+- [[FarmerEnquiryListResult]] - code - src/contracts/stock.ts
+- [[FarmerEnquiryStatus]] - code - src/contracts/stock.ts
+- [[FarmerEnquiryUpdateResult]] - code - src/contracts/stock.ts
+- [[MANUAL_CADENCE_NOTE]] - code - src/core/stockFreshness.ts
+- [[PackStockRecord]] - code - src/contracts/stock.ts
+- [[StockAuditEntry]] - code - src/contracts/stock.ts
+- [[StockBulkUpdateItem]] - code - src/contracts/stock.ts
+- [[StockBulkUpdateResult]] - code - src/contracts/stock.ts
+- [[StockStatus]] - code - src/contracts/stock.ts
+- [[StockUpdateInput]] - code - src/contracts/stock.ts
+- [[StockUpdateResult]] - code - src/contracts/stock.ts
+- [[contractsstock.ts]] - code - src/contracts/stock.ts
+- [[formatFreshnessTimestamp()]] - code - src/core/stockFreshness.ts
+- [[resolveEffectiveStock()]] - code - src/core/stockFreshness.ts
+- [[stockFreshness.ts]] - code - src/core/stockFreshness.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,17 +38,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[LocalizedText]] - degree 23, connects to 7 communities
-- [[agronomy.ts]] - degree 11, connects to 2 communities
-- [[CalculatorCropOption]] - degree 2, connects to 1 community
-- [[CostCalcOutput]] - degree 2, connects to 1 community
-- [[CostCarrierComparisonRow]] - degree 2, connects to 1 community
+- [[contractsstock.ts]] - degree 15, connects to 1 community
+- [[stockFreshness.ts]] - degree 8, connects to 1 community
+- [[StockStatus]] - degree 3, connects to 1 community

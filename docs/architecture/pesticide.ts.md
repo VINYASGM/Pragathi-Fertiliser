@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/pesticide.ts"
 type: "code"
-community: "Community 1"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_3
 ---
 
 # pesticide.ts
@@ -18,4 +18,4 @@ tags:
 - [[products.ts]] - `imports_from` [EXTRACTED]
 - [[pure.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_3

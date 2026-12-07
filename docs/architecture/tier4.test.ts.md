@@ -1,12 +1,12 @@
 ---
 source_file: "tests/e2e/tier4.test.ts"
 type: "code"
-community: "Community 4"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_2
 ---
 
 # tier4.test.ts
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[IsolatedServer]] - `imports` [EXTRACTED]
 - [[STORE_CONSTANTS]] - `imports` [EXTRACTED]
-- [[StockApiItem_1]] - `contains` [EXTRACTED]
+- [[StockApiItem_3]] - `contains` [EXTRACTED]
 - [[assertZeroEcommerce()]] - `imports` [EXTRACTED]
 - [[extractAnchors()]] - `imports` [EXTRACTED]
 - [[extractHtmlLang()]] - `imports` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[startIsolatedServer()]] - `imports` [EXTRACTED]
 - [[stripHtmlTags()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_2

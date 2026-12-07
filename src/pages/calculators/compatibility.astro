@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CompatibilityCheckerIsland from '../../components/islands/CompatibilityCheckerIsland';
+import { getLocaleFromCookieOrUrl } from '../../core/i18n';
+import { filterCompliantProducts } from '../../core/compliance';
+import { buildCalculatorCompatibilityOptions } from '../../core/calculators/pure';
+import { PRODUCTS } from '../../data/products';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+const compatOptions = buildCalculatorCompatibilityOptions(compliantProducts);
+---
+<BaseLayout
+  title={locale === 'kn' ? 'ಟ್ಯಾಂಕ್ ಮಿಶ್ರಣ ಹೊಂದಾಣಿಕೆ ಮತ್ತು WALES ಕ್ರಮ' : 'Tank-Mix Compatibility & WALES Mixing Order'}
+  locale={locale}
+  activeTab="calculators"
+>
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-5">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <a href={`/calculators/fertilizer?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಗಣಕಯಂತ್ರಗಳು' : 'Calculators'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ಮಿಶ್ರಣ ಹೊಂದಾಣಿಕೆ' : 'Compatibility Checker'}</span>
+    </nav>
+
+    <div class="space-y-1">
+      <h1 class="text-[26px] lg:text-[32px] font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ಟ್ಯಾಂಕ್ ಮಿಶ್ರಣ ಹೊಂದಾಣಿಕೆ ಮತ್ತು WALES ಕ್ರಮ' : 'Tank-Mix Compatibility & WALES Mixing Order'}
+      </h1>
+      <p class="text-sm text-[#434B46]">
+        {locale === 'kn'
+          ? 'ಗೊಬ್ಬರ, ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶ ಮತ್ತು ಕೀಟ/ಶಿಲೀಂಧ್ರ ನಾಶಕಗಳನ್ನು ಒಟ್ಟಿಗೆ ಬೆರೆಸುವ ಮೊದಲು ರಾಸಾಯನಿಕ ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷಿಸಿ.'
+          : 'Check FCO & CIB&RC chemical compatibility (e.g., DAP + ZnSO4, Calcium Nitrate + Sulphate, Bordeaux + Bio-agents) and WALES mixing order offline.'}
+      </p>
+    </div>
+
+    <CompatibilityCheckerIsland client:load locale={locale} options={compatOptions} />
+  </div>
+</BaseLayout>

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/ajjampuraAgronomy.ts"
 type: "code"
-community: "Community 0"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_10
 ---
 
 # ajjampuraAgronomy.ts
@@ -30,5 +30,6 @@ tags:
 - [[cropsindex.astro]] - `imports_from` [EXTRACTED]
 - [[getActiveAjjampuraSeason()]] - `contains` [EXTRACTED]
 - [[pagesindex.astro]] - `imports_from` [EXTRACTED]
+- [[productsindex.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_10
