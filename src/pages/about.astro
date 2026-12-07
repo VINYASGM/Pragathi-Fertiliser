@@ -90,6 +90,35 @@ const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('co
       </aside>
     </div>
 
+    <!-- Store Visual Proof Gallery -->
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold text-[#1C231F]">
+        {locale === 'kn' ? 'ಅಂಗಡಿ ಮತ್ತು ಗೋದಾಮು ಚಿತ್ರಗಳು' : 'Storefront, iPOS Counter & Agronomy Desk'}
+      </h2>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        {[
+          { src: '/images/store/storefront-apmc.svg', en: 'T.M.C. Road Storefront', kn: 'ಟಿ.ಎಂ.ಸಿ. ರಸ್ತೆ ಅಂಗಡಿ ಮುಂಭಾಗ' },
+          { src: '/images/store/godown-fertilizer-stacks.svg', en: 'Godown Fertilizer Stacks', kn: 'ಗೋದಾಮು ಗೊಬ್ಬರ ದಾಸ್ತಾನು' },
+          { src: '/images/store/ipos-billing-counter.svg', en: 'Aadhaar iPOS Billing Counter', kn: 'ಆಧಾರ್ iPOS ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್' },
+          { src: '/images/store/agronomy-advice-desk.svg', en: 'DAESI Agronomy Desk', kn: 'ಕೃಷಿ ಸಲಹಾ ಕೇಂದ್ರ' },
+        ].map((item) => (
+          <figure class="bg-white border border-[#D8D2C5] rounded-xl p-3 space-y-2">
+            <img
+              src={item.src}
+              alt={locale === 'kn' ? item.kn : item.en}
+              width="320"
+              height="200"
+              loading="lazy"
+              class="w-full h-auto rounded-lg"
+            />
+            <figcaption class="text-xs font-semibold text-[#1C231F] text-center">
+              {locale === 'kn' ? item.kn : item.en}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+
     <!-- Authorized Brand Wall -->
     <section class="space-y-3">
       <h2 class="text-xl font-semibold text-[#1C231F]">

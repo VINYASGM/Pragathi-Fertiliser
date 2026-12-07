@@ -1,12 +1,12 @@
 ---
 source_file: "tsconfig.json"
 type: "concept"
-community: "Community 10"
+community: "Community 12"
 location: "L2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_12
 ---
 
 # astro/tsconfigs/strict
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tsconfig.json]] - `extends` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_12

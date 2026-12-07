@@ -1,19 +1,17 @@
 ---
 source_file: "src/components/islands/CalculatorResultsIsland.tsx"
 type: "code"
-community: "Community 23"
-location: "L9"
+community: "Community 7"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_7
 ---
 
 # StoredCalcPlan
 
 ## Connections
 - [[CalculatorResultsIsland.tsx]] - `contains` [EXTRACTED]
-- [[FertilizerCalcOutput]] - `references` [EXTRACTED]
-- [[PesticideCalcOutput]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_7

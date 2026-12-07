@@ -1,94 +1,83 @@
 ---
 type: community
-cohesion: 0.07
-members: 79
+cohesion: 0.05
+members: 68
 ---
 
 # Community 0
 
-**Cohesion:** 0.07 - loosely connected
-**Members:** 79 nodes
+**Cohesion:** 0.05 - loosely connected
+**Members:** 68 nodes
 
 ## Members
-- [[......componentsToxicityDiamond.astro]] - code - src/components/ToxicityDiamond.astro
-- [[....componentsProductCard.astro]] - code - src/components/ProductCard.astro
-- [[....componentsislandsSearchBarIsland]] - code - src/components/islands/SearchBarIsland
-- [[....corecompliance]] - code - src/core/compliance
-- [[....corei18n]] - code - src/core/i18n
-- [[....dataajjampuraAgronomy]] - code - src/data/ajjampuraAgronomy
-- [[....datacrops]] - code - src/data/crops
-- [[....dataproblems]] - code - src/data/problems
-- [[....dataproducts]] - code - src/data/products
-- [[....datastoreProfile]] - code - src/data/storeProfile
-- [[....datataxonomy]] - code - src/data/taxonomy
-- [[....layoutsBaseLayout.astro]] - code - src/layouts/BaseLayout.astro
-- [[....serverstockRepository]] - code - src/server/stockRepository
-- [[AJJAMPURA_CATCHMENT_VILLAGES]] - code - src/data/storeProfile.ts
-- [[AJJAMPURA_GAP_COLLECTIONS]] - code - src/data/ajjampuraAgronomy.ts
-- [[AJJAMPURA_SEASONAL_BANNERS]] - code - src/data/ajjampuraAgronomy.ts
-- [[AJJAMPURA_SOIL_PROFILES]] - code - src/data/ajjampuraAgronomy.ts
-- [[AUTHORIZED_BRANDS]] - code - src/data/storeProfile.ts
-- [[AjjampuraGapCollection]] - code - src/data/ajjampuraAgronomy.ts
-- [[AjjampuraGapId]] - code - src/data/ajjampuraAgronomy.ts
-- [[AjjampuraSeasonKey]] - code - src/data/ajjampuraAgronomy.ts
-- [[AjjampuraSeasonalBanner]] - code - src/data/ajjampuraAgronomy.ts
-- [[AjjampuraSoilId]] - code - src/data/ajjampuraAgronomy.ts
-- [[AjjampuraSoilProfile]] - code - src/data/ajjampuraAgronomy.ts
-- [[CORE_PRODUCTS]] - code - src/data/products.ts
-- [[CROPS]] - code - src/data/crops.ts
-- [[CROP_SOIL_EXTRA_PRODUCTS]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[EXTRA_PRODUCTS]] - code - src/data/productsExtra.ts
-- [[FINDER_CROPS]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[KARNATAKA_ZONES]] - code - src/data/zones.ts
-- [[PROBLEMS]] - code - src/data/problems.ts
-- [[PRODUCTS]] - code - src/data/products.ts
-- [[Props_7]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[SHC_MATCHER_RULES]] - code - src/data/ajjampuraAgronomy.ts
-- [[SOIL_STYLES]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[STORE_PROFILE]] - code - src/data/storeProfile.ts
-- [[SeasonalBanner.astro]] - code - src/components/SeasonalBanner.astro
-- [[ShcMatcherRule]] - code - src/data/ajjampuraAgronomy.ts
-- [[SlimFinderCrop]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[SlimFinderProduct]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[SoilCropFinderIsland()]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[SoilCropFinderIsland.tsx]] - code - src/components/islands/SoilCropFinderIsland.tsx
-- [[TODO Replace remaining placeholders (phone, exact Plus Code, licences, and exac]] - rationale - src/data/storeProfile.ts
-- [[TokenSlipWidget.astro]] - code - src/components/TokenSlipWidget.astro
-- [[unnamed]] - code - src/pages/calculators/[tool].astro
-- [[categoryindex.astro]] - code - src/pages/products/[category]/index.astro
-- [[crop.astro]] - code - src/pages/crops/[crop].astro
-- [[slug.astro]] - code - src/pages/products/[category]/[slug].astro
-- [[tool.astro]] - code - src/pages/calculators/[tool].astro
-- [[about.astro]] - code - src/pages/about.astro
-- [[activeSeason]] - code - src/components/SeasonalBanner.astro
-- [[ajjampura-agronomy.test.ts]] - code - tests/ajjampura-agronomy.test.ts
-- [[ajjampuraAgronomy.ts]] - code - src/data/ajjampuraAgronomy.ts
-- [[compliantProducts_3]] - code - src/pages/calculators/[tool].astro
-- [[compliantProducts_1]] - code - src/pages/problems/index.astro
-- [[compliantProducts_4]] - code - src/pages/soil-finder.astro
-- [[crops.ts]] - code - src/data/crops.ts
-- [[cropsindex.astro]] - code - src/pages/crops/index.astro
-- [[filteredProblems]] - code - src/pages/problems/index.astro
-- [[getActiveAjjampuraSeason()]] - code - src/data/ajjampuraAgronomy.ts
-- [[locale_6]] - code - src/pages/calculators/[tool].astro
-- [[locale_2]] - code - src/pages/problems/index.astro
-- [[locale_7]] - code - src/pages/soil-finder.astro
-- [[m1-catalog-integrity.test.ts]] - code - tests/m1-catalog-integrity.test.ts
-- [[pagesindex.astro]] - code - src/pages/index.astro
-- [[problems.ts]] - code - src/data/problems.ts
-- [[problemsindex.astro]] - code - src/pages/problems/index.astro
-- [[productMap]] - code - src/components/SeasonalBanner.astro
-- [[products.ts]] - code - src/data/products.ts
-- [[productsindex.astro]] - code - src/pages/products/index.astro
-- [[productsExtra.ts]] - code - src/data/productsExtra.ts
-- [[resolveDefaultLabelImage()]] - code - src/data/products.ts
-- [[search.test.ts]] - code - tests/search.test.ts
-- [[soil-finder.astro]] - code - src/pages/soil-finder.astro
-- [[stockMap_3]] - code - src/pages/calculators/[tool].astro
-- [[stockMap_1]] - code - src/pages/problems/index.astro
-- [[storeProfile.ts]] - code - src/data/storeProfile.ts
-- [[t()_1]] - code - src/pages/crops/index.astro
-- [[zones.ts]] - code - src/data/zones.ts
+- [[AgroClimaticZone]] - code - src/contracts/agronomy.ts
+- [[AreaUnit]] - code - src/contracts/calculator.ts
+- [[BrandRecord]] - code - src/contracts/product.ts
+- [[CalcError]] - code - src/contracts/calculator.ts
+- [[CalculatorCompatibilityOption]] - code - src/contracts/calculator.ts
+- [[CalculatorCropOption]] - code - src/contracts/calculator.ts
+- [[CalculatorPackSizeOption]] - code - src/contracts/calculator.ts
+- [[CalculatorPesticideOption]] - code - src/contracts/calculator.ts
+- [[CompatibilityCheckInput]] - code - src/contracts/calculator.ts
+- [[CompatibilityCheckResult]] - code - src/contracts/calculator.ts
+- [[CompatibilityChemClass]] - code - src/contracts/calculator.ts
+- [[CompatibilitySeverity]] - code - src/contracts/calculator.ts
+- [[CostCalcInput]] - code - src/contracts/calculator.ts
+- [[CostCalcOutput]] - code - src/contracts/calculator.ts
+- [[CostCarrierComparisonRow]] - code - src/contracts/calculator.ts
+- [[CropGroupId]] - code - src/contracts/agronomy.ts
+- [[CropProfile]] - code - src/contracts/agronomy.ts
+- [[CropStageGuide]] - code - src/contracts/agronomy.ts
+- [[DivisionId]] - code - src/contracts/product.ts
+- [[FarmingCondition]] - code - src/contracts/calculator.ts
+- [[FertilizerCalcInput]] - code - src/contracts/calculator.ts
+- [[FertilizerCalcOutput]] - code - src/contracts/calculator.ts
+- [[FertilizerLineResult]] - code - src/contracts/calculator.ts
+- [[FormulationCode]] - code - src/contracts/product.ts
+- [[FormulationGuide]] - code - src/contracts/product.ts
+- [[KarnatakaZoneNumber]] - code - src/contracts/agronomy.ts
+- [[LabelDosageRow]] - code - src/contracts/product.ts
+- [[LandAreaInput]] - code - src/contracts/calculator.ts
+- [[LandConversionResult]] - code - src/contracts/calculator.ts
+- [[LazyMapIsland()]] - code - src/components/islands/LazyMapIsland.tsx
+- [[LazyMapIsland.tsx]] - code - src/components/islands/LazyMapIsland.tsx
+- [[Locale_4]] - code - src/contracts/product.ts
+- [[LocalizedText]] - code - src/contracts/product.ts
+- [[PCarrierChoice]] - code - src/contracts/calculator.ts
+- [[PackMixRecommendation]] - code - src/contracts/calculator.ts
+- [[PackVariant]] - code - src/contracts/product.ts
+- [[PesticideCalcInput]] - code - src/contracts/calculator.ts
+- [[PesticideCalcOutput]] - code - src/contracts/calculator.ts
+- [[PesticideMode]] - code - src/contracts/calculator.ts
+- [[PpeItem]] - code - src/contracts/product.ts
+- [[ProblemCard]] - code - src/contracts/agronomy.ts
+- [[ProblemCategory]] - code - src/contracts/agronomy.ts
+- [[ProductRecord]] - code - src/contracts/product.ts
+- [[Props]] - code - src/components/islands/LazyMapIsland.tsx
+- [[Props_1]] - code - src/components/islands/SearchBarIsland.tsx
+- [[ROUND2()]] - code - src/core/calculators/area.ts
+- [[ROUND2()_1]] - code - src/core/calculators/spray.ts
+- [[ROUND4()]] - code - src/core/calculators/area.ts
+- [[RegulatoryFramework]] - code - src/contracts/product.ts
+- [[SearchBarIsland.tsx]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SeasonId]] - code - src/contracts/agronomy.ts
+- [[SharedCalculatorResultsState]] - code - src/contracts/calculator.ts
+- [[SpeechRecognitionLike]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SprayCalcInput]] - code - src/contracts/calculator.ts
+- [[SprayCalcOutput]] - code - src/contracts/calculator.ts
+- [[StoreProfile]] - code - src/contracts/store.ts
+- [[SubcategoryId]] - code - src/contracts/product.ts
+- [[SubcategoryMeta]] - code - src/contracts/product.ts
+- [[ToxicityCategory]] - code - src/contracts/product.ts
+- [[agronomy.ts]] - code - src/contracts/agronomy.ts
+- [[area.ts]] - code - src/core/calculators/area.ts
+- [[calculateSpraySolution()]] - code - src/core/calculators/spray.ts
+- [[calculator.ts]] - code - src/contracts/calculator.ts
+- [[contractsindex.ts]] - code - src/contracts/index.ts
+- [[convertLandArea()]] - code - src/core/calculators/area.ts
+- [[product.ts]] - code - src/contracts/product.ts
+- [[spray.ts]] - code - src/core/calculators/spray.ts
+- [[store.ts]] - code - src/contracts/store.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -98,17 +87,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 2]]
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[products.ts]] - degree 23, connects to 4 communities
-- [[problemsindex.astro]] - degree 22, connects to 4 communities
-- [[PRODUCTS]] - degree 20, connects to 4 communities
-- [[storeProfile.ts]] - degree 23, connects to 3 communities
-- [[tool.astro]] - degree 19, connects to 3 communities
+- [[contractsindex.ts]] - degree 13, connects to 3 communities
+- [[LocalizedText]] - degree 23, connects to 2 communities
+- [[SearchBarIsland.tsx]] - degree 12, connects to 2 communities
+- [[LazyMapIsland.tsx]] - degree 8, connects to 2 communities
+- [[Locale_4]] - degree 6, connects to 1 community

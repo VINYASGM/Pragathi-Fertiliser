@@ -1,17 +1,17 @@
 ---
-source_file: "src/pages/admin/stock.astro"
+source_file: "src/pages/problems/index.astro"
 type: "code"
-community: "Community 2"
-location: "L11"
+community: "Community 14"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_14
 ---
 
 # stockMap
 
 ## Connections
-- [[stock.astro]] - `contains` [EXTRACTED]
+- [[problemsindex.astro]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_14

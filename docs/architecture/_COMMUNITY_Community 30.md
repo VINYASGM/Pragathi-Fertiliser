@@ -10,7 +10,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[calculatorsindex.astro]] - code - src/pages/calculators/index.astro
+- [[astro.config.mjs]] - code - astro.config.mjs
 
 ## Live Query (requires Dataview plugin)
 

@@ -85,13 +85,14 @@ function syncSeedSkus(db: Database.Database): void {
         del.run(existing.sku_id);
       }
     }
+    const seedIso = new Date().toISOString();
     for (const row of rows) {
       insert.run({
         skuId: row.skuId,
         productId: row.productId,
         manualStatus: row.manualStatus,
         quantityNote: row.quantityNote ?? null,
-        lastUpdatedIso: row.lastUpdatedIso,
+        lastUpdatedIso: seedIso,
         updatedBy: row.updatedBy,
       });
     }
@@ -386,7 +387,7 @@ export function createFarmerEnquiry(input: FarmerEnquiryInput): FarmerEnquiryCre
   const village = input.village?.trim() || null;
   const message = (input.message ?? '').trim();
 
-  if (!farmerName || !/^\d{10}$/.test(phone)) {
+  if (!farmerName || !/^\d{10}$/.test(phone) || !message) {
     return { ok: false, error: 'INVALID_INPUT' };
   }
 

@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/knowledge-injector.js"
 type: "code"
-community: "Community 24"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_27
 ---
 
 # knowledge-injector.js
@@ -16,4 +16,4 @@ tags:
 - [[main()_1]] - `contains` [EXTRACTED]
 - [[path_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_27

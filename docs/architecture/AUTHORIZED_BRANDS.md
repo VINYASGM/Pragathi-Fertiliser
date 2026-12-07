@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/storeProfile.ts"
 type: "code"
-community: "Community 0"
+community: "Community 13"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_13
 ---
 
 # AUTHORIZED_BRANDS
@@ -19,4 +19,4 @@ tags:
 - [[productsindex.astro]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_13

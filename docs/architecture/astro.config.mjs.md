@@ -1,14 +1,14 @@
 ---
 source_file: "astro.config.mjs"
 type: "code"
-community: "Community 27"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_30
 ---
 
 # astro.config.mjs
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_30

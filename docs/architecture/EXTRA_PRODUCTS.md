@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/productsExtra.ts"
 type: "code"
-community: "Community 0"
+community: "Community 11"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_11
 ---
 
 # EXTRA_PRODUCTS
@@ -15,4 +15,4 @@ tags:
 - [[products.ts]] - `imports` [EXTRACTED]
 - [[productsExtra.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_11

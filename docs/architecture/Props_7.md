@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/islands/SoilCropFinderIsland.tsx"
+source_file: "src/components/islands/PackStockSelectorIsland.tsx"
 type: "code"
-community: "Community 0"
-location: "L29"
+community: "Community 7"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_7
 ---
 
 # Props
 
 ## Connections
-- [[SoilCropFinderIsland.tsx]] - `contains` [EXTRACTED]
+- [[PackStockSelectorIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_7

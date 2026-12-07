@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/islands/AdminStockIsland.tsx"
+source_file: "src/components/islands/LazyMapIsland.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 0"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_0
 ---
 
 # Props
 
 ## Connections
-- [[AdminStockIsland.tsx]] - `contains` [EXTRACTED]
-- [[EffectiveStockView]] - `references` [EXTRACTED]
-- [[Locale_5]] - `references` [EXTRACTED]
-- [[ProductRecord]] - `references` [EXTRACTED]
+- [[LazyMapIsland.tsx]] - `contains` [EXTRACTED]
+- [[Locale_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_0

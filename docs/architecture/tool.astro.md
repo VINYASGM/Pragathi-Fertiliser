@@ -1,22 +1,24 @@
 ---
 source_file: "src/pages/calculators/[tool].astro"
 type: "code"
-community: "Community 0"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_22
 ---
 
 # [tool].astro
 
 ## Connections
-- [[....corecompliance]] - `imports_from` [EXTRACTED]
-- [[....corei18n]] - `imports_from` [EXTRACTED]
-- [[....datacrops]] - `imports_from` [EXTRACTED]
-- [[....dataproducts]] - `imports_from` [EXTRACTED]
-- [[....serverstockRepository]] - `imports_from` [EXTRACTED]
+- [[....componentsislandsCalculatorSuiteIsland]] - `imports_from` [EXTRACTED]
+- [[..corecompliance]] - `imports_from` [EXTRACTED]
+- [[..corei18n]] - `imports_from` [EXTRACTED]
+- [[..datacrops]] - `imports_from` [EXTRACTED]
+- [[..dataproducts]] - `imports_from` [EXTRACTED]
+- [[..serverstockRepository]] - `imports_from` [EXTRACTED]
+- [[BaseLayout.astro]] - `imports_from` [EXTRACTED]
 - [[CROPS]] - `imports` [EXTRACTED]
 - [[CalculatorSuiteIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[CalculatorToolId]] - `imports` [EXTRACTED]
@@ -32,4 +34,4 @@ tags:
 - [[stockMap_3]] - `contains` [EXTRACTED]
 - [[stockRepository.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_22

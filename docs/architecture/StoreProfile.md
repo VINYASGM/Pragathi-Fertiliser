@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/store.ts"
 type: "code"
-community: "Community 17"
+community: "Community 0"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # StoreProfile
@@ -15,4 +15,4 @@ tags:
 - [[LocalizedText]] - `references` [EXTRACTED]
 - [[store.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_0

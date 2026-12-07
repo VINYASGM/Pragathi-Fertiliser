@@ -11,6 +11,7 @@ const DRAFT_KEY = 'pg_enquiry_draft_v1';
 export default function EnquiryFormIsland({ locale }: Props) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
+  const [village, setVillage] = useState('');
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
@@ -21,6 +22,7 @@ export default function EnquiryFormIsland({ locale }: Props) {
         const parsed = JSON.parse(saved);
         setName(parsed.name || '');
         setPhone(parsed.phone || '');
+        setVillage(parsed.village || '');
         setMessage(parsed.message || '');
       }
     } catch {
@@ -30,15 +32,29 @@ export default function EnquiryFormIsland({ locale }: Props) {
 
   useEffect(() => {
     try {
-      localStorage.setItem(DRAFT_KEY, JSON.stringify({ name, phone, message }));
+      localStorage.setItem(DRAFT_KEY, JSON.stringify({ name, phone, village, message }));
     } catch {
       // ignore
     }
-  }, [name, phone, message]);
+  }, [name, phone, village, message]);
 
-  const handleSubmit = (e: Event) => {
+  const handleSubmit = async (e: Event) => {
     e.preventDefault();
     if (!name.trim() || !/^\d{10}$/.test(phone.trim())) return;
+    try {
+      await fetch('/api/enquiry', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: name.trim(),
+          phone: phone.trim(),
+          village: village.trim() || undefined,
+          message: message.trim() || 'Store callback requested',
+        }),
+      });
+    } catch {
+      // fallback cleanly when offline; WhatsApp link stays available
+    }
     setSubmitted(true);
     try {
       localStorage.removeItem(DRAFT_KEY);
@@ -48,7 +64,7 @@ export default function EnquiryFormIsland({ locale }: Props) {
   };
 
   const waFallback = buildWhatsappUrl(
-    `Namaskara Pragathi Fertiliser, Name: ${name || 'Farmer'}, Mobile: ${phone || '-'}, Query: ${message || 'Callback requested'}`
+    `Namaskara Pragathi Fertiliser, Name: ${name || 'Farmer'}, Village: ${village || '-'}, Mobile: ${phone || '-'}, Query: ${message || 'Callback requested'}`
   );
 
   return (
@@ -99,6 +115,20 @@ export default function EnquiryFormIsland({ locale }: Props) {
               onInput={(e) => setPhone((e.target as HTMLInputElement).value)}
               class="w-full min-h-[48px] px-3 rounded-lg border-[1.5px] border-[#7A7366] bg-white text-base tabular-nums"
               placeholder="9845000000"
+            />
+          </div>
+
+          <div>
+            <label for="enq-village" class="block text-[15px] font-semibold text-[#1C231F] mb-1.5">
+              {locale === 'kn' ? 'ಗ್ರಾಮ / ಹೋಬಳಿ (ಐಚ್ಛಿಕ - Village)' : 'Village / Hobli (Optional)'}
+            </label>
+            <input
+              id="enq-village"
+              type="text"
+              value={village}
+              onInput={(e) => setVillage((e.target as HTMLInputElement).value)}
+              class="w-full min-h-[48px] px-3 rounded-lg border-[1.5px] border-[#7A7366] bg-white text-base"
+              placeholder={locale === 'kn' ? 'ಉದಾ: ಬುಕ್ಕಾಂಬುದಿ, ಶಿವನಿ, ಬೇಗೂರು' : 'e.g., Bukkambudi, Shivani, Beguru'}
             />
           </div>
 

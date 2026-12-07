@@ -11,8 +11,8 @@
 - **Verification Results**:
   - `npm test`: `52 / 52` hook guardrail tests passing + `35 / 35` TDD domain/Ajjampura/compliance/calculator/search/catalog/SQLite tests passing.
   - `npm run typecheck`: `tsc --noEmit` exited `0`.
-  - `npm run build`: Production SSR + client build succeeded (`SoilCropFinderIsland` `7.16 KB` gz, Home `/` ~25 KB gz, Calculator Suite `< 80 KB` gz).
-  - Live HTTP probe across 20 routes (`/`, `/soil-finder`, `/products`, 5 `/products/gap-*` routes, `/crops`, `/crops/arecanut`, `/crops/pomegranate`, `/problems`, `/calculators/fertilizer`, `/stock-check`, `/visit-contact`, `/about`, `/api/health`, `/api/stock`, and `/crops/coffee` → `404`): all verified with zero e-commerce markup.
+  - `npm run build`: Production SSR + client build succeeded (`SoilCropFinderIsland` `7.16 KB` gz, `CompatibilityCheckerIsland` `5.92 KB` gz, Calculator Suite `< 80 KB` gz across all routes).
+  - `node tests/e2e/run-e2e.mjs`: `127 / 127` E2E tests passed across `20 / 20` suites (Tier 1, Tier 2, Tier 3, Tier 4), `0` failed, `0` skipped — covering `/calculators/compatibility`, `/api/stock/bulk`, `/api/stock/audit`, `/api/stock/export`, `/api/enquiry`, SSR query filters (`?q=`, `?problem=`), 404 boundaries, Kannada parity, bundle budget (`< 80 KB` gz), and zero e-commerce invariant.
 - **Governance & Memory Substrate**:
   - [PRD.md](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Pragathi%20Fertiliser/PRD.md) (v3.0.0)
   - [TRD.md](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Pragathi%20Fertiliser/TRD.md) (v3.0.0)

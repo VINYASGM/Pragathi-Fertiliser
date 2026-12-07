@@ -9,12 +9,34 @@ import { CROPS } from '../../data/crops';
 import { PROBLEMS } from '../../data/problems';
 import { DIVISIONS, SUBCATEGORIES } from '../../data/taxonomy';
 import { AJJAMPURA_GAP_COLLECTIONS } from '../../data/ajjampuraAgronomy';
-import { AUTHORIZED_BRANDS } from '../../data/storeProfile';
+import { AUTHORIZED_BRANDS, buildWhatsappUrl } from '../../data/storeProfile';
 import { getEffectiveStockMap } from '../../server/stockRepository';
 
 const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const qParam = (Astro.url.searchParams.get('q') ?? '').trim();
+const qLower = qParam.toLowerCase();
 const compliantProducts = filterCompliantProducts(PRODUCTS);
 const stockMap = getEffectiveStockMap();
+
+const searchMatches = qLower
+  ? compliantProducts.filter((p) => {
+      const hay = [
+        p.name.en,
+        p.name.kn,
+        p.activeIngredients.en,
+        p.activeIngredients.kn,
+        p.brandName.en,
+        p.brandName.kn,
+        p.slug,
+        ...p.kanglishAliases,
+        ...p.searchKeywords,
+        ...p.targetProblemIds,
+      ]
+        .join(' ')
+        .toLowerCase();
+      return hay.includes(qLower);
+    })
+  : [];
 
 const uniqueActives = Array.from(
   new Map(compliantProducts.map((p) => [p.activeKey, p.activeIngredients])).entries()
@@ -35,6 +57,46 @@ const inStockPopular = compliantProducts
       </h1>
       <SearchBarIsland client:load locale={locale} products={compliantProducts} crops={CROPS} problems={PROBLEMS} />
     </div>
+
+    {qParam && (
+      <section class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg font-semibold text-[#1C231F]">
+            {locale === 'kn' ? `"${qParam}" ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳು (${searchMatches.length})` : `Search Results for "${qParam}" (${searchMatches.length})`}
+          </h2>
+          <a href={`/products?lang=${locale}`} class="text-xs font-semibold text-[#B5471E] underline">
+            {locale === 'kn' ? 'ಹುಡುಕಾಟ ತೆರವುಗೊಳಿಸಿ' : 'Clear Search'}
+          </a>
+        </div>
+        {searchMatches.length === 0 ? (
+          <div class="p-4 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5] text-sm space-y-2">
+            <p class="text-[#434B46]">
+              {locale === 'kn'
+                ? 'ಈ ಹೆಸರಿನ ಉತ್ಪನ್ನ ಪಟ್ಟಿಯಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ. ದಾಸ್ತಾನು ಖಚಿತಪಡಿಸಲು ವಾಟ್ಸಾಪ್ ಮಾಡಿ.'
+                : 'No catalogue products matched your search. Check directly with the store counter on WhatsApp.'}
+            </p>
+            <a
+              href={buildWhatsappUrl(
+                locale === 'kn'
+                  ? 'ನಮಸ್ಕಾರ, ಪ್ರಗತಿ ಫರ್ಟಿಲೈಸರ್ಸ್ ಅಂಗಡಿಯಲ್ಲಿ ಉತ್ಪನ್ನ ದಾಸ್ತಾನು ಇದೆಯೇ ಎಂದು ತಿಳಿಸಿ.'
+                  : 'Namaskara Pragathi Fertilizers, please confirm store stock availability for a farm input.'
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-fluid bg-[#126E3C] text-white text-xs sm:text-sm inline-flex"
+            >
+              {locale === 'kn' ? 'ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಕೇಳಿ' : 'Ask Store on WhatsApp'}
+            </a>
+          </div>
+        ) : (
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {searchMatches.map((p) => (
+              <ProductCard product={p} stockMap={stockMap} locale={locale} />
+            ))}
+          </div>
+        )}
+      </section>
+    )}
 
     <!-- 5 Ajjampura Proven Soil-Gap Priority Sections -->
     <section class="space-y-3">
@@ -127,6 +189,26 @@ const inStockPopular = compliantProducts
             {uniqueActives.slice(0, 12).map(([key, label]) => (
               <a href={`/products/all?active=${encodeURIComponent(key)}&lang=${locale}`} class="px-3 py-1.5 rounded-full bg-[#DCFCE7]/50 border border-[#15803D]/30 text-xs font-medium text-[#14532D] hover:border-[#15803D]">
                 {t(label, locale)}
+              </a>
+            ))}
+          </div>
+        </div>
+        <div>
+          <h3 class="text-xs font-semibold uppercase text-[#1F5137] mb-2">{locale === 'kn' ? 'ಬೆಳೆ ಮೂಲಕ (By Crop)' : 'By Crop'}</h3>
+          <div class="flex flex-wrap gap-1.5">
+            {CROPS.slice(0, 8).map((c) => (
+              <a href={`/products/all?crop=${c.id}&lang=${locale}`} class="px-3 py-1.5 rounded-full bg-[#FAF8F4] border border-[#D8D2C5] text-xs font-medium hover:border-[#1F5137]">
+                {t(c.name, locale)}
+              </a>
+            ))}
+          </div>
+        </div>
+        <div>
+          <h3 class="text-xs font-semibold uppercase text-[#B5471E] mb-2">{locale === 'kn' ? 'ಸಮಸ್ಯೆ ಮೂಲಕ (By Problem)' : 'By Problem'}</h3>
+          <div class="flex flex-wrap gap-1.5">
+            {PROBLEMS.slice(0, 8).map((pr) => (
+              <a href={`/products/all?problem=${pr.id}&lang=${locale}`} class="px-3 py-1.5 rounded-full bg-[#FDF3E3] border border-[#C47D12]/40 text-xs font-medium text-[#78350F] hover:border-[#B5471E]">
+                {t(pr.title, locale)}
               </a>
             ))}
           </div>

@@ -1,5 +1,11 @@
 import { useEffect, useState } from 'preact/hooks';
-import type { FertilizerCalcOutput, Locale, PesticideCalcOutput } from '../../contracts';
+import type {
+  CostCalcOutput,
+  FertilizerCalcOutput,
+  Locale,
+  PesticideCalcOutput,
+  SprayCalcOutput,
+} from '../../contracts';
 import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../../data/storeProfile';
 
 interface Props {
@@ -12,6 +18,8 @@ interface StoredCalcPlan {
   cropId?: string;
   fertResult?: FertilizerCalcOutput;
   pestResult?: PesticideCalcOutput;
+  sprayResult?: SprayCalcOutput;
+  costResult?: CostCalcOutput;
 }
 
 export default function CalculatorResultsIsland({ locale }: Props) {
@@ -88,6 +96,39 @@ export default function CalculatorResultsIsland({ locale }: Props) {
           ))}
         </div>
       </div>
+
+      {plan.pestResult?.ok && (
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-2 text-sm tabular-nums">
+          <h3 class="font-semibold text-base text-[#1C231F]">
+            {locale === 'kn' ? 'ಕೀಟ/ರೋಗ ಸಿಂಪಡಣೆ ಸಾರಾಂಶ' : 'Saved Pesticide Tank Plan'}
+          </h3>
+          <div>
+            {plan.pestResult.dosePerTank} {plan.pestResult.doseUnit} / tank · Total {plan.pestResult.totalProductNeeded} {plan.pestResult.doseUnit} ({plan.pestResult.fullTanks} full tanks)
+          </div>
+        </div>
+      )}
+
+      {plan.sprayResult?.ok && (
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-1 text-sm tabular-nums">
+          <h3 class="font-semibold text-base text-[#1C231F]">
+            {locale === 'kn' ? 'ಸಿಂಪಡಣೆ ನೀರು ಮತ್ತು ಟ್ಯಾಂಕ್ ಲೆಕ್ಕ' : 'Saved Spray Calibration'}
+          </h3>
+          <div>
+            {plan.sprayResult.waterPerAcreL} L/ac · {locale === 'kn' ? plan.sprayResult.tankSummaryText.kn : plan.sprayResult.tankSummaryText.en}
+          </div>
+        </div>
+      )}
+
+      {plan.costResult?.ok && (
+        <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-1 text-sm tabular-nums">
+          <h3 class="font-semibold text-base text-[#1C231F]">
+            {locale === 'kn' ? 'ವೆಚ್ಚ ಅಂದಾಜು ಸಾರಾಂಶ' : 'Saved Pro-Rata vs Whole-Bag Cost'}
+          </h3>
+          <div>
+            Pro-rata: ₹{plan.costResult.exactProRataTotalInr} · Whole-bag counter cash: ₹{plan.costResult.wholeBagCashTotalInr}
+          </div>
+        </div>
+      )}
 
       <div class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-3">
         <h3 class="font-semibold text-lg text-[#1C231F]">

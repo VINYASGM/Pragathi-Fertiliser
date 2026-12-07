@@ -10,6 +10,7 @@ const PRECACHE_URLS = [
   '/calculators/area',
   '/calculators/spray',
   '/calculators/cost',
+  '/calculators/compatibility',
   '/calculators/results',
   '/visit-contact',
   '/about',

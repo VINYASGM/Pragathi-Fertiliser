@@ -10,12 +10,19 @@ import { filterCompliantProducts } from '../../core/compliance';
 const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
 const seasonFilter = Astro.url.searchParams.get('season') ?? 'ALL';
 const groupFilter = Astro.url.searchParams.get('group') ?? 'ALL';
+const qFilter = (Astro.url.searchParams.get('q') ?? '').trim().toLowerCase();
 const compliantProducts = filterCompliantProducts(PRODUCTS);
 const ajjampuraZones = KARNATAKA_ZONES.filter((z) => z.zoneNumber === 4 || z.zoneNumber === 7);
 
 const filteredCrops = CROPS.filter((c) => {
   if (seasonFilter !== 'ALL' && !c.seasons.includes(seasonFilter as typeof c.seasons[number])) return false;
   if (groupFilter !== 'ALL' && c.group !== groupFilter) return false;
+  if (
+    qFilter &&
+    !`${c.name.en} ${c.name.kn} ${c.slug} ${c.popularVarieties.join(' ')}`.toLowerCase().includes(qFilter)
+  ) {
+    return false;
+  }
   return true;
 });
 ---

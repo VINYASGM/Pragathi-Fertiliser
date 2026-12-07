@@ -1,20 +1,20 @@
 ---
 source_file: "src/contracts/agronomy.ts"
 type: "code"
-community: "Community 12"
+community: "Community 0"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_0
 ---
 
 # CropProfile
 
 ## Connections
 - [[LocalizedText]] - `references` [EXTRACTED]
-- [[Props_3]] - `references` [EXTRACTED]
+- [[Props_1]] - `references` [EXTRACTED]
 - [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
 - [[agronomy.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_0

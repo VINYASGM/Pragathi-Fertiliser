@@ -1,18 +1,17 @@
 ---
 source_file: "src/core/stockFreshness.ts"
 type: "code"
-community: "Community 12"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_15
 ---
 
 # stockFreshness.ts
 
 ## Connections
-- [[AdminStockIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[EffectiveStockView]] - `imports` [EXTRACTED]
 - [[LocalizedText]] - `imports` [EXTRACTED]
 - [[MANUAL_CADENCE_NOTE]] - `contains` [EXTRACTED]
@@ -22,4 +21,4 @@ tags:
 - [[formatFreshnessTimestamp()]] - `contains` [EXTRACTED]
 - [[resolveEffectiveStock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_15

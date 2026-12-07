@@ -1,12 +1,12 @@
 ---
 source_file: "tests/e2e/harness.ts"
 type: "code"
-community: "Community 4"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_2
 ---
 
 # harness.ts
@@ -51,4 +51,4 @@ tags:
 - [[tier3.test.ts]] - `imports_from` [EXTRACTED]
 - [[tier4.test.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_2

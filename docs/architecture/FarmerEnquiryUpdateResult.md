@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/stock.ts"
 type: "code"
-community: "Community 16"
+community: "Community 15"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_15
 ---
 
 # FarmerEnquiryUpdateResult
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[contractsstock.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_15

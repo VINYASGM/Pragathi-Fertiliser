@@ -522,8 +522,8 @@ function reviveArray(raw: unknown): unknown[] {
   return raw.map(reviveTuple);
 }
 
-function reviveObject(raw: unknown): Record<string, unknown> {
-  if (typeof raw !== 'object' || raw === null) return {};
+function reviveObject(raw: unknown): unknown {
+  if (typeof raw !== 'object' || raw === null) return raw;
   return Object.fromEntries(
     Object.entries(raw as Record<string, unknown>).map(([k, v]) => [k, reviveTuple(v)])
   );
@@ -546,7 +546,11 @@ export function extractIslands(html: string): IslandInfo[] {
     let props: Record<string, unknown> = {};
     if (propsRaw) {
       try {
-        props = reviveObject(JSON.parse(propsRaw));
+        const revived = reviveObject(JSON.parse(propsRaw));
+        props =
+          typeof revived === 'object' && revived !== null && !Array.isArray(revived)
+            ? (revived as Record<string, unknown>)
+            : {};
       } catch {
         props = {};
       }

@@ -14,8 +14,8 @@ const { category, slug } = Astro.params;
 const compliantProducts = filterCompliantProducts(PRODUCTS);
 const product = compliantProducts.find((p) => p.slug === slug);
 
-if (!product) {
-  return Astro.redirect(`/products/${category ?? 'all'}?lang=${locale}`);
+if (!product || (category && product.subcategory !== category)) {
+  return new Response('Product not found', { status: 404 });
 }
 
 const stockMap = getEffectiveStockMap();
@@ -57,6 +57,18 @@ const waQuick = buildWhatsappUrl(
             {locale === 'kn' ? 'ಮುದ್ರಿತ ಪ್ಯಾಕ್ ಲೇಬಲ್ / ಮಿಶ್ರಣ ಸೂಚನೆ ತೆರೆಯಿರಿ' : 'View Printed Pack Label & Formulation Cue'}
           </summary>
           <div class="mt-3 pt-3 border-t border-[#EFECE4] space-y-2 text-xs text-[#434B46]">
+            {product.labelImageSrc && (
+              <div class="rounded-lg border border-[#D8D2C5] bg-[#FAF8F4] p-2">
+                <img
+                  src={product.labelImageSrc}
+                  alt={locale === 'kn' ? `${product.name.kn} ಲೇಬಲ್ ಮಾಹಿತಿ` : `${product.name.en} Label Leaflet`}
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                  class="w-full h-auto rounded object-contain"
+                />
+              </div>
+            )}
             <p><strong>{product.formulation.code}:</strong> {t(product.formulation.mixingCue, locale)}</p>
             <p>{locale === 'kn' ? 'ತಯಾರಕರು:' : 'Manufacturer:'} {t(product.manufacturerInfo, locale)}</p>
           </div>
@@ -110,10 +122,25 @@ const waQuick = buildWhatsappUrl(
             {(product.fcoAadhaarIposRequired || product.fcoNbsSubsidized) && (
               <p class="text-[#1C231F] font-medium">
                 {locale === 'kn'
-                  ? 'ಅಂಗಡಿಯಲ್ಲಿ ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ (Govt. of India DBT e-POS) ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಅಂಗಡಿ ಪಿಕಪ್ ಮಾತ್ರ. ಯಾವುದೇ ಕಡ್ಡಾಯ ಬಂಡಲಿಂಗ್ ಇಲ್ಲ (S.O. 2106(E)).'
-                  : 'In-store pickup only with Aadhaar biometric verification (Govt. of India DBT / iPOS). Zero forced bundling (S.O. 2106(E)).'}
+                  ? 'ಅಂಗಡಿಯಲ್ಲಿ ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ (Govt. of India DBT Aadhaar-biometric iPOS) ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಅಂಗಡಿ ಪಿಕಪ್ ಮಾತ್ರ. ಯಾವುದೇ ಕಡ್ಡಾಯ ಬಂಡಲಿಂಗ್ ಇಲ್ಲ (S.O. 2106(E)).'
+                  : 'In-store pickup only with Aadhaar-biometric iPOS verification (Govt. of India DBT). Zero forced bundling (S.O. 2106(E)).'}
               </p>
             )}
+          </div>
+        )}
+
+        {product.sericultureWarning && (
+          <div class="p-3.5 rounded-xl bg-[#FEF3C7] border border-[#B45309] text-xs sm:text-sm text-[#78350F] font-medium">
+            <strong>{locale === 'kn' ? 'ರೇಷ್ಮೆ ಹುಳು / ಹಿಪ್ಪುನೇರಳೆ ಎಚ್ಚರಿಕೆ (Zone 5 Sericulture Guard): ' : 'Sericulture & Silkworm Drift Warning: '}</strong>
+            {locale === 'kn'
+              ? 'ಹಿಪ್ಪುನೇರಳೆ ತೋಟಗಳು ಮತ್ತು ರೇಷ್ಮೆ ಹುಳು ಸಾಕಾಣಿಕೆ ಮನೆಗಳ ಹತ್ತಿರ ಸಿಂಪಡಣೆ ಮಾಡುವಾಗ ಗಾಳಿಯ ದಿಕ್ಕನ್ನು ಗಮನಿಸಿ.'
+              : 'Toxic to silkworms and foraging bees — prevent spray drift near mulberry gardens and sericulture rearing houses.'}
+          </div>
+        )}
+
+        {product.regulatoryWatchNote && (
+          <div class="p-3.5 rounded-xl bg-[#DBEAFE] border border-[#1E3A8A] text-xs sm:text-sm text-[#1E3A8A] font-medium">
+            {t(product.regulatoryWatchNote, locale)}
           </div>
         )}
 
@@ -173,10 +200,10 @@ const waQuick = buildWhatsappUrl(
                 <table class="w-full text-xs sm:text-sm border border-[#D8D2C5] tabular-nums">
                   <thead class="bg-[#F2EFE9]">
                     <tr>
-                      <th class="p-2 text-left">Crop</th>
-                      <th class="p-2 text-left">Target</th>
-                      <th class="p-2 text-right">Label Dose/Acre</th>
-                      <th class="p-2 text-right">Water (L/ac)</th>
+                      <th class="p-2 text-left">{locale === 'kn' ? 'ಬೆಳೆ' : 'Crop'}</th>
+                      <th class="p-2 text-left">{locale === 'kn' ? 'ಗುರಿ ಸಮಸ್ಯೆ' : 'Target'}</th>
+                      <th class="p-2 text-right">{locale === 'kn' ? 'ಲೇಬಲ್ ಪ್ರಮಾಣ/ಎಕರೆ' : 'Label Dose/Acre'}</th>
+                      <th class="p-2 text-right">{locale === 'kn' ? 'ನೀರು (ಲೀ/ಎಕರೆ)' : 'Water (L/ac)'}</th>
                     </tr>
                   </thead>
                   <tbody class="divide-y divide-[#EFECE4]">

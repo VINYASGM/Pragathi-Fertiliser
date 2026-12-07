@@ -325,10 +325,20 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
               <div>
                 <div class="text-sm font-semibold mb-1.5">{locale === 'kn' ? 'ರಂಜಕ ಗೊಬ್ಬರ ಆಯ್ಕೆ (P-Carrier)' : 'Preferred P-Source Carrier'}</div>
                 <div class="grid grid-cols-1 gap-2">
-                  {(['DAP_18_46_0', 'SSP_0_16_0', 'APS_20_20_0_13'] as PCarrierChoice[]).map((c) => (
+                  {(['DAP_18_46_0', 'SSP_0_16_0', 'APS_20_20_0_13', 'NPK_12_32_16', 'NPK_10_26_26'] as PCarrierChoice[]).map((c) => (
                     <label key={c} class={`flex items-center gap-2 p-2.5 rounded-lg border cursor-pointer text-sm ${pCarrier === c ? 'border-[#1F5137] bg-[#DCFCE7]/40 font-semibold' : 'border-[#D8D2C5]'}`}>
                       <input type="radio" name="pcarrier" checked={pCarrier === c} onChange={() => setPCarrier(c)} />
-                      <span>{c === 'DAP_18_46_0' ? 'DAP (18:46:0)' : c === 'SSP_0_16_0' ? 'SSP (0:16:0 + 11% S)' : 'Complex 20:20:0:13'}</span>
+                      <span>
+                        {c === 'DAP_18_46_0'
+                          ? 'DAP (18:46:0)'
+                          : c === 'SSP_0_16_0'
+                            ? 'SSP (0:16:0 + 11% S)'
+                            : c === 'APS_20_20_0_13'
+                              ? 'Complex 20:20:0:13'
+                              : c === 'NPK_12_32_16'
+                                ? 'NPK 12:32:16'
+                                : 'NPK 10:26:26'}
+                      </span>
                     </label>
                   ))}
                 </div>
@@ -375,11 +385,37 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
                   <div class="grid grid-cols-2 gap-2">
                     <div>
                       <label for="p-crop" class="block text-xs font-semibold mb-1">Registered Crop</label>
-                      <input id="p-crop" value={pestCropId} onInput={(e) => setPestCropId((e.target as HTMLInputElement).value)} class="w-full min-h-[44px] px-3 rounded-lg border border-[#7A7366] text-sm" />
+                      <select
+                        id="p-crop"
+                        value={pestCropId}
+                        onChange={(e) => setPestCropId((e.target as HTMLSelectElement).value)}
+                        class="w-full min-h-[44px] px-3 rounded-lg border border-[#7A7366] bg-white text-sm"
+                      >
+                        {crops.map((c) => (
+                          <option key={c.id} value={c.id}>{locale === 'kn' ? c.name.kn : c.name.en}</option>
+                        ))}
+                      </select>
                     </div>
                     <div>
                       <label for="p-prob" class="block text-xs font-semibold mb-1">Target Pest/Disease</label>
-                      <input id="p-prob" value={pestProblemId} onInput={(e) => setPestProblemId((e.target as HTMLInputElement).value)} class="w-full min-h-[44px] px-3 rounded-lg border border-[#7A7366] text-sm" />
+                      <select
+                        id="p-prob"
+                        value={pestProblemId}
+                        onChange={(e) => setPestProblemId((e.target as HTMLSelectElement).value)}
+                        class="w-full min-h-[44px] px-3 rounded-lg border border-[#7A7366] bg-white text-sm"
+                      >
+                        {Array.from(
+                          new Set([
+                            ...(cibrcProducts.find((p) => p.id === pestProductId)?.labelDosages?.map((d) => d.targetProblemId) ?? []),
+                            'stem-borer',
+                            'black-thrips',
+                            'koleroga-fruit-rot',
+                            'leaf-spot-blight',
+                          ])
+                        ).map((probId) => (
+                          <option key={probId} value={probId}>{probId.replace(/-/g, ' ')}</option>
+                        ))}
+                      </select>
                     </div>
                   </div>
                 </div>
@@ -562,6 +598,23 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
                     </div>
                   </div>
                 </div>
+                {(pestResult.toxicityCategory || pestResult.phiDays !== undefined) && (
+                  <div class="p-3 rounded-lg bg-[#FDF3E3] border border-[#C47D12] text-xs font-semibold text-[#78350F] flex flex-wrap gap-3 tabular-nums">
+                    {pestResult.toxicityCategory && (
+                      <span>
+                        Toxicity: {pestResult.toxicityCategory}
+                        {pestResult.toxicityCategory === 'CAT_4_GREEN'
+                          ? ' (CAUTION)'
+                          : pestResult.toxicityCategory === 'CAT_3_BLUE'
+                            ? ' (DANGER)'
+                            : ''}
+                      </span>
+                    )}
+                    {pestResult.phiDays !== undefined && (
+                      <span>PHI (Pre-Harvest Interval): {pestResult.phiDays} days</span>
+                    )}
+                  </div>
+                )}
                 {pestResult.recommendedPacks.length > 0 && (
                   <div class="p-3 rounded-lg bg-[#DCFCE7]/50 border border-[#15803D] text-sm">
                     <strong>Store Pack Combination: </strong>
@@ -569,13 +622,13 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
                   </div>
                 )}
                 <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5] text-xs space-y-1">
-                  <div class="font-semibold">Tank Mixing Sequence:</div>
+                  <div class="font-semibold">Tank Mixing Sequence (WALES Order: WP/WG → SC → EC → SL → Adjuvant):</div>
                   {pestResult.mixingOrder.map((m, i) => <div key={i}>{locale === 'kn' ? m.kn : m.en}</div>)}
                 </div>
               </div>
             ) : (
-              <div class="p-4 rounded-lg bg-[#FEF3C7] border border-[#B45309] text-sm font-semibold text-[#78350F]">
-                {locale === 'kn' ? pestResult.message.kn : pestResult.message.en}
+              <div data-error-code={pestResult.code} class="p-4 rounded-lg bg-[#FEF3C7] border border-[#B45309] text-sm font-semibold text-[#78350F]">
+                [{pestResult.code}] {locale === 'kn' ? pestResult.message.kn : pestResult.message.en}
               </div>
             )
           )}

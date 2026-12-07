@@ -45,7 +45,7 @@
 - [x] Build interactive 3-step `SoilCropFinderIsland` + RSK Soil Health Card (SHC) Matcher on `/` and `/soil-finder`
 - [x] Build 3-season `SeasonalBanner.astro` (`May–Aug` 60% Kharif, `Sep–Dec` 33% Rabi, `Jan–Apr` 6% Summer)
 - [x] Replace e-commerce notions with `TokenSlipWidget.astro` (WhatsApp Inquiry / Token Slip with acreage & Bukkambudi/Shivani/Sollapura/Beguru village chips), sticky WhatsApp yellow-leaf photo CTA, footer Dealer Licence (`FCO/CKM/2026/0142`), Aadhaar DBT pickup badges, and `pragathi-agri-v5` SW precache
-- [x] Verify `npm run typecheck` (0 errors), `npm test` (52/52 hooks + 35/35 unit tests passing), `npm run build` (`~25 KB` gz home JS, `< 80 KB` budget), and live HTTP SSR probe across 20 routes
+- [x] Verify `npm run typecheck` (0 errors), `npm test` (52/52 hooks + 35/35 unit tests passing), `npm run build` (`< 80 KB` gz budget across all routes), and `node tests/e2e/run-e2e.mjs` (`127 / 127` E2E tests across all 4 tiers with `0` skipped)
 
 ## Next / Field Validation Backlog
 - [x] Extract verified shop name (`Pragati Fertilizers`), building (`"Pragati Nilaya"`), address (`T.M.C. Road, Near Bus Stand, Ajjampur – 577547`), `establishedYear: 1973` (50+ yr Golden Jubilee), and storefront brands (`Zuari / Jai Kisaan`, `FACT`) into `src/data/storeProfile.ts`

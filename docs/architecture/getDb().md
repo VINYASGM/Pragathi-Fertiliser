@@ -1,12 +1,12 @@
 ---
 source_file: "src/server/stockRepository.ts"
 type: "code"
-community: "Community 6"
-location: "L102"
+community: "Community 4"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_4
 ---
 
 # getDb()
@@ -24,4 +24,4 @@ tags:
 - [[updateFarmerEnquiryStatus()]] - `calls` [EXTRACTED]
 - [[updatePackStock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_4

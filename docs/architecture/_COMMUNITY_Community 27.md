@@ -1,16 +1,19 @@
 ---
 type: community
-cohesion: 1.00
-members: 1
+cohesion: 0.50
+members: 4
 ---
 
 # Community 27
 
-**Cohesion:** 1.00 - tightly connected
-**Members:** 1 nodes
+**Cohesion:** 0.50 - moderately connected
+**Members:** 4 nodes
 
 ## Members
-- [[astro.config.mjs]] - code - astro.config.mjs
+- [[fs]] - code - .antigravity/scripts/knowledge-injector.js
+- [[knowledge-injector.js]] - code - .antigravity/scripts/knowledge-injector.js
+- [[main()_1]] - code - .antigravity/scripts/knowledge-injector.js
+- [[path_1]] - code - .antigravity/scripts/knowledge-injector.js
 
 ## Live Query (requires Dataview plugin)
 

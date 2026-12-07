@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/compatibilityPure.ts"
 type: "code"
-community: "Community 14"
+community: "Community 18"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_18
 ---
 
 # getWalesBucket()
@@ -15,4 +15,4 @@ tags:
 - [[checkTankMixCompatibilityWithCatalog()]] - `calls` [EXTRACTED]
 - [[compatibilityPure.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_18

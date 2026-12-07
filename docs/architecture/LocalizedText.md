@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/product.ts"
 type: "code"
-community: "Community 15"
+community: "Community 0"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_0
 ---
 
 # LocalizedText
@@ -36,4 +36,4 @@ tags:
 - [[stockFreshness.ts]] - `imports` [EXTRACTED]
 - [[store.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_0

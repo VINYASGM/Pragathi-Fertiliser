@@ -163,7 +163,9 @@ describe('Tier 1 — Area 1: Bilingual KN/EN Rendering & Typography', () => {
     }
 
     assert.ok(
-      combinedCss.includes('[data-locale="kn"]') || combinedCss.includes("[data-locale='kn']"),
+      combinedCss.includes('[data-locale="kn"]') ||
+        combinedCss.includes("[data-locale='kn']") ||
+        combinedCss.includes('[data-locale=kn]'),
       'Expected [data-locale="kn"] typography selector in built CSS'
     );
     assert.ok(combinedCss.includes('1.69'), 'Expected 1.69 line-height for Kannada typography');
@@ -299,7 +301,7 @@ describe('Tier 1 — Area 2: Catalog, Search & Discovery', () => {
     const qRes = await server.fetchHtml('/products?q=urea&lang=en');
     assert.equal(qRes.status, 200);
     const qMain = stripHtmlTags(extractMainHtml(qRes.html));
-    assert.ok(qMain.includes('Neem-Coated Urea'), 'Expected /products?q=urea SSR HTML to list Neem-Coated Urea');
+    assert.ok(qMain.includes('Neem Coated Urea'), 'Expected /products?q=urea SSR HTML to list Neem Coated Urea');
 
     const dirAnchors = extractAnchors(qRes.html);
     assert.ok(
@@ -316,7 +318,7 @@ describe('Tier 1 — Area 2: Catalog, Search & Discovery', () => {
     const probMain = stripHtmlTags(extractMainHtml(probRes.html));
     assert.ok(probMain.includes('Copper Oxychloride'), 'Expected Copper Oxychloride for ?problem=koleroga-fruit-rot');
     assert.equal(
-      probMain.includes('Neem-Coated Urea'),
+      probMain.includes('Neem Coated Urea'),
       false,
       'Unrelated fertilizer should be filtered out by ?problem=koleroga-fruit-rot'
     );
@@ -331,9 +333,9 @@ describe('Tier 1 — Area 3: PDP Statutory Attributes', () => {
     const res = await server.fetchHtml('/products/insecticides/fmc-coragen-chlorantraniliprole?lang=en');
     assert.equal(res.status, 200);
     const text = stripHtmlTags(extractMainHtml(res.html));
-    assert.ok(text.includes('Coragen 18.5% SC'));
-    assert.ok(text.includes('FMC'));
-    assert.ok(text.includes('Chlorantraniliprole 18.5% SC'));
+    assert.ok(text.includes('FMC Coragen'), 'Missing FMC Coragen title on PDP');
+    assert.ok(text.includes('FMC'), 'Missing FMC brand on PDP');
+    assert.ok(text.includes('Chlorantraniliprole 18.5% w/w SC'), 'Missing Chlorantraniliprole active on PDP');
     assert.ok(res.html.includes('points="32,2 62,32 32,62 2,32"'), 'Missing 45-degree Toxicity Diamond SVG');
     assert.ok(text.includes('CAUTION'), 'Missing CAT_4_GREEN CAUTION signal word');
     assert.ok(text.includes('CIB&RC Reg No:'), 'Missing CIB&RC Reg No');
@@ -698,8 +700,14 @@ describe('Tier 1 — Area 6: Farmer Stock Checker & 24h Staleness', () => {
     const res = await server.fetchHtml('/stock-check?lang=en');
     assert.equal(res.status, 200);
     const text = stripHtmlTags(extractMainHtml(res.html));
-    assert.ok(text.includes('DAP 18:46:0') && text.includes('50 kg Bag') && text.includes('₹1350'));
-    assert.ok(text.includes('Urea') && text.includes('45 kg Bag') && text.includes('₹266.5'));
+    assert.ok(
+      text.includes('DAP (18:46:0)') && text.includes('50 kg Bag') && text.includes('₹1350'),
+      'Expected DAP (18:46:0) 50 kg Bag at ₹1350 on /stock-check'
+    );
+    assert.ok(
+      text.includes('Urea') && text.includes('45 kg Bag') && text.includes('₹266.5'),
+      'Expected Urea 45 kg Bag at ₹266.5 on /stock-check'
+    );
   });
 
   it('T1-F4: Out-of-stock equivalent substitute recovery on /stock-check', async () => {

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/e2e/run-e2e.mjs"
 type: "code"
-community: "Community 18"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_21
 ---
 
 # run-e2e.mjs
@@ -22,4 +22,4 @@ tags:
 - [[testResult]] - `contains` [EXTRACTED]
 - [[tierFiles]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_21

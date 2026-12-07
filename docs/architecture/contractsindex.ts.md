@@ -1,19 +1,17 @@
 ---
 source_file: "src/contracts/index.ts"
 type: "code"
-community: "Community 17"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # contracts/index.ts
 
 ## Connections
-- [[AdminStockIsland.tsx]] - `imports_from` [EXTRACTED]
-- [[CalculatorResultsIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[LazyMapIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchBarIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[agronomy.ts]] - `re_exports` [EXTRACTED]
@@ -28,4 +26,4 @@ tags:
 - [[stockFreshness.ts]] - `imports_from` [EXTRACTED]
 - [[store.ts]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_0
