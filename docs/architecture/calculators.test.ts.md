@@ -1,12 +1,12 @@
 ---
 source_file: "tests/calculators.test.ts"
 type: "code"
-community: "Community 3"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_4
 ---
 
 # calculators.test.ts
@@ -25,4 +25,4 @@ tags:
 - [[products.ts]] - `imports_from` [EXTRACTED]
 - [[pure.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,17 +1,17 @@
 ---
-source_file: "src/pages/stock-check.astro"
+source_file: "src/pages/calculators/[tool].astro"
 type: "code"
-community: "Community 14"
-location: "L10"
+community: "Community 0"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_0
 ---
 
 # compliantProducts
 
 ## Connections
-- [[stock-check.astro]] - `contains` [EXTRACTED]
+- [[tool.astro]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_0

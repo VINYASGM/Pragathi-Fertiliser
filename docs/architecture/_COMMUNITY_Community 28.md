@@ -10,8 +10,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[PRECACHE_URLS]] - code - public/sw.js
-- [[sw.js]] - code - public/sw.js
+- [[GET()]] - code - src/pages/api/health.ts
+- [[health.ts]] - code - src/pages/api/health.ts
 
 ## Live Query (requires Dataview plugin)
 

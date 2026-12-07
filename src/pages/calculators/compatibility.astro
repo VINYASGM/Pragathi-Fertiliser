@@ -6,7 +6,7 @@ import { filterCompliantProducts } from '../../core/compliance';
 import { buildCalculatorCompatibilityOptions } from '../../core/calculators/pure';
 import { PRODUCTS } from '../../data/products';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 const compliantProducts = filterCompliantProducts(PRODUCTS);
 const compatOptions = buildCalculatorCompatibilityOptions(compliantProducts);
 ---

@@ -8,12 +8,13 @@ import { PROBLEMS } from '../../data/problems';
 import { PRODUCTS } from '../../data/products';
 import { getEffectiveStockMap } from '../../server/stockRepository';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
-const cropSlug = Astro.params.crop ?? 'arecanut';
-const matchedCrop = CROPS.find((c) => c.slug === cropSlug);
-if (!matchedCrop) {
-  return new Response('Crop not found', { status: 404 });
+export function getStaticPaths() {
+  return CROPS.map((c) => ({ params: { crop: c.slug } }));
 }
+
+const locale = getLocaleFromCookieOrUrl(Astro.url);
+const cropSlug = Astro.params.crop ?? 'arecanut';
+const matchedCrop = CROPS.find((c) => c.slug === cropSlug) ?? CROPS[0];
 const crop = matchedCrop;
 
 const selectedStageId = Astro.url.searchParams.get('stage') ?? crop.stages[0]?.stageId ?? 'basal_sowing';

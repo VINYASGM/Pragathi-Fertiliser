@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/calculator.ts"
 type: "code"
-community: "Community 0"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_12
 ---
 
 # calculator.ts
@@ -47,4 +47,4 @@ tags:
 - [[contractsindex.ts]] - `re_exports` [EXTRACTED]
 - [[product.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/calculator.ts"
 type: "code"
-community: "Community 0"
+community: "Community 22"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_22
 ---
 
 # LandAreaInput
@@ -15,4 +15,4 @@ tags:
 - [[area.ts]] - `imports` [EXTRACTED]
 - [[calculator.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_22

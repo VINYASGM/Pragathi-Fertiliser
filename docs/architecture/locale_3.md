@@ -1,17 +1,17 @@
 ---
-source_file: "src/pages/visit-contact.astro"
+source_file: "src/pages/calculators/compatibility.astro"
 type: "code"
-community: "Community 14"
+community: "Community 0"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_0
 ---
 
 # locale
 
 ## Connections
-- [[visit-contact.astro]] - `contains` [EXTRACTED]
+- [[compatibility.astro]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_0

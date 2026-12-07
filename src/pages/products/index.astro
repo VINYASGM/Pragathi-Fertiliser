@@ -12,7 +12,7 @@ import { AJJAMPURA_GAP_COLLECTIONS } from '../../data/ajjampuraAgronomy';
 import { AUTHORIZED_BRANDS, buildWhatsappUrl } from '../../data/storeProfile';
 import { getEffectiveStockMap } from '../../server/stockRepository';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 const qParam = (Astro.url.searchParams.get('q') ?? '').trim();
 const qLower = qParam.toLowerCase();
 const compliantProducts = filterCompliantProducts(PRODUCTS);

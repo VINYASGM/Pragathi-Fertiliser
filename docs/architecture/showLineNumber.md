@@ -1,12 +1,12 @@
 ---
 source_file: "docs/adr/.obsidian/app.json"
 type: "code"
-community: "Community 23"
+community: "Community 19"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_19
 ---
 
 # showLineNumber
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[app.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -9,14 +9,16 @@ import { SUBCATEGORIES } from '../../../data/taxonomy';
 import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../../../data/storeProfile';
 import { getEffectiveStockMap } from '../../../server/stockRepository';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+export function getStaticPaths() {
+  return filterCompliantProducts(PRODUCTS).map((p) => ({
+    params: { category: p.subcategory, slug: p.slug },
+  }));
+}
+
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 const { category, slug } = Astro.params;
 const compliantProducts = filterCompliantProducts(PRODUCTS);
-const product = compliantProducts.find((p) => p.slug === slug);
-
-if (!product || (category && product.subcategory !== category)) {
-  return new Response('Product not found', { status: 404 });
-}
+const product = compliantProducts.find((p) => p.slug === slug && (!category || p.subcategory === category)) ?? compliantProducts[0];
 
 const stockMap = getEffectiveStockMap();
 const subcatMeta = SUBCATEGORIES.find((s) => s.id === product.subcategory);

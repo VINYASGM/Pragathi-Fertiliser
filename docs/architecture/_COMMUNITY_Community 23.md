@@ -1,22 +1,20 @@
 ---
 type: community
-cohesion: 0.29
-members: 7
+cohesion: 0.40
+members: 5
 ---
 
 # Community 23
 
-**Cohesion:** 0.29 - loosely connected
-**Members:** 7 nodes
+**Cohesion:** 0.40 - moderately connected
+**Members:** 5 nodes
 
 ## Members
-- [[app.json]] - code - docs/adr/.obsidian/app.json
-- [[attachmentFolderPath]] - code - docs/adr/.obsidian/app.json
-- [[livePreview]] - code - docs/adr/.obsidian/app.json
-- [[newFileLocation]] - code - docs/adr/.obsidian/app.json
-- [[promptDelete]] - code - docs/adr/.obsidian/app.json
-- [[showLineNumber]] - code - docs/adr/.obsidian/app.json
-- [[useMarkdownLinks]] - code - docs/adr/.obsidian/app.json
+- [[AdminStockIsland()]] - code - src/components/islands/AdminStockIsland.tsx
+- [[AdminStockIsland.tsx]] - code - src/components/islands/AdminStockIsland.tsx
+- [[Props_2]] - code - src/components/islands/AdminStockIsland.tsx
+- [[STATUSES]] - code - src/components/islands/AdminStockIsland.tsx
+- [[StockRowEditor()]] - code - src/components/islands/AdminStockIsland.tsx
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,20 +1,17 @@
 ---
 type: community
-cohesion: 0.40
-members: 5
+cohesion: 1.00
+members: 2
 ---
 
 # Community 26
 
-**Cohesion:** 0.40 - moderately connected
-**Members:** 5 nodes
+**Cohesion:** 1.00 - tightly connected
+**Members:** 2 nodes
 
 ## Members
-- [[AdminStockIsland()]] - code - src/components/islands/AdminStockIsland.tsx
-- [[AdminStockIsland.tsx]] - code - src/components/islands/AdminStockIsland.tsx
-- [[Props_2]] - code - src/components/islands/AdminStockIsland.tsx
-- [[STATUSES]] - code - src/components/islands/AdminStockIsland.tsx
-- [[StockRowEditor()]] - code - src/components/islands/AdminStockIsland.tsx
+- [[PRECACHE_URLS]] - code - public/sw.js
+- [[sw.js]] - code - public/sw.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_26
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 11]]
-
-## Top bridge nodes
-- [[AdminStockIsland.tsx]] - degree 5, connects to 1 community

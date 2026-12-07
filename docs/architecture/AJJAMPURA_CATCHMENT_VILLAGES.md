@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/storeProfile.ts"
 type: "code"
-community: "Community 7"
+community: "Community 1"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_1
 ---
 
 # AJJAMPURA_CATCHMENT_VILLAGES
@@ -15,4 +15,4 @@ tags:
 - [[TokenSlipWidget.astro]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -10,7 +10,17 @@ import { AJJAMPURA_GAP_COLLECTIONS } from '../../../data/ajjampuraAgronomy';
 import { AUTHORIZED_BRANDS } from '../../../data/storeProfile';
 import { getEffectiveStockMap } from '../../../server/stockRepository';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+export function getStaticPaths() {
+  const categories = [
+    'all',
+    ...DIVISIONS.map((d) => d.id),
+    ...SUBCATEGORIES.map((s) => s.id),
+    ...AJJAMPURA_GAP_COLLECTIONS.map((g) => g.id),
+  ];
+  return categories.map((category) => ({ params: { category } }));
+}
+
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 const categoryParam = Astro.params.category ?? 'all';
 const brandFilter = Astro.url.searchParams.get('brand') ?? '';
 const cropFilter = Astro.url.searchParams.get('crop') ?? '';

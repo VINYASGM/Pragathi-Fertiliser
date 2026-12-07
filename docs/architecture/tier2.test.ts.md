@@ -1,12 +1,12 @@
 ---
 source_file: "tests/e2e/tier2.test.ts"
 type: "code"
-community: "Community 2"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # tier2.test.ts
@@ -31,4 +31,4 @@ tags:
 - [[startIsolatedServer()]] - `imports` [EXTRACTED]
 - [[stripHtmlTags()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_5

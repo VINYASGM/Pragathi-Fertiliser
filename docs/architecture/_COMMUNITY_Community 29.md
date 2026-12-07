@@ -10,8 +10,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET()]] - code - src/pages/api/health.ts
-- [[health.ts]] - code - src/pages/api/health.ts
+- [[GET()_1]] - code - src/pages/api/stock.ts
+- [[apistock.ts]] - code - src/pages/api/stock.ts
 
 ## Live Query (requires Dataview plugin)
 

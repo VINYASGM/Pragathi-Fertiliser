@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/cost.ts"
 type: "code"
-community: "Community 3"
+community: "Community 4"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_4
 ---
 
 # calculateFertilizerCost()
@@ -15,4 +15,4 @@ tags:
 - [[ROUND2()_2]] - `calls` [EXTRACTED]
 - [[cost.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_4

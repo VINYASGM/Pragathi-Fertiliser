@@ -1,12 +1,12 @@
 ---
 source_file: "tests/e2e/harness.ts"
 type: "code"
-community: "Community 2"
+community: "Community 5"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # StockStatusValue
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[harness.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_5

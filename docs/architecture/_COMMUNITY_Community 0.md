@@ -1,83 +1,81 @@
 ---
 type: community
-cohesion: 0.05
-members: 68
+cohesion: 0.06
+members: 66
 ---
 
 # Community 0
 
-**Cohesion:** 0.05 - loosely connected
-**Members:** 68 nodes
+**Cohesion:** 0.06 - loosely connected
+**Members:** 66 nodes
 
 ## Members
-- [[AgroClimaticZone]] - code - src/contracts/agronomy.ts
-- [[AreaUnit]] - code - src/contracts/calculator.ts
-- [[BrandRecord]] - code - src/contracts/product.ts
-- [[CalcError]] - code - src/contracts/calculator.ts
-- [[CalculatorCompatibilityOption]] - code - src/contracts/calculator.ts
-- [[CalculatorCropOption]] - code - src/contracts/calculator.ts
-- [[CalculatorPackSizeOption]] - code - src/contracts/calculator.ts
-- [[CalculatorPesticideOption]] - code - src/contracts/calculator.ts
-- [[CompatibilityCheckInput]] - code - src/contracts/calculator.ts
-- [[CompatibilityCheckResult]] - code - src/contracts/calculator.ts
-- [[CompatibilityChemClass]] - code - src/contracts/calculator.ts
-- [[CompatibilitySeverity]] - code - src/contracts/calculator.ts
-- [[CostCalcInput]] - code - src/contracts/calculator.ts
-- [[CostCalcOutput]] - code - src/contracts/calculator.ts
-- [[CostCarrierComparisonRow]] - code - src/contracts/calculator.ts
-- [[CropGroupId]] - code - src/contracts/agronomy.ts
-- [[CropProfile]] - code - src/contracts/agronomy.ts
-- [[CropStageGuide]] - code - src/contracts/agronomy.ts
-- [[DivisionId]] - code - src/contracts/product.ts
-- [[FarmingCondition]] - code - src/contracts/calculator.ts
-- [[FertilizerCalcInput]] - code - src/contracts/calculator.ts
-- [[FertilizerCalcOutput]] - code - src/contracts/calculator.ts
-- [[FertilizerLineResult]] - code - src/contracts/calculator.ts
-- [[FormulationCode]] - code - src/contracts/product.ts
-- [[FormulationGuide]] - code - src/contracts/product.ts
-- [[KarnatakaZoneNumber]] - code - src/contracts/agronomy.ts
-- [[LabelDosageRow]] - code - src/contracts/product.ts
-- [[LandAreaInput]] - code - src/contracts/calculator.ts
-- [[LandConversionResult]] - code - src/contracts/calculator.ts
-- [[LazyMapIsland()]] - code - src/components/islands/LazyMapIsland.tsx
-- [[LazyMapIsland.tsx]] - code - src/components/islands/LazyMapIsland.tsx
-- [[Locale_4]] - code - src/contracts/product.ts
-- [[LocalizedText]] - code - src/contracts/product.ts
-- [[PCarrierChoice]] - code - src/contracts/calculator.ts
-- [[PackMixRecommendation]] - code - src/contracts/calculator.ts
-- [[PackVariant]] - code - src/contracts/product.ts
-- [[PesticideCalcInput]] - code - src/contracts/calculator.ts
-- [[PesticideCalcOutput]] - code - src/contracts/calculator.ts
-- [[PesticideMode]] - code - src/contracts/calculator.ts
-- [[PpeItem]] - code - src/contracts/product.ts
-- [[ProblemCard]] - code - src/contracts/agronomy.ts
-- [[ProblemCategory]] - code - src/contracts/agronomy.ts
-- [[ProductRecord]] - code - src/contracts/product.ts
-- [[Props]] - code - src/components/islands/LazyMapIsland.tsx
-- [[Props_1]] - code - src/components/islands/SearchBarIsland.tsx
-- [[ROUND2()]] - code - src/core/calculators/area.ts
-- [[ROUND2()_1]] - code - src/core/calculators/spray.ts
-- [[ROUND4()]] - code - src/core/calculators/area.ts
-- [[RegulatoryFramework]] - code - src/contracts/product.ts
-- [[SearchBarIsland.tsx]] - code - src/components/islands/SearchBarIsland.tsx
-- [[SeasonId]] - code - src/contracts/agronomy.ts
-- [[SharedCalculatorResultsState]] - code - src/contracts/calculator.ts
-- [[SpeechRecognitionLike]] - code - src/components/islands/SearchBarIsland.tsx
-- [[SprayCalcInput]] - code - src/contracts/calculator.ts
-- [[SprayCalcOutput]] - code - src/contracts/calculator.ts
-- [[StoreProfile]] - code - src/contracts/store.ts
-- [[SubcategoryId]] - code - src/contracts/product.ts
-- [[SubcategoryMeta]] - code - src/contracts/product.ts
-- [[ToxicityCategory]] - code - src/contracts/product.ts
-- [[agronomy.ts]] - code - src/contracts/agronomy.ts
-- [[area.ts]] - code - src/core/calculators/area.ts
-- [[calculateSpraySolution()]] - code - src/core/calculators/spray.ts
-- [[calculator.ts]] - code - src/contracts/calculator.ts
-- [[contractsindex.ts]] - code - src/contracts/index.ts
-- [[convertLandArea()]] - code - src/core/calculators/area.ts
-- [[product.ts]] - code - src/contracts/product.ts
-- [[spray.ts]] - code - src/core/calculators/spray.ts
-- [[store.ts]] - code - src/contracts/store.ts
+- [[......componentsToxicityDiamond.astro]] - code - src/components/ToxicityDiamond.astro
+- [[......componentsislandsPackStockSelectorIsland]] - code - src/components/islands/PackStockSelectorIsland
+- [[....componentsislandsAdminStockIsland]] - code - src/components/islands/AdminStockIsland
+- [[....componentsislandsCalculatorResultsIsland]] - code - src/components/islands/CalculatorResultsIsland
+- [[....componentsislandsCalculatorSuiteIsland]] - code - src/components/islands/CalculatorSuiteIsland
+- [[....componentsislandsCompatibilityCheckerIsland]] - code - src/components/islands/CompatibilityCheckerIsland
+- [[....corecalculatorspure]] - code - src/core/calculators/pure
+- [[....datazones]] - code - src/data/zones
+- [[..componentsProductCard.astro]] - code - src/components/ProductCard.astro
+- [[..componentsSeasonalBanner.astro]] - code - src/components/SeasonalBanner.astro
+- [[..componentsislandsEnquiryFormIsland]] - code - src/components/islands/EnquiryFormIsland
+- [[..componentsislandsLazyMapIsland]] - code - src/components/islands/LazyMapIsland
+- [[..componentsislandsSearchBarIsland]] - code - src/components/islands/SearchBarIsland
+- [[..componentsislandsSoilCropFinderIsland]] - code - src/components/islands/SoilCropFinderIsland
+- [[..componentsislandsStockCheckerIsland]] - code - src/components/islands/StockCheckerIsland
+- [[..corecompliance]] - code - src/core/compliance
+- [[..corei18n]] - code - src/core/i18n
+- [[..dataajjampuraAgronomy]] - code - src/data/ajjampuraAgronomy
+- [[..datacrops]] - code - src/data/crops
+- [[..dataproblems]] - code - src/data/problems
+- [[..dataproducts]] - code - src/data/products
+- [[..datastoreProfile]] - code - src/data/storeProfile
+- [[..datataxonomy]] - code - src/data/taxonomy
+- [[..layoutsBaseLayout.astro]] - code - src/layouts/BaseLayout.astro
+- [[..serverstockRepository]] - code - src/server/stockRepository
+- [[unnamed]] - code - src/pages/calculators/[tool].astro
+- [[categoryindex.astro]] - code - src/pages/products/[category]/index.astro
+- [[crop.astro]] - code - src/pages/crops/[crop].astro
+- [[slug.astro]] - code - src/pages/products/[category]/[slug].astro
+- [[tool.astro]] - code - src/pages/calculators/[tool].astro
+- [[about.astro]] - code - src/pages/about.astro
+- [[compatOptions]] - code - src/pages/calculators/compatibility.astro
+- [[compatibility.astro]] - code - src/pages/calculators/compatibility.astro
+- [[compliantProducts]] - code - src/pages/admin/stock.astro
+- [[compliantProducts_2]] - code - src/pages/calculators/compatibility.astro
+- [[compliantProducts_1]] - code - src/pages/calculators/[tool].astro
+- [[compliantProducts_3]] - code - src/pages/problems/index.astro
+- [[compliantProducts_4]] - code - src/pages/soil-finder.astro
+- [[compliantProducts_5]] - code - src/pages/stock-check.astro
+- [[cropsindex.astro]] - code - src/pages/crops/index.astro
+- [[filteredProblems]] - code - src/pages/problems/index.astro
+- [[getStaticPaths()]] - code - src/pages/calculators/[tool].astro
+- [[getStaticPaths()_1]] - code - src/pages/crops/[crop].astro
+- [[getStaticPaths()_3]] - code - src/pages/products/[category]/index.astro
+- [[getStaticPaths()_2]] - code - src/pages/products/[category]/[slug].astro
+- [[locale_1]] - code - src/pages/admin/stock.astro
+- [[locale_3]] - code - src/pages/calculators/compatibility.astro
+- [[locale_4]] - code - src/pages/calculators/results.astro
+- [[locale_2]] - code - src/pages/calculators/[tool].astro
+- [[locale_5]] - code - src/pages/problems/index.astro
+- [[locale_6]] - code - src/pages/soil-finder.astro
+- [[locale_7]] - code - src/pages/stock-check.astro
+- [[locale_8]] - code - src/pages/visit-contact.astro
+- [[pagesindex.astro]] - code - src/pages/index.astro
+- [[problemsindex.astro]] - code - src/pages/problems/index.astro
+- [[productsindex.astro]] - code - src/pages/products/index.astro
+- [[results.astro]] - code - src/pages/calculators/results.astro
+- [[soil-finder.astro]] - code - src/pages/soil-finder.astro
+- [[stock-check.astro]] - code - src/pages/stock-check.astro
+- [[stock.astro]] - code - src/pages/admin/stock.astro
+- [[stockMap]] - code - src/pages/admin/stock.astro
+- [[stockMap_1]] - code - src/pages/calculators/[tool].astro
+- [[stockMap_2]] - code - src/pages/problems/index.astro
+- [[stockMap_3]] - code - src/pages/stock-check.astro
+- [[t()_1]] - code - src/pages/crops/index.astro
+- [[visit-contact.astro]] - code - src/pages/visit-contact.astro
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,15 +85,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[contractsindex.ts]] - degree 13, connects to 3 communities
-- [[LocalizedText]] - degree 23, connects to 2 communities
-- [[SearchBarIsland.tsx]] - degree 12, connects to 2 communities
-- [[LazyMapIsland.tsx]] - degree 8, connects to 2 communities
-- [[Locale_4]] - degree 6, connects to 1 community
+- [[problemsindex.astro]] - degree 14, connects to 1 community
+- [[..datastoreProfile]] - degree 8, connects to 1 community
