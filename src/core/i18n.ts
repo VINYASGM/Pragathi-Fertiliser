@@ -3,6 +3,8 @@ import type { Locale, LocalizedText } from '../contracts';
 export function getLocaleFromCookieOrUrl(url: URL, cookieHeader?: string | null): Locale {
   const param = url.searchParams.get('lang');
   if (param === 'kn' || param === 'en') return param;
+  const cleanPath = url.pathname.replace(/^\/Pragathi-Fertiliser(?=\/|$)/, '') || '/';
+  if (/^\/en(?:\/|$)/.test(cleanPath)) return 'en';
   if (cookieHeader) {
     const match = cookieHeader.match(/(?:^|;\s*)pg_locale=(kn|en)/);
     if (match) return match[1] as Locale;

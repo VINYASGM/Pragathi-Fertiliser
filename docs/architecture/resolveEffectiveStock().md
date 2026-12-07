@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/stockFreshness.ts"
 type: "code"
-community: "Community 12"
+community: "Community 11"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_11
 ---
 
 # resolveEffectiveStock()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[stockFreshness.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_11

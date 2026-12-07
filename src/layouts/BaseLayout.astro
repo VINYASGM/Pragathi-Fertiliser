@@ -17,8 +17,20 @@ interface Props {
 const { title, description, locale, activeTab = 'home', hideBottomNav = false } = Astro.props;
 const currentUrl = Astro.url;
 const altLocale: Locale = locale === 'kn' ? 'en' : 'kn';
-const switchUrl = new URL(currentUrl);
-switchUrl.searchParams.set('lang', altLocale);
+const rawBasePrefix = withBase('/');
+const baseNoSlash = rawBasePrefix === '/' ? '' : rawBasePrefix.replace(/\/+$/, '');
+const strippedPath =
+  baseNoSlash && currentUrl.pathname.startsWith(baseNoSlash)
+    ? currentUrl.pathname.slice(baseNoSlash.length) || '/'
+    : currentUrl.pathname;
+const cleanRoutePath = strippedPath.replace(/^\/en(?=\/|$)/, '') || '/';
+const switchRoute =
+  altLocale === 'en'
+    ? cleanRoutePath === '/'
+      ? '/en/'
+      : `/en${cleanRoutePath}`
+    : cleanRoutePath;
+const switchHref = withBase(switchRoute);
 
 const nowHour = new Date().getHours() + new Date().getMinutes() / 60;
 const isSunday = new Date().getDay() === STORE_PROFILE.closedDayIndex;
@@ -40,7 +52,27 @@ const bottomActive =
     <meta name="theme-color" content="#1F5137" />
     <title>{title} | {t(STORE_PROFILE.name, locale)}</title>
     <meta name="description" content={description ?? t(STORE_PROFILE.tagline, locale)} />
-    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="manifest" href={withBase('/manifest.webmanifest')} />
+    <script is:inline define:vars={{ basePrefix: baseNoSlash }}>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var qLang = params.get('lang');
+        if (qLang !== 'en' && qLang !== 'kn') return;
+        var p = window.location.pathname;
+        var rel = basePrefix && p.indexOf(basePrefix) === 0 ? p.slice(basePrefix.length) || '/' : p;
+        var isEnPath = rel === '/en' || rel.indexOf('/en/') === 0;
+        params.delete('lang');
+        var rest = params.toString();
+        var suffix = rest ? '?' + rest : '';
+        if (qLang === 'en' && !isEnPath) {
+          var target = basePrefix + (rel === '/' ? '/en/' : '/en' + rel) + suffix;
+          window.location.replace(target);
+        } else if (qLang === 'kn' && isEnPath) {
+          var knRel = rel.replace(/^\/en(?=\/|$)/, '') || '/';
+          window.location.replace((basePrefix || '') + knRel + suffix);
+        }
+      })();
+    </script>
   </head>
   <body class="min-h-screen flex flex-col bg-[#FAF8F4] text-[#1C231F] pb-20 lg:pb-0">
     <!-- Offline status banner (controlled dynamically) -->
@@ -104,7 +136,8 @@ const bottomActive =
         <!-- Language Pill Toggle & One-Tap Call -->
         <div class="flex items-center gap-2 shrink-0">
           <a
-            href={switchUrl.pathname + switchUrl.search}
+            data-locale-toggle="true"
+            href={switchHref}
             onclick={`document.cookie='pg_locale=${altLocale};path=/;max-age=31536000'`}
             class="inline-flex items-center min-h-[40px] px-3 rounded-full border border-[#7A7366] bg-[#FAF8F4] text-sm font-semibold text-[#1C231F] hover:border-[#1F5137]"
             aria-label={locale === 'kn' ? 'Switch to English' : 'ಕನ್ನಡಕ್ಕೆ ಬದಲಿಸಿ'}

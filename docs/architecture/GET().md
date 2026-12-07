@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/api/health.ts"
 type: "code"
-community: "Community 31"
+community: "Community 44"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_44
 ---
 
 # GET()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[health.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_44

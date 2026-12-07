@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/open-pr-on-goal.js"
 type: "code"
-community: "Community 5"
+community: "Community 4"
 location: "L45"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/Community_4
 ---
 
 # getLatestCommitMessage()
@@ -15,4 +15,4 @@ tags:
 - [[dispatchPr()]] - `calls` [EXTRACTED]
 - [[open-pr-on-goal.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/Community_4

@@ -1,30 +1,28 @@
 ---
 type: community
-cohesion: 0.21
-members: 15
+cohesion: 0.24
+members: 13
 ---
 
 # Community 14
 
-**Cohesion:** 0.21 - loosely connected
-**Members:** 15 nodes
+**Cohesion:** 0.24 - loosely connected
+**Members:** 13 nodes
 
 ## Members
-- [[BIO_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
-- [[CHEM_CLASS_LABELS]] - code - src/core/calculators/compatibilityPure.ts
-- [[COMPATIBILITY_RULES]] - code - src/core/calculators/compatibilityPure.ts
-- [[CompatibilityRule]] - code - src/core/calculators/compatibilityPure.ts
-- [[PHOSPHATE_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
-- [[STANDARD_WALES_MIXING_ORDER]] - code - src/core/calculators/compatibilityPure.ts
-- [[SULPHATE_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
-- [[checkTankMixCompatibility()]] - code - src/core/calculators/compatibility.ts
-- [[checkTankMixCompatibilityWithCatalog()]] - code - src/core/calculators/compatibilityPure.ts
-- [[classifyFertilizerOrConditioner()]] - code - src/core/calculators/compatibilityPure.ts
-- [[classifyProduct()]] - code - src/core/calculators/compatibilityPure.ts
-- [[compatibility.ts]] - code - src/core/calculators/compatibility.ts
-- [[compatibilityPure.ts]] - code - src/core/calculators/compatibilityPure.ts
-- [[evaluateEnvironmentCautions()]] - code - src/core/calculators/compatibilityPure.ts
-- [[getWalesBucket()]] - code - src/core/calculators/compatibilityPure.ts
+- [[CalculatorResultsIsland()]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[CalculatorResultsIsland.tsx]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[EnquiryFormIsland()]] - code - src/components/islands/EnquiryFormIsland.tsx
+- [[EnquiryFormIsland.tsx]] - code - src/components/islands/EnquiryFormIsland.tsx
+- [[LazyMapIsland()]] - code - src/components/islands/LazyMapIsland.tsx
+- [[LazyMapIsland.tsx]] - code - src/components/islands/LazyMapIsland.tsx
+- [[Props_2]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[Props_4]] - code - src/components/islands/EnquiryFormIsland.tsx
+- [[Props_5]] - code - src/components/islands/LazyMapIsland.tsx
+- [[STATIC_ASSET_PREFIXES]] - code - src/core/basePath.ts
+- [[StoredCalcPlan]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[basePath.ts]] - code - src/core/basePath.ts
+- [[withBase()]] - code - src/core/basePath.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,8 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[compatibility.ts]] - degree 6, connects to 2 communities
+- [[withBase()]] - degree 21, connects to 7 communities
+- [[basePath.ts]] - degree 12, connects to 7 communities

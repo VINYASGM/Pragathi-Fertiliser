@@ -1,12 +1,12 @@
 ---
 source_file: "src/server/stockRepository.ts"
 type: "code"
-community: "Community 7"
+community: "Community 6"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_6
 ---
 
 # getAllEffectiveStock()
@@ -19,4 +19,4 @@ tags:
 - [[rowToRecord()]] - `calls` [EXTRACTED]
 - [[stockRepository.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/StockCheckerIsland.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 21"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_21
 ---
 
 # BADGE_CLASS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[StockCheckerIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_21

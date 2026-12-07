@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/StockCheckerIsland.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 21"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_21
 ---
 
 # StockCheckerIsland()
@@ -15,4 +15,4 @@ tags:
 - [[StockCheckerIsland.tsx]] - `contains` [EXTRACTED]
 - [[withBase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_21

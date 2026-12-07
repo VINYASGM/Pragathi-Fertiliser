@@ -1,22 +1,17 @@
 ---
-source_file: "src/pages/calculators/[tool].astro"
+source_file: "src/pages/en/calculators/[tool].astro"
 type: "code"
-community: "Community 21"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_32
 ---
 
 # [tool].astro
 
 ## Connections
-- [[..corei18n]] - `imports_from` [EXTRACTED]
-- [[unnamed]] - `contains` [EXTRACTED]
-- [[compliantProducts_1]] - `contains` [EXTRACTED]
-- [[getStaticPaths()]] - `contains` [EXTRACTED]
-- [[locale_2]] - `contains` [EXTRACTED]
-- [[stockMap_1]] - `contains` [EXTRACTED]
+- [[....calculatorstool.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_32

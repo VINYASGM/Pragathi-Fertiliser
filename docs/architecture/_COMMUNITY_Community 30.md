@@ -10,8 +10,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[KARNATAKA_ZONES]] - code - src/data/zones.ts
-- [[zones.ts]] - code - src/data/zones.ts
+- [[....calculatorscompatibility.astro]] - code - src/pages/calculators/compatibility.astro
+- [[compatibility.astro]] - code - src/pages/en/calculators/compatibility.astro
 
 ## Live Query (requires Dataview plugin)
 

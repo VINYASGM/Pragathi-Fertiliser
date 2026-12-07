@@ -10,11 +10,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[compliantProducts_3]] - code - src/pages/problems/index.astro
-- [[filteredProblems]] - code - src/pages/problems/index.astro
-- [[locale_5]] - code - src/pages/problems/index.astro
-- [[problemsindex.astro]] - code - src/pages/problems/index.astro
-- [[stockMap_2]] - code - src/pages/problems/index.astro
+- [[AdminStockIsland()]] - code - src/components/islands/AdminStockIsland.tsx
+- [[AdminStockIsland.tsx]] - code - src/components/islands/AdminStockIsland.tsx
+- [[Props_1]] - code - src/components/islands/AdminStockIsland.tsx
+- [[STATUSES]] - code - src/components/islands/AdminStockIsland.tsx
+- [[StockRowEditor()]] - code - src/components/islands/AdminStockIsland.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[problemsindex.astro]] - degree 8, connects to 3 communities
+- [[AdminStockIsland.tsx]] - degree 6, connects to 1 community
+- [[AdminStockIsland()]] - degree 2, connects to 1 community

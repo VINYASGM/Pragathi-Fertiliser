@@ -1,20 +1,17 @@
 ---
-source_file: "src/pages/stock-check.astro"
+source_file: "src/pages/en/stock-check.astro"
 type: "code"
-community: "Community 27"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_41
 ---
 
 # stock-check.astro
 
 ## Connections
-- [[..corei18n]] - `imports_from` [EXTRACTED]
-- [[compliantProducts_5]] - `contains` [EXTRACTED]
-- [[locale_7]] - `contains` [EXTRACTED]
-- [[stockMap_3]] - `contains` [EXTRACTED]
+- [[..stock-check.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_41

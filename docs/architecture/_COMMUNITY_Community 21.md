@@ -10,12 +10,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[unnamed]] - code - src/pages/calculators/[tool].astro
-- [[tool.astro]] - code - src/pages/calculators/[tool].astro
-- [[compliantProducts_1]] - code - src/pages/calculators/[tool].astro
-- [[getStaticPaths()]] - code - src/pages/calculators/[tool].astro
-- [[locale_2]] - code - src/pages/calculators/[tool].astro
-- [[stockMap_1]] - code - src/pages/calculators/[tool].astro
+- [[BADGE_CLASS]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[BADGE_LABEL]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[Props_9]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[QUICK_CHIPS]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[StockCheckerIsland()]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[StockCheckerIsland.tsx]] - code - src/components/islands/StockCheckerIsland.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[tool.astro]] - degree 6, connects to 1 community
+- [[StockCheckerIsland.tsx]] - degree 7, connects to 1 community
+- [[StockCheckerIsland()]] - degree 2, connects to 1 community

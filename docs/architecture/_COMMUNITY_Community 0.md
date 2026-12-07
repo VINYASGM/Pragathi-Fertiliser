@@ -20,9 +20,9 @@ members: 73
 - [[FCO_GRADE_REQUIRED_SUBCATEGORIES]] - code - src/core/compliance.ts
 - [[FRAMEWORK_VALIDATORS]] - code - src/core/compliance.ts
 - [[KANGLISH_SYNONYMS]] - code - src/core/search.ts
-- [[NATIONAL_BANNED_ACTIVES]] - code - src/core/compliance.ts
 - [[PALM_DEFAULTS]] - code - src/core/calculators/pure.ts
 - [[PROBLEMS]] - code - src/data/problems.ts
+- [[PRODUCTS]] - code - src/data/products.ts
 - [[P_CARRIER_SPECS]] - code - src/core/calculators/pure.ts
 - [[PackCandidate]] - code - src/core/calculators/pure.ts
 - [[PalmNorm]] - code - src/core/calculators/pure.ts
@@ -92,13 +92,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
 - [[products.ts]] - degree 13, connects to 3 communities
-- [[m1-catalog-integrity.test.ts]] - degree 11, connects to 2 communities
+- [[PRODUCTS]] - degree 10, connects to 3 communities
 - [[pure.ts]] - degree 36, connects to 1 community
 - [[compliance.ts]] - degree 21, connects to 1 community
 - [[search.ts]] - degree 12, connects to 1 community

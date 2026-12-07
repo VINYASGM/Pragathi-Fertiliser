@@ -1,40 +1,39 @@
 ---
 type: community
-cohesion: 0.08
-members: 25
+cohesion: 0.11
+members: 24
 ---
 
 # Community 9
 
-**Cohesion:** 0.08 - loosely connected
-**Members:** 25 nodes
+**Cohesion:** 0.11 - loosely connected
+**Members:** 24 nodes
 
 ## Members
-- [[$schema_1]] - code - .antigravity/settings.json
-- [[.antigravitysettings.json]] - code - .antigravity/settings.json
-- [[autoRemediation_1]] - code - .antigravity/settings.json
-- [[automatedReviewEngine_1]] - code - .antigravity/settings.json
-- [[automatedReviewer_1]] - code - .antigravity/settings.json
-- [[baseBranch_1]] - code - .antigravity/settings.json
-- [[configPath_1]] - code - .antigravity/settings.json
-- [[disallowHallucinatedDependencies_1]] - code - .antigravity/settings.json
-- [[enabled_1]] - code - .antigravity/settings.json
-- [[enforceSurgicalEdits_1]] - code - .antigravity/settings.json
-- [[enforceTdd_1]] - code - .antigravity/settings.json
-- [[goalPolicy_1]] - code - .antigravity/settings.json
-- [[instructions_3]] - code - .antigravity/settings.json
-- [[instructions_2]] - code - .antigravity/settings.json
-- [[knowledgeSources_1]] - code - .antigravity/settings.json
-- [[name_1]] - code - .antigravity/settings.json
-- [[openPrOnExhaustion_1]] - code - .antigravity/settings.json
-- [[parserScript_1]] - code - .antigravity/settings.json
-- [[planningPolicy_1]] - code - .antigravity/settings.json
-- [[primaryContextSource_1]] - code - .antigravity/settings.json
-- [[requireGraphTopologyQuery_1]] - code - .antigravity/settings.json
-- [[reviewGate_1]] - code - .antigravity/settings.json
-- [[secondaryContextSource_1]] - code - .antigravity/settings.json
-- [[taskPrefix_1]] - code - .antigravity/settings.json
-- [[version_1]] - code - .antigravity/settings.json
+- [[AJJAMPURA_CATCHMENT_VILLAGES]] - code - src/data/storeProfile.ts
+- [[AJJAMPURA_GAP_COLLECTIONS]] - code - src/data/ajjampuraAgronomy.ts
+- [[AJJAMPURA_SEASONAL_BANNERS]] - code - src/data/ajjampuraAgronomy.ts
+- [[AJJAMPURA_SOIL_PROFILES]] - code - src/data/ajjampuraAgronomy.ts
+- [[AUTHORIZED_BRANDS]] - code - src/data/storeProfile.ts
+- [[AjjampuraGapCollection]] - code - src/data/ajjampuraAgronomy.ts
+- [[AjjampuraGapId]] - code - src/data/ajjampuraAgronomy.ts
+- [[AjjampuraSeasonKey]] - code - src/data/ajjampuraAgronomy.ts
+- [[AjjampuraSeasonalBanner]] - code - src/data/ajjampuraAgronomy.ts
+- [[AjjampuraSoilId]] - code - src/data/ajjampuraAgronomy.ts
+- [[AjjampuraSoilProfile]] - code - src/data/ajjampuraAgronomy.ts
+- [[CompatibilityCheckerIsland()]] - code - src/components/islands/CompatibilityCheckerIsland.tsx
+- [[CompatibilityCheckerIsland.tsx]] - code - src/components/islands/CompatibilityCheckerIsland.tsx
+- [[Props]] - code - src/components/islands/CompatibilityCheckerIsland.tsx
+- [[SHC_MATCHER_RULES]] - code - src/data/ajjampuraAgronomy.ts
+- [[STORE_PROFILE]] - code - src/data/storeProfile.ts
+- [[ShcMatcherRule]] - code - src/data/ajjampuraAgronomy.ts
+- [[TODO Replace remaining placeholders (phone, exact Plus Code, licences, and exac]] - rationale - src/data/storeProfile.ts
+- [[ajjampura-agronomy.test.ts]] - code - tests/ajjampura-agronomy.test.ts
+- [[ajjampuraAgronomy.ts]] - code - src/data/ajjampuraAgronomy.ts
+- [[buildDirectionsUrl()]] - code - src/data/storeProfile.ts
+- [[buildWhatsappUrl()]] - code - src/data/storeProfile.ts
+- [[getActiveAjjampuraSeason()]] - code - src/data/ajjampuraAgronomy.ts
+- [[storeProfile.ts]] - code - src/data/storeProfile.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +41,11 @@ members: 25
 TABLE source_file, type FROM #community/Community_9
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 0]]
+
+## Top bridge nodes
+- [[ajjampura-agronomy.test.ts]] - degree 14, connects to 1 community
+- [[storeProfile.ts]] - degree 9, connects to 1 community
+- [[AUTHORIZED_BRANDS]] - degree 2, connects to 1 community

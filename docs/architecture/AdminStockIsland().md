@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/AdminStockIsland.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 23"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_23
 ---
 
 # AdminStockIsland()
@@ -15,4 +15,4 @@ tags:
 - [[AdminStockIsland.tsx]] - `contains` [EXTRACTED]
 - [[withBase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_23

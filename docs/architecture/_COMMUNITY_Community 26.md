@@ -10,10 +10,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[compatOptions]] - code - src/pages/calculators/compatibility.astro
-- [[compatibility.astro]] - code - src/pages/calculators/compatibility.astro
-- [[compliantProducts_2]] - code - src/pages/calculators/compatibility.astro
-- [[locale_3]] - code - src/pages/calculators/compatibility.astro
+- [[Props_7]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SearchBarIsland()]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SearchBarIsland.tsx]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SpeechRecognitionLike]] - code - src/components/islands/SearchBarIsland.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[compatibility.astro]] - degree 4, connects to 1 community
+- [[SearchBarIsland.tsx]] - degree 5, connects to 1 community
+- [[SearchBarIsland()]] - degree 2, connects to 1 community

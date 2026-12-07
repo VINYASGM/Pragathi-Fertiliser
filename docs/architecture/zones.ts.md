@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/zones.ts"
 type: "code"
-community: "Community 30"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_43
 ---
 
 # zones.ts
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[KARNATAKA_ZONES]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_43

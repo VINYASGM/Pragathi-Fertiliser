@@ -1,18 +1,17 @@
 ---
-source_file: "src/pages/crops/index.astro"
+source_file: "src/pages/en/crops/index.astro"
 type: "code"
-community: "Community 16"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_34
 ---
 
 # crops/index.astro
 
 ## Connections
-- [[..corei18n]] - `imports_from` [EXTRACTED]
-- [[t()_1]] - `contains` [EXTRACTED]
+- [[....cropsindex.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_34

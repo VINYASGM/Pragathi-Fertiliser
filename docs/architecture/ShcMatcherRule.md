@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/ajjampuraAgronomy.ts"
 type: "code"
-community: "Community 10"
+community: "Community 9"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_9
 ---
 
 # ShcMatcherRule
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ajjampuraAgronomy.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_9

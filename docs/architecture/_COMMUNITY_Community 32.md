@@ -10,8 +10,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET()_1]] - code - src/pages/api/stock.ts
-- [[apistock.ts]] - code - src/pages/api/stock.ts
+- [[....calculatorstool.astro]] - code - src/pages/calculators/[tool].astro
+- [[tool.astro]] - code - src/pages/en/calculators/[tool].astro
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/storeProfile.ts"
 type: "code"
-community: "Community 10"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_9
 ---
 
 # storeProfile.ts
@@ -22,4 +22,4 @@ tags:
 - [[buildWhatsappUrl()]] - `contains` [EXTRACTED]
 - [[m1-catalog-integrity.test.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_9

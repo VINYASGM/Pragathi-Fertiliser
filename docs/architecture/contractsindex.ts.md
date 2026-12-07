@@ -16,7 +16,6 @@ tags:
 - [[area.ts]] - `imports_from` [EXTRACTED]
 - [[calculator.ts]] - `re_exports` [EXTRACTED]
 - [[contractsstock.ts]] - `re_exports` [EXTRACTED]
-- [[i18n.ts]] - `imports_from` [EXTRACTED]
 - [[product.ts]] - `re_exports` [EXTRACTED]
 - [[spray.ts]] - `imports_from` [EXTRACTED]
 - [[stockFreshness.ts]] - `imports_from` [EXTRACTED]

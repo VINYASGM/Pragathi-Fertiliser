@@ -1,13 +1,13 @@
 ---
 type: community
 cohesion: 0.05
-members: 66
+members: 62
 ---
 
 # Community 1
 
 **Cohesion:** 0.05 - loosely connected
-**Members:** 66 nodes
+**Members:** 62 nodes
 
 ## Members
 - [[AgroClimaticZone]] - code - src/contracts/agronomy.ts
@@ -63,19 +63,15 @@ members: 66
 - [[SubcategoryId]] - code - src/contracts/product.ts
 - [[SubcategoryMeta]] - code - src/contracts/product.ts
 - [[ToxicityCategory]] - code - src/contracts/product.ts
-- [[UI_LABELS]] - code - src/core/i18n.ts
 - [[agronomy.ts]] - code - src/contracts/agronomy.ts
 - [[area.ts]] - code - src/core/calculators/area.ts
 - [[calculateSpraySolution()]] - code - src/core/calculators/spray.ts
 - [[calculator.ts]] - code - src/contracts/calculator.ts
 - [[contractsindex.ts]] - code - src/contracts/index.ts
 - [[convertLandArea()]] - code - src/core/calculators/area.ts
-- [[getLocaleFromCookieOrUrl()]] - code - src/core/i18n.ts
-- [[i18n.ts]] - code - src/core/i18n.ts
 - [[product.ts]] - code - src/contracts/product.ts
 - [[spray.ts]] - code - src/core/calculators/spray.ts
 - [[store.ts]] - code - src/contracts/store.ts
-- [[t()]] - code - src/core/i18n.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,8 +81,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[LocalizedText]] - degree 23, connects to 1 community
-- [[contractsindex.ts]] - degree 9, connects to 1 community
+- [[LocalizedText]] - degree 22, connects to 1 community
+- [[contractsindex.ts]] - degree 8, connects to 1 community
