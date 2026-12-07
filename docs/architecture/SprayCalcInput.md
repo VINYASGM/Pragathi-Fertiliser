@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/calculator.ts"
 type: "code"
-community: "Community 10"
-location: "L162"
+community: "Community 21"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_21
 ---
 
 # SprayCalcInput
@@ -15,4 +15,4 @@ tags:
 - [[calculator.ts]] - `contains` [EXTRACTED]
 - [[spray.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_21

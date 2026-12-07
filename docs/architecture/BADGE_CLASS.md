@@ -2,7 +2,7 @@
 source_file: "src/components/islands/StockCheckerIsland.tsx"
 type: "code"
 community: "Community 2"
-location: "L23"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED

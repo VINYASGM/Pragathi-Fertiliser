@@ -14,6 +14,9 @@ interface Props {
 const QUICK_CHIPS = [
   { label: 'Urea 45 kg', query: 'urea' },
   { label: 'DAP 50 kg', query: 'dap' },
+  { label: '20:20:0:13', query: '20 20' },
+  { label: 'ZnSO4 / EDTA', query: 'zinc' },
+  { label: 'Bentonite S', query: 'bentonite' },
   { label: 'MOP 50 kg', query: 'mop' },
   { label: '19:19:19', query: '19:19:19' },
   { label: 'COC 500 g', query: 'coc' },
@@ -147,6 +150,20 @@ export default function StockCheckerIsland({
                       </div>
 
                       <div class="flex flex-wrap gap-2">
+                        <button
+                          type="button"
+                          data-slip-add={JSON.stringify({
+                            skuId: variant.skuId,
+                            productId: product.id,
+                            nameEn: product.name.en,
+                            nameKn: product.name.kn,
+                            packLabel: variant.packLabel,
+                            priceInr: variant.indicativePriceInr,
+                          })}
+                          class="min-h-[40px] px-3 py-1.5 rounded-lg border border-[#126E3C] text-[#126E3C] bg-[#DCFCE7]/40 text-xs font-semibold inline-flex items-center"
+                        >
+                          {locale === 'kn' ? '+ ಪಟ್ಟಿಗೆ' : '+ Slip'}
+                        </button>
                         <a
                           href={buildWhatsappUrl(waText)}
                           target="_blank"

@@ -6,14 +6,11 @@ import type {
   Locale,
   PCarrierChoice,
   ProductRecord,
-  ShcRating,
 } from '../../contracts';
 import {
   calculateFertilizerCost,
   calculateFertilizerRequirement,
   calculatePesticideDosage,
-  calculateSeedRequirement,
-  calculateShcNutrients,
   calculateSpraySolution,
   convertLandArea,
 } from '../../core/calculators';
@@ -22,11 +19,9 @@ import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../../data/
 export type CalculatorToolId =
   | 'fertilizer'
   | 'pesticide'
-  | 'seed'
   | 'area'
   | 'spray'
-  | 'cost'
-  | 'shc';
+  | 'cost';
 
 interface Props {
   tool: CalculatorToolId;
@@ -41,11 +36,9 @@ const STORAGE_KEY = 'pg_calc_shared_v1';
 const TOOL_TABS: readonly { id: CalculatorToolId; en: string; kn: string }[] = [
   { id: 'fertilizer', en: '1. Fertilizer', kn: '1. ರಸಗೊಬ್ಬರ' },
   { id: 'pesticide', en: '2. Pesticide', kn: '2. ಕೀಟನಾಶಕ' },
-  { id: 'seed', en: '3. Seed Rate', kn: '3. ಬಿತ್ತನೆ ಬೀಜ' },
-  { id: 'area', en: '4. RTC Area', kn: '4. ಭೂಮಿ ಅಳತೆ' },
-  { id: 'spray', en: '5. Spray Tank', kn: '5. ಸ್ಪ್ರೇ ಟ್ಯಾಂಕ್' },
-  { id: 'cost', en: '6. Cost Est.', kn: '6. ವೆಚ್ಚ ಅಂದಾಜು' },
-  { id: 'shc', en: '7. SHC Soil', kn: '7. ಮಣ್ಣಿನ ಕಾರ್ಡ್' },
+  { id: 'area', en: '3. RTC Area', kn: '3. ಭೂಮಿ ಅಳತೆ' },
+  { id: 'spray', en: '4. Spray Tank', kn: '4. ಸ್ಪ್ರೇ ಟ್ಯಾಂಕ್' },
+  { id: 'cost', en: '5. Cost Est.', kn: '5. ವೆಚ್ಚ ಅಂದಾಜು' },
 ];
 
 function AreaCompoundFields({
@@ -116,10 +109,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
   const [pCarrier, setPCarrier] = useState<PCarrierChoice>('DAP_18_46_0');
   const [palmCount, setPalmCount] = useState(555);
   const [palmAge, setPalmAge] = useState<1 | 2 | 3>(3);
-  const [showShcDrawer, setShowShcDrawer] = useState(false);
-  const [shcN, setShcN] = useState<ShcRating>('MEDIUM');
-  const [shcP, setShcP] = useState<ShcRating>('MEDIUM');
-  const [shcK, setShcK] = useState<ShcRating>('MEDIUM');
 
   // Pesticide state
   const [pestMode, setPestMode] = useState<'REGISTERED_SKU' | 'PHYSICAL_LABEL'>('REGISTERED_SKU');
@@ -131,12 +120,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
   const [tankL, setTankL] = useState(16);
   const [waterPerAcreL, setWaterPerAcreL] = useState(200);
 
-  // Seed state
-  const [seedCrop, setSeedCrop] = useState('ragi');
-  const [seedMethod, setSeedMethod] = useState('drill');
-  const [seedPurity, setSeedPurity] = useState(98);
-  const [seedGerm, setSeedGerm] = useState(85);
-
   // Spray state
   const [sprayMode, setSprayMode] = useState<'PRESET' | 'CALIBRATION_10X10'>('PRESET');
   const [testWaterL, setTestWaterL] = useState(5);
@@ -145,17 +128,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
   const [costUreaKg, setCostUreaKg] = useState(65.22);
   const [costPKg, setCostPKg] = useState(50);
   const [costMopKg, setCostMopKg] = useState(25);
-
-  // SHC Lab state
-  const [shcMode, setShcMode] = useState<'QUICK_LMH' | 'LAB_NUMERIC'>('QUICK_LMH');
-  const [shcStd, setShcStd] = useState<'KARNATAKA_25' | 'NATIONAL_30'>('KARNATAKA_25');
-  const [shcPh, setShcPh] = useState(6.5);
-  const [shcEc, setShcEc] = useState(0.8);
-  const [labN, setLabN] = useState(260);
-  const [labP, setLabP] = useState(14);
-  const [labPUnit, setLabPUnit] = useState<'P' | 'P2O5'>('P');
-  const [labK, setLabK] = useState(150);
-  const [labKUnit, setLabKUnit] = useState<'K' | 'K2O'>('K');
 
   useEffect(() => {
     try {
@@ -188,9 +160,8 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
         palmCount: activeCrop.isPlantationPalm ? palmCount : undefined,
         palmAgeYears: activeCrop.isPlantationPalm ? palmAge : undefined,
         pCarrier,
-        shcRatings: showShcDrawer ? { n: shcN, p: shcP, k: shcK } : undefined,
       }),
-    [cropId, condition, stageId, totalAcres, activeCrop, palmCount, palmAge, pCarrier, showShcDrawer, shcN, shcP, shcK]
+    [cropId, condition, stageId, totalAcres, activeCrop, palmCount, palmAge, pCarrier]
   );
 
   const pestResult = useMemo(
@@ -212,18 +183,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
   const areaResult = useMemo(
     () => convertLandArea({ mode: 'RTC_COMPOUND', acres, guntas }),
     [acres, guntas]
-  );
-
-  const seedResult = useMemo(
-    () =>
-      calculateSeedRequirement({
-        cropId: seedCrop,
-        sowingMethod: seedMethod,
-        areaAcres: totalAcres,
-        purityPct: seedPurity,
-        germinationPct: seedGerm,
-      }),
-    [seedCrop, seedMethod, totalAcres, seedPurity, seedGerm]
   );
 
   const sprayResult = useMemo(
@@ -250,27 +209,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
     [costUreaKg, costPKg, pCarrier, costMopKg]
   );
 
-  const shcResult = useMemo(
-    () =>
-      calculateShcNutrients({
-        cropId,
-        areaAcres: totalAcres,
-        mode: shcMode,
-        standard: shcStd,
-        nRating: shcN,
-        pRating: shcP,
-        kRating: shcK,
-        nKgHa: labN,
-        pValueKgHa: labP,
-        pUnit: labPUnit,
-        kValueKgHa: labK,
-        kUnit: labKUnit,
-        ph: shcPh,
-        ecDsM: shcEc,
-      }),
-    [cropId, totalAcres, shcMode, shcStd, shcN, shcP, shcK, labN, labP, labPUnit, labK, labKUnit, shcPh, shcEc]
-  );
-
   useEffect(() => {
     try {
       localStorage.setItem(
@@ -283,16 +221,14 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
           stageId,
           fertResult,
           pestResult,
-          seedResult,
           sprayResult,
           costResult,
-          shcResult,
         })
       );
     } catch {
       // ignore
     }
-  }, [tool, acres, guntas, cropId, stageId, fertResult, pestResult, seedResult, sprayResult, costResult, shcResult]);
+  }, [tool, acres, guntas, cropId, stageId, fertResult, pestResult, sprayResult, costResult]);
 
   const shareSummaryText = useMemo(() => {
     if (tool === 'fertilizer' && fertResult.ok) {
@@ -307,7 +243,7 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
 
   return (
     <div class="space-y-5">
-      {/* Horizontal Tool Switcher across all 7 calculators */}
+      {/* Horizontal Tool Switcher across all 5 calculators */}
       <div class="flex gap-2 overflow-x-auto pb-2" role="tablist" aria-label="Agricultural Calculators">
         {TOOL_TABS.map((tab) => (
           <a
@@ -397,32 +333,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
                   ))}
                 </div>
               </div>
-
-              <div>
-                <button type="button" onClick={() => setShowShcDrawer(!showShcDrawer)} class="text-sm font-semibold text-[#B5471E] underline">
-                  {showShcDrawer
-                    ? (locale === 'kn' ? 'ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ (SHC) ಮುಚ್ಚಿ' : 'Hide Soil Health Card (SHC) Adjustment')
-                    : (locale === 'kn' ? '+ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ (SHC) ಇದೆಯೇ?' : '+ Have a Soil Health Card? (Optional)')}
-                </button>
-                {showShcDrawer && (
-                  <div class="mt-2 p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5] grid grid-cols-3 gap-2">
-                    {(['N', 'P', 'K'] as const).map((nut) => {
-                      const val = nut === 'N' ? shcN : nut === 'P' ? shcP : shcK;
-                      const setter = nut === 'N' ? setShcN : nut === 'P' ? setShcP : setShcK;
-                      return (
-                        <div key={nut}>
-                          <label class="block text-xs font-semibold mb-1">{nut}</label>
-                          <select value={val} onChange={(e) => setter((e.target as HTMLSelectElement).value as ShcRating)} class="w-full min-h-[40px] px-2 rounded border border-[#7A7366] bg-white text-xs">
-                            <option value="LOW">Low (+25%)</option>
-                            <option value="MEDIUM">Medium</option>
-                            <option value="HIGH">High (-25%)</option>
-                          </select>
-                        </div>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
             </>
           )}
 
@@ -507,55 +417,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
             </>
           )}
 
-          {tool === 'seed' && (
-            <div class="space-y-3">
-              <div>
-                <label for="s-crop" class="block text-xs font-semibold mb-1">Crop</label>
-                <select id="s-crop" value={seedCrop} onChange={(e) => {
-                  const val = (e.target as HTMLSelectElement).value;
-                  setSeedCrop(val);
-                  setSeedMethod(val === 'ragi' ? 'drill' : val === 'paddy' ? 'inbred' : val === 'bt_cotton' ? 'bg2' : val === 'tur' ? 'line' : val === 'groundnut' ? 'pods' : 'hybrid');
-                }} class="w-full min-h-[48px] px-3 rounded-lg border-[1.5px] border-[#7A7366] bg-white">
-                  <option value="ragi">Ragi (ರಾಗಿ)</option>
-                  <option value="paddy">Paddy (ಭತ್ತ)</option>
-                  <option value="maize">Maize Hybrid (ಮೆಕ್ಕೆಜೋಳ)</option>
-                  <option value="bt_cotton">Bt Cotton (ಬಿ.ಟಿ ಹತ್ತಿ)</option>
-                  <option value="tur">Redgram / Tur (ತೊಗರಿ)</option>
-                  <option value="groundnut">Groundnut (ನೆಲಗಡಲೆ)</option>
-                </select>
-              </div>
-              {seedCrop === 'ragi' && (
-                <div>
-                  <label for="s-meth" class="block text-xs font-semibold mb-1">Sowing Method</label>
-                  <select id="s-meth" value={seedMethod} onChange={(e) => setSeedMethod((e.target as HTMLSelectElement).value)} class="w-full min-h-[48px] px-3 rounded-lg border-[1.5px] border-[#7A7366] bg-white">
-                    <option value="drill">Seed Drill (8 kg/ac — recommended)</option>
-                    <option value="broadcast">Broadcasting (20 kg/ac)</option>
-                  </select>
-                </div>
-              )}
-              {seedCrop === 'paddy' && (
-                <div>
-                  <label for="s-meth-p" class="block text-xs font-semibold mb-1">Sowing Method</label>
-                  <select id="s-meth-p" value={seedMethod} onChange={(e) => setSeedMethod((e.target as HTMLSelectElement).value)} class="w-full min-h-[48px] px-3 rounded-lg border-[1.5px] border-[#7A7366] bg-white">
-                    <option value="inbred">Inbred Transplanting (15 kg/ac)</option>
-                    <option value="hybrid">Hybrid Paddy (7 kg/ac)</option>
-                    <option value="sri">SRI Method (2 kg/ac)</option>
-                  </select>
-                </div>
-              )}
-              <div class="grid grid-cols-2 gap-3">
-                <div>
-                  <label for="s-pur" class="block text-xs font-semibold mb-1">Physical Purity (%)</label>
-                  <input id="s-pur" type="number" min="1" max="100" value={seedPurity} onInput={(e) => setSeedPurity(Number((e.target as HTMLInputElement).value) || 98)} class="w-full min-h-[48px] px-3 rounded-lg border-[1.5px] border-[#7A7366] tabular-nums" />
-                </div>
-                <div>
-                  <label for="s-germ" class="block text-xs font-semibold mb-1">Germination (%)</label>
-                  <input id="s-germ" type="number" min="1" max="100" value={seedGerm} onInput={(e) => setSeedGerm(Number((e.target as HTMLInputElement).value) || 85)} class="w-full min-h-[48px] px-3 rounded-lg border-[1.5px] border-[#7A7366] tabular-nums" />
-                </div>
-              </div>
-            </div>
-          )}
-
           {tool === 'spray' && (
             <div class="space-y-3">
               <div class="grid grid-cols-2 gap-2">
@@ -625,57 +486,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
             </div>
           )}
 
-          {tool === 'shc' && (
-            <div class="space-y-3">
-              <div class="grid grid-cols-2 gap-2">
-                <button type="button" onClick={() => setShcMode('QUICK_LMH')} class={`min-h-[44px] rounded-lg border text-xs font-semibold ${shcMode === 'QUICK_LMH' ? 'bg-[#1F5137] text-white border-[#1F5137]' : 'bg-white border-[#7A7366]'}`}>Quick L/M/H</button>
-                <button type="button" onClick={() => setShcMode('LAB_NUMERIC')} class={`min-h-[44px] rounded-lg border text-xs font-semibold ${shcMode === 'LAB_NUMERIC' ? 'bg-[#1F5137] text-white border-[#1F5137]' : 'bg-white border-[#7A7366]'}`}>Lab Numeric</button>
-              </div>
-              <div class="grid grid-cols-2 gap-2">
-                <div>
-                  <label class="block text-xs font-semibold mb-1">Soil pH</label>
-                  <input type="number" step="0.1" min="2" max="11" value={shcPh} onInput={(e) => setShcPh(Number((e.target as HTMLInputElement).value) || 6.5)} class="w-full min-h-[44px] px-2 rounded border border-[#7A7366] tabular-nums" />
-                </div>
-                <div>
-                  <label class="block text-xs font-semibold mb-1">EC (dS/m)</label>
-                  <input type="number" step="0.1" min="0" value={shcEc} onInput={(e) => setShcEc(Number((e.target as HTMLInputElement).value) || 0.5)} class="w-full min-h-[44px] px-2 rounded border border-[#7A7366] tabular-nums" />
-                </div>
-              </div>
-              {shcMode === 'LAB_NUMERIC' && (
-                <div class="grid grid-cols-2 gap-2 text-xs">
-                  <div>
-                    <label class="block font-semibold mb-1">P Value (kg/ha)</label>
-                    <input type="number" value={labP} onInput={(e) => setLabP(Number((e.target as HTMLInputElement).value) || 0)} class="w-full min-h-[40px] px-2 rounded border border-[#7A7366] tabular-nums" />
-                  </div>
-                  <div>
-                    <label class="block font-semibold mb-1">P Unit</label>
-                    <select value={labPUnit} onChange={(e) => setLabPUnit((e.target as HTMLSelectElement).value as 'P' | 'P2O5')} class="w-full min-h-[40px] px-2 rounded border border-[#7A7366] bg-white">
-                      <option value="P">Elemental P (×2.29)</option>
-                      <option value="P2O5">Oxide P₂O₅</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label class="block font-semibold mb-1">K Value (kg/ha)</label>
-                    <input type="number" value={labK} onInput={(e) => setLabK(Number((e.target as HTMLInputElement).value) || 0)} class="w-full min-h-[40px] px-2 rounded border border-[#7A7366] tabular-nums" />
-                  </div>
-                  <div>
-                    <label class="block font-semibold mb-1">K Unit</label>
-                    <select value={labKUnit} onChange={(e) => setLabKUnit((e.target as HTMLSelectElement).value as 'K' | 'K2O')} class="w-full min-h-[40px] px-2 rounded border border-[#7A7366] bg-white">
-                      <option value="K">Elemental K (×1.20)</option>
-                      <option value="K2O">Oxide K₂O</option>
-                    </select>
-                  </div>
-                </div>
-              )}
-              <div>
-                <label class="block text-xs font-semibold mb-1">Adjustment Rule</label>
-                <select value={shcStd} onChange={(e) => setShcStd((e.target as HTMLSelectElement).value as 'KARNATAKA_25' | 'NATIONAL_30')} class="w-full min-h-[44px] px-2 rounded border border-[#7A7366] bg-white text-sm">
-                  <option value="KARNATAKA_25">Karnataka KSDA / UAS (±25%)</option>
-                  <option value="NATIONAL_30">National SHC Guideline (±30%)</option>
-                </select>
-              </div>
-            </div>
-          )}
         </div>
 
         {/* Right Live Output Panel (55%) */}
@@ -787,20 +597,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
             </div>
           )}
 
-          {tool === 'seed' && seedResult.ok && (
-            <div class="space-y-3">
-              <h2 class="text-lg font-semibold text-[#1C231F]">Seed Requirement & Quality Adjustment</h2>
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 tabular-nums">
-                <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5]"><div class="text-xs text-[#434B46]">Total Seed</div><strong class="text-lg text-[#1F5137]">{seedResult.totalSeedKg} kg</strong></div>
-                <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5]"><div class="text-xs text-[#434B46]">Packets ({seedResult.packetSizeKg} kg)</div><strong class="text-lg">{seedResult.packetsNeeded} pkts</strong></div>
-                <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5]"><div class="text-xs text-[#434B46]">Real Value %</div><strong class="text-lg">{seedResult.realValuePct}%</strong></div>
-              </div>
-              {seedResult.alerts.map((a, i) => (
-                <div key={i} class="p-3 rounded-lg bg-[#FEF3C7] border-l-4 border-[#B45309] text-xs font-semibold text-[#78350F]">{locale === 'kn' ? a.kn : a.en}</div>
-              ))}
-            </div>
-          )}
-
           {tool === 'spray' && sprayResult.ok && (
             <div class="space-y-3">
               <h2 class="text-lg font-semibold text-[#1C231F]">Spray Volume & Tank Calibration</h2>
@@ -843,26 +639,6 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
                 </table>
               </div>
               <p class="text-xs text-[#434B46]">{locale === 'kn' ? costResult.statutoryFootnote.kn : costResult.statutoryFootnote.en}</p>
-            </div>
-          )}
-
-          {tool === 'shc' && shcResult.ok && (
-            <div class="space-y-3">
-              <h2 class="text-lg font-semibold text-[#1C231F]">Soil Health Card (SHC) Adjusted NPK</h2>
-              <div class="grid grid-cols-3 gap-2 text-center tabular-nums">
-                <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5]"><div class="text-xs">N ({shcResult.nRating})</div><strong>{shcResult.totalForArea.n} kg</strong></div>
-                <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5]"><div class="text-xs">P₂O₅ ({shcResult.pRating})</div><strong>{shcResult.totalForArea.p2o5} kg</strong></div>
-                <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#D8D2C5]"><div class="text-xs">K₂O ({shcResult.kRating})</div><strong>{shcResult.totalForArea.k2o} kg</strong></div>
-              </div>
-              {shcResult.amendmentRecommendations.map((rec, i) => (
-                <div key={i} class="p-3 rounded-lg bg-[#FDF3E3] border-l-4 border-[#B5471E] text-xs space-y-1">
-                  <div class="font-semibold">{locale === 'kn' ? rec.title.kn : rec.title.en}</div>
-                  <div>{locale === 'kn' ? rec.reason.kn : rec.reason.en}</div>
-                </div>
-              ))}
-              {shcResult.alerts.map((a, i) => (
-                <div key={i} class="p-3 rounded-lg bg-[#FEF3C7] border border-[#B45309] text-xs font-semibold">{locale === 'kn' ? a.kn : a.en}</div>
-              ))}
             </div>
           )}
 

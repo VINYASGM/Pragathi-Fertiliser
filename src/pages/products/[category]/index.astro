@@ -6,6 +6,7 @@ import { filterCompliantProducts } from '../../../core/compliance';
 import { PRODUCTS } from '../../../data/products';
 import { CROPS } from '../../../data/crops';
 import { DIVISIONS, SUBCATEGORIES } from '../../../data/taxonomy';
+import { AJJAMPURA_GAP_COLLECTIONS } from '../../../data/ajjampuraAgronomy';
 import { AUTHORIZED_BRANDS } from '../../../data/storeProfile';
 import { getEffectiveStockMap } from '../../../server/stockRepository';
 
@@ -22,11 +23,17 @@ const stockMap = getEffectiveStockMap();
 
 const divisionMeta = DIVISIONS.find((d) => d.id === categoryParam);
 const subcatMeta = SUBCATEGORIES.find((s) => s.id === categoryParam);
+const gapMeta = AJJAMPURA_GAP_COLLECTIONS.find((g) => g.id === categoryParam);
+
+if (categoryParam !== 'all' && !divisionMeta && !subcatMeta && !gapMeta) {
+  Astro.response.status = 404;
+}
 
 let items = compliantProducts.filter((p) => {
   if (categoryParam !== 'all') {
     if (divisionMeta && p.division !== divisionMeta.id) return false;
     if (subcatMeta && p.subcategory !== subcatMeta.id) return false;
+    if (gapMeta && !gapMeta.productIds.includes(p.id)) return false;
   }
   if (brandFilter && p.brandId !== brandFilter) return false;
   if (cropFilter && !p.recommendedCropIds.includes(cropFilter)) return false;
@@ -41,11 +48,13 @@ if (sortMode === 'price_asc') {
   items = [...items].sort((a, b) => b.packVariants[0].indicativePriceInr - a.packVariants[0].indicativePriceInr);
 }
 
-const pageTitle = subcatMeta
-  ? t(subcatMeta.name, locale)
-  : divisionMeta
-    ? t(divisionMeta.name, locale)
-    : (locale === 'kn' ? 'ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳು' : 'All Store Products');
+const pageTitle = gapMeta
+  ? t(gapMeta.name, locale)
+  : subcatMeta
+    ? t(subcatMeta.name, locale)
+    : divisionMeta
+      ? t(divisionMeta.name, locale)
+      : (locale === 'kn' ? 'ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳು' : 'All Store Products');
 
 const buildFilterUrl = (overrides: Record<string, string>) => {
   const u = new URL(Astro.url);
@@ -68,6 +77,12 @@ const buildFilterUrl = (overrides: Record<string, string>) => {
       <div>
         <h1 class="text-[26px] lg:text-[32px] font-semibold text-[#1C231F]">{pageTitle}</h1>
         {subcatMeta && <p class="text-sm text-[#434B46] mt-1">{t(subcatMeta.shortDesc, locale)}</p>}
+        {gapMeta && (
+          <div class="mt-2 p-3 rounded-xl bg-[#FDF3E3] border border-[#C47D12] text-xs sm:text-sm space-y-1">
+            <div class="font-bold text-[#78350F]">{t(gapMeta.badge, locale)}</div>
+            <p class="text-[#1C231F]">{t(gapMeta.gapReason, locale)} — <strong>{t(gapMeta.cropMapping, locale)}</strong></p>
+          </div>
+        )}
       </div>
       <a href={`/products/all?lang=${locale}`} class="text-sm font-semibold text-[#1F5137] underline">
         {locale === 'kn' ? 'ಎಲ್ಲಾ ವಿಭಾಗಗಳನ್ನು ನೋಡಿ →' : 'View All Categories →'}

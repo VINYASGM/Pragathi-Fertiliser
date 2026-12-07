@@ -1,50 +1,62 @@
 ---
 type: community
-cohesion: 0.09
-members: 35
+cohesion: 0.12
+members: 47
 ---
 
 # Community 4
 
-**Cohesion:** 0.09 - loosely connected
-**Members:** 35 nodes
+**Cohesion:** 0.12 - loosely connected
+**Members:** 47 nodes
 
 ## Members
-- [[ADR-0005]] - concept - tests/test-hooks.js
-- [[ADR-0006]] - concept - tests/test-hooks.js
-- [[ASK_CONFIRMATION_PATTERNS]] - code - .antigravity/scripts/shell-sandbox.js
-- [[BLOCKED_COMMAND_PATTERNS]] - code - .antigravity/scripts/shell-sandbox.js
-- [[SCRIPTS_DIR]] - code - tests/test-hooks.js
-- [[WORKSPACE_DIR]] - code - tests/test-hooks.js
-- [[assert()]] - code - tests/test-hooks.js
-- [[evaluateCommand()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[extractCategory()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[extractSeverity()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fetchGithubPrComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fs_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fs_4]] - code - tests/test-hooks.js
-- [[getNextRemediationIndex()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[isAuthorizedScratchDir()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isPathWithinWorkspace()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isSubPath()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isWindowsPath()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[main()_4]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[main()_5]] - code - .antigravity/scripts/shell-sandbox.js
-- [[os]] - code - .antigravity/scripts/shell-sandbox.js
-- [[parse-coderabbit-review.js]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseJsonComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseMarkdownComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseReviewComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[path_4]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[path_5]] - code - .antigravity/scripts/shell-sandbox.js
-- [[path_7]] - code - tests/test-hooks.js
-- [[runHook()]] - code - tests/test-hooks.js
-- [[shell-sandbox.js]] - code - .antigravity/scripts/shell-sandbox.js
-- [[test-hooks.js]] - code - tests/test-hooks.js
-- [[testTempDir]] - code - tests/test-hooks.js
-- [[updatePrdWithRemediations()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[{ execFileSync }_1]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[{ spawnSync }_1]] - code - tests/test-hooks.js
+- [[AnchorInfo]] - code - tests/e2e/harness.ts
+- [[HtmlFetchResult]] - code - tests/e2e/harness.ts
+- [[IslandInfo]] - code - tests/e2e/harness.ts
+- [[IsolatedServer]] - code - tests/e2e/harness.ts
+- [[JsonFetchResult]] - code - tests/e2e/harness.ts
+- [[PackSelectorProps]] - code - tests/e2e/tier1.test.ts
+- [[REPO_ROOT]] - code - tests/e2e/harness.ts
+- [[STORE_CONSTANTS]] - code - tests/e2e/harness.ts
+- [[SearchIslandProps_1]] - code - tests/e2e/tier1.test.ts
+- [[SearchIslandProps_2]] - code - tests/e2e/tier2.test.ts
+- [[SearchIslandProps]] - code - tests/e2e/tier3.test.ts
+- [[StockApiItem_2]] - code - tests/e2e/tier1.test.ts
+- [[StockApiItem_3]] - code - tests/e2e/tier2.test.ts
+- [[StockApiItem]] - code - tests/e2e/tier3.test.ts
+- [[StockApiItem_1]] - code - tests/e2e/tier4.test.ts
+- [[StockStatusValue]] - code - tests/e2e/harness.ts
+- [[__dirname_1]] - code - tests/e2e/harness.ts
+- [[__filename_1]] - code - tests/e2e/harness.ts
+- [[assertHasKannadaUnicode()]] - code - tests/e2e/harness.ts
+- [[assertNoGreenwash()]] - code - tests/e2e/harness.ts
+- [[assertNoThirdPartyTrackers()]] - code - tests/e2e/harness.ts
+- [[assertSafeExternalLinks()]] - code - tests/e2e/harness.ts
+- [[assertZeroEcommerce()]] - code - tests/e2e/harness.ts
+- [[decodeHtmlEntities()]] - code - tests/e2e/harness.ts
+- [[extractAnchors()]] - code - tests/e2e/harness.ts
+- [[extractHtmlLang()]] - code - tests/e2e/harness.ts
+- [[extractIframes()]] - code - tests/e2e/harness.ts
+- [[extractImgSrcs()]] - code - tests/e2e/harness.ts
+- [[extractIslandProps()]] - code - tests/e2e/harness.ts
+- [[extractIslands()]] - code - tests/e2e/harness.ts
+- [[extractMainHtml()]] - code - tests/e2e/harness.ts
+- [[extractPasswordInputs()]] - code - tests/e2e/harness.ts
+- [[extractStylesheetHrefs()]] - code - tests/e2e/harness.ts
+- [[extractSwPrecacheUrls()]] - code - tests/e2e/harness.ts
+- [[extractTitle()]] - code - tests/e2e/harness.ts
+- [[getAttr()]] - code - tests/e2e/harness.ts
+- [[harness.ts]] - code - tests/e2e/harness.ts
+- [[measureRouteBundleGz()]] - code - tests/e2e/harness.ts
+- [[reviveArray()]] - code - tests/e2e/harness.ts
+- [[reviveObject()]] - code - tests/e2e/harness.ts
+- [[reviveTuple()]] - code - tests/e2e/harness.ts
+- [[startIsolatedServer()]] - code - tests/e2e/harness.ts
+- [[stripHtmlTags()]] - code - tests/e2e/harness.ts
+- [[tier1.test.ts]] - code - tests/e2e/tier1.test.ts
+- [[tier2.test.ts]] - code - tests/e2e/tier2.test.ts
+- [[tier3.test.ts]] - code - tests/e2e/tier3.test.ts
+- [[tier4.test.ts]] - code - tests/e2e/tier4.test.ts
 
 ## Live Query (requires Dataview plugin)
 

@@ -25,8 +25,8 @@ describe('Catalog Integrity, Zero E-Commerce & Stock Repository', () => {
     }
   });
 
-  it('covers all 18 subcategories across the 3 product divisions', () => {
-    assert.equal(SUBCATEGORIES.length, 18);
+  it('covers all 17 subcategories across the 3 product divisions', () => {
+    assert.equal(SUBCATEGORIES.length, 17);
     for (const sub of SUBCATEGORIES) {
       const count = PRODUCTS.filter((p) => p.subcategory === sub.id).length;
       assert.ok(count >= 1, `Subcategory ${sub.id} has zero products`);

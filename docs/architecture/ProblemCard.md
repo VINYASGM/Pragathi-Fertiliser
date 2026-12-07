@@ -1,24 +1,20 @@
 ---
 source_file: "src/contracts/agronomy.ts"
 type: "code"
-community: "Community 2"
+community: "Community 12"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_12
 ---
 
 # ProblemCard
 
 ## Connections
 - [[LocalizedText]] - `references` [EXTRACTED]
-- [[Props_6]] - `references` [EXTRACTED]
+- [[Props_3]] - `references` [EXTRACTED]
 - [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
-- [[SearchIndexData]] - `references` [EXTRACTED]
-- [[SearchResults]] - `references` [EXTRACTED]
 - [[agronomy.ts]] - `contains` [EXTRACTED]
-- [[problems.ts]] - `imports` [EXTRACTED]
-- [[search.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_12

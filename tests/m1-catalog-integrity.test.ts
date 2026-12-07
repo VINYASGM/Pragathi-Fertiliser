@@ -10,11 +10,11 @@ import stockSeed from '../src/data/stock-seed.json';
 import { isCropAllowedForProduct, validateProductCompliance } from '../src/core/compliance.ts';
 
 describe('M1 Catalog, Cross-Reference, Bilingual Parity & SVG Asset Integrity', () => {
-  it('meets expanded dataset counts (15+ crops, 16+ problems, 68+ products, 80+ SKUs)', () => {
+  it('meets expanded dataset counts (15+ crops, 16+ problems, 60+ products, 75+ SKUs)', () => {
     assert.ok(CROPS.length >= 15, `Expected >= 15 crops, got ${CROPS.length}`);
     assert.ok(PROBLEMS.length >= 16, `Expected >= 16 problems, got ${PROBLEMS.length}`);
-    assert.ok(PRODUCTS.length >= 68, `Expected >= 68 products, got ${PRODUCTS.length}`);
-    assert.ok((stockSeed as unknown[]).length >= 80, `Expected >= 80 SKUs in stock-seed.json`);
+    assert.ok(PRODUCTS.length >= 60, `Expected >= 60 products, got ${PRODUCTS.length}`);
+    assert.ok((stockSeed as unknown[]).length >= 75, `Expected >= 75 SKUs in stock-seed.json`);
   });
 
   it('maintains 1-to-1 SKU parity between PRODUCTS packVariants and stock-seed.json', () => {

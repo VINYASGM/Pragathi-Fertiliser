@@ -13,10 +13,8 @@ tags:
 
 ## Connections
 - [[EnquiryFormIsland()]] - `contains` [EXTRACTED]
-- [[Locale]] - `imports` [EXTRACTED]
-- [[Props_3]] - `contains` [EXTRACTED]
+- [[Props_5]] - `contains` [EXTRACTED]
 - [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
-- [[contractsindex.ts]] - `imports_from` [EXTRACTED]
 - [[storeProfile.ts]] - `imports_from` [EXTRACTED]
 - [[visit-contact.astro]] - `imports_from` [EXTRACTED]
 

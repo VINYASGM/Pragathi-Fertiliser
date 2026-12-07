@@ -40,12 +40,6 @@ const toxicityDot: Record<string, string> = {
           class:list={['absolute top-2 right-2 w-4 h-4 rotate-45 border border-white shadow-xs', toxicityDot[product.toxicityCategory]]}
         />
       )}
-      {product.seedMeta && (
-        <span
-          title="Seeds Act Tag"
-          class:list={['absolute top-2 right-2 w-3.5 h-3.5 rounded-full border border-white', product.seedMeta.tagColor === 'AZURE_BLUE' ? 'bg-[#1D4ED8]' : 'bg-[#15803D]']}
-        />
-      )}
     </div>
 
     <div class="text-xs font-semibold uppercase tracking-wide text-[#B5471E]">
@@ -65,6 +59,14 @@ const toxicityDot: Record<string, string> = {
         </span>
       ))}
     </div>
+
+    {(product.fcoAadhaarIposRequired || product.fcoNbsSubsidized) && (
+      <div class="mt-2 px-2 py-1 rounded bg-[#FDF3E3] border border-[#C47D12] text-[11px] font-semibold text-[#78350F]">
+        {locale === 'kn'
+          ? 'ಅಂಗಡಿಯಲ್ಲಿ ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ (DBT) ಪಿಕಪ್ ಮಾತ್ರ'
+          : 'In-store pickup only with Aadhaar biometric verification (GoI DBT)'}
+      </div>
+    )}
   </div>
 
   <div class="pt-2 border-t border-[#EFECE4] flex flex-col gap-2">
@@ -79,11 +81,27 @@ const toxicityDot: Record<string, string> = {
 
     <StockBadge stock={stock} locale={locale} compact={true} />
 
-    <a
-      href={`/products/${product.subcategory}/${product.slug}?lang=${locale}`}
-      class="btn-fluid w-full bg-[#1F5137] text-white text-sm hover:bg-[#163d29]"
-    >
-      {t(UI_LABELS.actions.viewDetails, locale)}
-    </a>
+    <div class="grid grid-cols-1 gap-1.5">
+      <a
+        href={`/products/${product.subcategory}/${product.slug}?lang=${locale}`}
+        class="btn-fluid w-full bg-[#1F5137] text-white text-sm hover:bg-[#163d29]"
+      >
+        {t(UI_LABELS.actions.viewDetails, locale)}
+      </a>
+      <button
+        type="button"
+        data-slip-add={JSON.stringify({
+          skuId: defaultVariant.skuId,
+          productId: product.id,
+          nameEn: product.name.en,
+          nameKn: product.name.kn,
+          packLabel: defaultVariant.packLabel,
+          priceInr: defaultVariant.indicativePriceInr,
+        })}
+        class="min-h-[42px] px-3 py-1.5 rounded-lg border border-[#126E3C] text-[#126E3C] bg-[#DCFCE7]/40 hover:bg-[#DCFCE7] text-xs font-semibold"
+      >
+        {locale === 'kn' ? '+ ವಾಟ್ಸಾಪ್ ಟೋಕನ್ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ' : '+ Add to WhatsApp Token Slip'}
+      </button>
+    </div>
   </div>
 </article>

@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/branch-guard.js"
 type: "code"
-community: "Community 3"
+community: "Community 5"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_5
 ---
 
 # SAFE_ENV_TEMPLATES
@@ -15,4 +15,4 @@ tags:
 - [[branch-guard.js]] - `contains` [EXTRACTED]
 - [[isSensitiveFile()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_5

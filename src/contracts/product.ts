@@ -22,16 +22,13 @@ export type SubcategoryId =
   | 'nematicides'
   | 'acaricides'
   | 'biopesticides'
-  | 'seeds'
   | 'pgr'
   | 'soil_conditioners'
   | 'accessories';
 
-export type RegulatoryFramework = 'CIBRC' | 'FCO' | 'SEEDS_ACT' | 'NON_REGULATED';
+export type RegulatoryFramework = 'CIBRC' | 'FCO' | 'NON_REGULATED';
 
 export type ToxicityCategory = 'CAT_1_RED' | 'CAT_2_YELLOW' | 'CAT_3_BLUE' | 'CAT_4_GREEN' | 'NONE';
-
-export type SeedTagColor = 'AZURE_BLUE' | 'OPAL_GREEN' | 'WHITE' | 'GOLDEN_YELLOW';
 
 export type FormulationCode =
   | 'EC'
@@ -50,7 +47,6 @@ export type FormulationCode =
   | 'GRANULAR'
   | 'WSF'
   | 'LIQUID'
-  | 'SEED'
   | 'HARDWARE';
 
 export interface FormulationGuide {
@@ -84,14 +80,6 @@ export interface PackVariant {
 
 export type PpeItem = 'GLOVES' | 'MASK' | 'GOGGLES' | 'FULL_SLEEVES' | 'BOOTS';
 
-export interface SeedMetadata {
-  readonly tagColor: SeedTagColor;
-  readonly minGerminationPct: number;
-  readonly physicalPurityPct: number;
-  readonly validityMonths: number;
-  readonly isBtCotton?: boolean;
-}
-
 export interface ProductRecord {
   readonly id: string;
   readonly slug: string;
@@ -111,7 +99,6 @@ export interface ProductRecord {
   readonly phiDays?: number;
   readonly fcoAadhaarIposRequired?: boolean;
   readonly fcoNbsSubsidized?: boolean;
-  readonly seedMeta?: SeedMetadata;
   readonly recommendedCropIds: readonly string[];
   readonly targetProblemIds: readonly string[];
   readonly applicationMethod: LocalizedText;

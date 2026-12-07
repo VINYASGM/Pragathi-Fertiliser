@@ -1,8 +1,8 @@
 ---
-source_file: "src/pages/calculators/[tool].astro"
+source_file: "src/pages/problems/index.astro"
 type: "code"
 community: "Community 0"
-location: "L10"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # locale
 
 ## Connections
-- [[tool.astro]] - `contains` [EXTRACTED]
+- [[problemsindex.astro]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -51,8 +51,6 @@ export type PCarrierChoice = 'DAP_18_46_0' | 'SSP_0_16_0' | 'APS_20_20_0_13' | '
 
 export type FarmingCondition = 'IRRIGATED' | 'RAINFED' | 'HYBRID' | 'DRIP';
 
-export type ShcRating = 'LOW' | 'MEDIUM' | 'HIGH';
-
 export interface FertilizerCalcInput {
   readonly cropId: string;
   readonly condition: FarmingCondition;
@@ -61,12 +59,6 @@ export interface FertilizerCalcInput {
   readonly palmCount?: number;
   readonly palmAgeYears?: 1 | 2 | 3;
   readonly pCarrier: PCarrierChoice;
-  readonly shcRatings?: {
-    readonly n: ShcRating;
-    readonly p: ShcRating;
-    readonly k: ShcRating;
-  };
-  readonly shcStandard?: 'KARNATAKA_25' | 'NATIONAL_30';
 }
 
 export interface FertilizerLineResult {
@@ -145,26 +137,6 @@ export interface PesticideCalcOutput {
   readonly safetyAlerts: readonly LocalizedText[];
 }
 
-export interface SeedCalcInput {
-  readonly cropId: string;
-  readonly sowingMethod: string;
-  readonly areaAcres: number;
-  readonly purityPct?: number;
-  readonly germinationPct?: number;
-}
-
-export interface SeedCalcOutput {
-  readonly ok: true;
-  readonly baseRateKgPerAcre: number;
-  readonly adjustedRateKgPerAcre: number;
-  readonly realValuePct: number;
-  readonly totalSeedKg: number;
-  readonly packetSizeKg: number;
-  readonly packetsNeeded: number;
-  readonly estimatedSeedCostInr: number;
-  readonly alerts: readonly LocalizedText[];
-}
-
 export interface SprayCalcInput {
   readonly mode: 'PRESET' | 'CALIBRATION_10X10';
   readonly sprayerTankL: number;
@@ -210,44 +182,6 @@ export interface CostCalcOutput {
   readonly carrierComparison: readonly CostCarrierComparisonRow[];
   readonly mrpAlerts: readonly LocalizedText[];
   readonly statutoryFootnote: LocalizedText;
-}
-
-export interface ShcCalcInput {
-  readonly cropId: string;
-  readonly areaAcres: number;
-  readonly mode: 'QUICK_LMH' | 'LAB_NUMERIC';
-  readonly standard: 'KARNATAKA_25' | 'NATIONAL_30';
-  readonly nRating?: ShcRating;
-  readonly pRating?: ShcRating;
-  readonly kRating?: ShcRating;
-  readonly nKgHa?: number;
-  readonly pValueKgHa?: number;
-  readonly pUnit?: 'P' | 'P2O5';
-  readonly kValueKgHa?: number;
-  readonly kUnit?: 'K' | 'K2O';
-  readonly ph: number;
-  readonly ecDsM: number;
-  readonly organicCarbonPct?: number;
-  readonly znPpm?: number;
-  readonly sPpm?: number;
-  readonly bPpm?: number;
-}
-
-export interface ShcCalcOutput {
-  readonly ok: true;
-  readonly nRating: ShcRating;
-  readonly pRating: ShcRating;
-  readonly kRating: ShcRating;
-  readonly p2o5KgHaConverted?: number;
-  readonly k2oKgHaConverted?: number;
-  readonly adjustedPerAcre: { readonly n: number; readonly p2o5: number; readonly k2o: number };
-  readonly totalForArea: { readonly n: number; readonly p2o5: number; readonly k2o: number };
-  readonly amendmentRecommendations: readonly {
-    readonly title: LocalizedText;
-    readonly reason: LocalizedText;
-    readonly suggestedSubcategory: string;
-  }[];
-  readonly alerts: readonly LocalizedText[];
 }
 
 export interface CalculatorCropOption {
@@ -350,10 +284,8 @@ export interface SharedCalculatorResultsState {
   readonly areaResult?: LandConversionResult;
   readonly fertResult?: FertilizerCalcOutput;
   readonly pestResult?: PesticideCalcOutput;
-  readonly seedResult?: SeedCalcOutput;
   readonly sprayResult?: SprayCalcOutput;
   readonly costResult?: CostCalcOutput;
-  readonly shcResult?: ShcCalcOutput;
   readonly compatResult?: CompatibilityCheckResult;
   readonly updatedAtIso?: string;
 }

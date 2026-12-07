@@ -125,9 +125,7 @@ describe('Tier 3 — Cross-Feature Pairwise Combination Tests (14 Tests)', () =>
     assert.ok(costText.includes('Import Exact Kg from Fertilizer Calculator'));
   });
 
-  it('T3-05: SHC Lab Numeric (pH < 5.5 Lime) x Soil Conditioners discovery (/products/soil_conditioners)', async () => {
-    const shcRes = await server.fetchHtml('/calculators/shc?lang=en');
-    assert.equal(shcRes.status, 200);
+  it('T3-05: Soil Conditioners discovery (/products/soil_conditioners)', async () => {
     const soilRes = await server.fetchHtml('/products/soil_conditioners?lang=en');
     assert.equal(soilRes.status, 200);
     const text = stripHtmlTags(extractMainHtml(soilRes.html));

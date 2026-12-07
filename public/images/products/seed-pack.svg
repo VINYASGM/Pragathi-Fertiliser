@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Certified Seed Pack">
-  <rect width="240" height="240" rx="16" fill="#F2EFE9"/>
-  <rect x="60" y="40" width="120" height="166" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="4"/>
-  <rect x="136" y="48" width="36" height="22" rx="4" fill="#1D4ED8"/>
-  <circle cx="120" cy="118" r="32" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
-  <path d="M120 96 C132 108 132 128 120 140 C108 128 108 108 120 96 Z" fill="#1F5137"/>
-  <text x="120" y="182" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532D">CERTIFIED SEED</text>
-</svg>

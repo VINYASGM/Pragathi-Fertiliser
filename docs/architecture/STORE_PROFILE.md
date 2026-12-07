@@ -12,14 +12,15 @@ tags:
 # STORE_PROFILE
 
 ## Connections
-- [[BaseLayout.astro]] - `imports` [EXTRACTED]
 - [[CalculatorResultsIsland.tsx]] - `imports` [EXTRACTED]
 - [[CalculatorSuiteIsland.tsx]] - `imports` [EXTRACTED]
 - [[LazyMapIsland.tsx]] - `imports` [EXTRACTED]
 - [[PackStockSelectorIsland.tsx]] - `imports` [EXTRACTED]
 - [[StockCheckerIsland.tsx]] - `imports` [EXTRACTED]
+- [[TokenSlipWidget.astro]] - `imports` [EXTRACTED]
 - [[slug.astro]] - `imports` [EXTRACTED]
 - [[about.astro]] - `imports` [EXTRACTED]
+- [[ajjampura-agronomy.test.ts]] - `imports` [EXTRACTED]
 - [[pagesindex.astro]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `contains` [EXTRACTED]
 - [[visit-contact.astro]] - `imports` [EXTRACTED]

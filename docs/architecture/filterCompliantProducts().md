@@ -1,30 +1,25 @@
 ---
 source_file: "src/core/compliance.ts"
 type: "code"
-community: "Community 0"
-location: "L97"
+community: "Community 1"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # filterCompliantProducts()
 
 ## Connections
-- [[categoryindex.astro]] - `imports` [EXTRACTED]
-- [[crop.astro]] - `imports` [EXTRACTED]
-- [[slug.astro]] - `imports` [EXTRACTED]
 - [[tool.astro]] - `imports` [EXTRACTED]
+- [[buildCalculatorCompatibilityOptions()]] - `calls` [EXTRACTED]
+- [[buildCalculatorPesticideOptions()]] - `calls` [EXTRACTED]
 - [[compliance.ts]] - `contains` [EXTRACTED]
-- [[cropsindex.astro]] - `imports` [EXTRACTED]
-- [[pagesindex.astro]] - `imports` [EXTRACTED]
 - [[problemsindex.astro]] - `imports` [EXTRACTED]
-- [[productsindex.astro]] - `imports` [EXTRACTED]
-- [[search.ts]] - `imports` [EXTRACTED]
-- [[searchCatalog()]] - `calls` [EXTRACTED]
+- [[pure.ts]] - `imports` [EXTRACTED]
 - [[stock-check.astro]] - `imports` [EXTRACTED]
 - [[stock.astro]] - `imports` [EXTRACTED]
 - [[validateProductCompliance()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

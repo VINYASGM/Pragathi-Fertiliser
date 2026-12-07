@@ -1,19 +1,19 @@
 ---
-source_file: "src/core/calculators/fertilizer.ts"
+source_file: "src/core/calculators/pure.ts"
 type: "code"
-community: "Community 14"
-location: "L86"
+community: "Community 1"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # buildLine()
 
 ## Connections
-- [[ROUND2()_2]] - `calls` [EXTRACTED]
-- [[calculateFertilizerRequirement()]] - `calls` [EXTRACTED]
-- [[fertilizer.ts]] - `contains` [EXTRACTED]
+- [[ROUND2()_3]] - `calls` [EXTRACTED]
+- [[buildFertilizerLines()]] - `calls` [EXTRACTED]
+- [[pure.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

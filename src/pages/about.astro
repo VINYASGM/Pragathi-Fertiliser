@@ -19,8 +19,8 @@ const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('co
         </h1>
         <p class="text-base text-[#434B46]">
           {locale === 'kn'
-            ? `${STORE_PROFILE.establishedYear} ರಿಂದ ಮಂಡ್ಯ ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ರೈತರಿಗೆ ಅಸಲಿ ಸೀಲ್ಡ್ ಕೃಷಿ ಸಾಮಗ್ರಿಗಳು, ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಗೊಬ್ಬರಗಳ ಆಧಾರ್-ಐಪೋಸ್ ಬಿಲ್ಲಿಂಗ್ ಹಾಗೂ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಆಧಾರಿತ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತಿದ್ದೇವೆ.`
-            : `Serving farmers since ${STORE_PROFILE.establishedYear} with genuine company-sealed inputs, transparent Aadhaar-biometric iPOS fertilizer billing, and Soil Health Card & CIB&RC label-verified agronomic guidance.`}
+            ? `${STORE_PROFILE.establishedYear} ರಿಂದ ಅಜ್ಜಂಪುರ ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ರೈತರಿಗೆ ಅಸಲಿ ಸೀಲ್ಡ್ ಕೃಷಿ ಸಾಮಗ್ರಿಗಳು, ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಗೊಬ್ಬರಗಳ ಆಧಾರ್-ಐಪೋಸ್ ಬಿಲ್ಲಿಂಗ್ ಹಾಗೂ ಲೇಬಲ್-ಆಧಾರಿತ ಕೃಷಿ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತಿದ್ದೇವೆ.`
+            : `Serving farmers since ${STORE_PROFILE.establishedYear} with genuine company-sealed inputs, transparent Aadhaar-biometric iPOS fertilizer billing, and CIB&RC label-verified agronomic guidance.`}
         </p>
 
         <div class="p-4 rounded-xl bg-[#DCFCE7]/50 border border-[#15803D] space-y-2">
@@ -40,20 +40,28 @@ const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('co
           </h2>
           <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
             <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
-              <strong>Aadhaar-Biometric iPOS Billing</strong>
-              <p class="text-xs text-[#434B46] mt-0.5">Authorized GoI subsidized Urea, DAP &amp; MOP counter with printed subsidy receipt.</p>
+              <strong>{locale === 'kn' ? 'ಆಧಾರ್-ಬಯೋಮೆಟ್ರಿಕ್ iPOS ಬಿಲ್ಲಿಂಗ್' : 'Aadhaar-Biometric iPOS Billing'}</strong>
+              <p class="text-xs text-[#434B46] mt-0.5">
+                {locale === 'kn'
+                  ? 'ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಯೂರಿಯಾ, ಡಿಎಪಿ, ಎಂಒಪಿ ಮತ್ತು ಸಂಯುಕ್ತ ಗೊಬ್ಬರಗಳಿಗೆ ಅಧಿಕೃತ DBT ರಸೀದಿ ಸಹಿತ ಅಂಗಡಿ ಪಿಕಪ್.'
+                  : 'In-store pickup with Aadhaar biometric verification (GoI DBT) and printed subsidy receipt for Urea, DAP, MOP & complexes.'}
+              </p>
             </li>
             <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
-              <strong>Free Soil Health Card (SHC) Reading</strong>
-              <p class="text-xs text-[#434B46] mt-0.5">Translate lab pH, EC &amp; NPK numbers into exact bag counts.</p>
+              <strong>{locale === 'kn' ? 'UAHS ಶಿವಮೊಗ್ಗ / UAS ಬೆಂಗಳೂರು ಆಧಾರಿತ ಸಲಹೆ' : 'UAHS Shivamogga / UASB Label-Verified Advice'}</strong>
+              <p class="text-xs text-[#434B46] mt-0.5">
+                {locale === 'kn'
+                  ? 'ಹೆಬ್ಬೂರು, ಬೇಗೂರು ಮತ್ತು ತಮ್ಮಟದಹಳ್ಳಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ದತ್ತಾಂಶದಂತೆ ಜಿಂಕ್, ಗಂಧಕ ಮತ್ತು ಕ್ಷಾರ ಸುಧಾರಕ ಮಾರ್ಗದರ್ಶನ.'
+                  : 'Tank-mixing order, PHI & local Zinc/Sulphur/alkaline black-soil guidance from DAESI-trained staff.'}
+              </p>
             </li>
             <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
-              <strong>CIB&amp;RC Label-Verified Advice</strong>
-              <p class="text-xs text-[#434B46] mt-0.5">Tank-mixing order &amp; Pre-Harvest Interval guidance from DAESI-trained staff.</p>
-            </li>
-            <li class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4]">
-              <strong>RSK &amp; District KVK Referrals</strong>
-              <p class="text-xs text-[#434B46] mt-0.5">Guidance toward Raitha Samparka Kendra subsidies &amp; KVK Mandya soil labs.</p>
+              <strong>{locale === 'kn' ? 'RSK ಮತ್ತು KVK ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಮಾರ್ಗದರ್ಶನ' : 'RSK Soil Health Card Matching'}</strong>
+              <p class="text-xs text-[#434B46] mt-0.5">
+                {locale === 'kn'
+                  ? 'ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದ SHC ವರದಿ ತಂದರೆ pH, ಜಿಂಕ್, ಗಂಧಕ ಮತ್ತು ಬೋರಾನ್ ಕೊರತೆಗೆ ತಕ್ಕ ಪರಿಹಾರ ಸೂಚಿಸಲಾಗುತ್ತದೆ.'
+                  : 'Bring your RSK Soil Health Card to match pH, Zinc, Sulphur & Boron levels to the right inputs.'}
+              </p>
             </li>
           </ul>
         </div>

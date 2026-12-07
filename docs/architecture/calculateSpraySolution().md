@@ -1,22 +1,18 @@
 ---
 source_file: "src/core/calculators/spray.ts"
 type: "code"
-community: "Community 10"
+community: "Community 21"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_21
 ---
 
 # calculateSpraySolution()
 
 ## Connections
-- [[CalculatorSuiteIsland()]] - `calls` [EXTRACTED]
-- [[CalculatorSuiteIsland.tsx]] - `imports` [EXTRACTED]
-- [[ROUND2()_6]] - `calls` [EXTRACTED]
-- [[calculators.test.ts]] - `imports` [EXTRACTED]
-- [[calculatorsindex.ts]] - `re_exports` [EXTRACTED]
+- [[ROUND2()_1]] - `calls` [EXTRACTED]
 - [[spray.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_21

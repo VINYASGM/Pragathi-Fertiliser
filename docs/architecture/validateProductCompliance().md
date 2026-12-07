@@ -1,23 +1,25 @@
 ---
 source_file: "src/core/compliance.ts"
 type: "code"
-community: "Community 5"
-location: "L47"
+community: "Community 1"
+location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_1
 ---
 
 # validateProductCompliance()
 
 ## Connections
-- [[calculatePesticideDosage()]] - `calls` [EXTRACTED]
 - [[compliance-stock.test.ts]] - `imports` [EXTRACTED]
 - [[compliance.ts]] - `contains` [EXTRACTED]
 - [[filterCompliantProducts()]] - `calls` [EXTRACTED]
 - [[isBannedActive()]] - `calls` [EXTRACTED]
-- [[pesticide.ts]] - `imports` [EXTRACTED]
+- [[isRegisteredProductValid()]] - `calls` [EXTRACTED]
+- [[m1-catalog-integrity.test.ts]] - `imports` [EXTRACTED]
+- [[pure.ts]] - `imports` [EXTRACTED]
 - [[routes-and-budget.test.ts]] - `imports` [EXTRACTED]
+- [[validatePackVariantPricing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_1

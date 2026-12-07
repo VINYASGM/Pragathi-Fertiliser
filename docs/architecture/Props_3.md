@@ -1,18 +1,21 @@
 ---
-source_file: "src/components/islands/EnquiryFormIsland.tsx"
+source_file: "src/components/islands/SearchBarIsland.tsx"
 type: "code"
-community: "Community 2"
-location: "L5"
+community: "Community 12"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_12
 ---
 
 # Props
 
 ## Connections
-- [[EnquiryFormIsland.tsx]] - `contains` [EXTRACTED]
-- [[Locale]] - `references` [EXTRACTED]
+- [[CropProfile]] - `references` [EXTRACTED]
+- [[Locale_5]] - `references` [EXTRACTED]
+- [[ProblemCard]] - `references` [EXTRACTED]
+- [[ProductRecord]] - `references` [EXTRACTED]
+- [[SearchBarIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,30 +1,36 @@
 ---
 type: community
-cohesion: 0.19
-members: 15
+cohesion: 0.12
+members: 21
 ---
 
 # Community 11
 
-**Cohesion:** 0.19 - loosely connected
-**Members:** 15 nodes
+**Cohesion:** 0.12 - loosely connected
+**Members:** 21 nodes
 
 ## Members
-- [[AgroClimaticZone]] - code - src/contracts/agronomy.ts
-- [[CalcError]] - code - src/contracts/calculator.ts
-- [[CostCalcOutput]] - code - src/contracts/calculator.ts
-- [[CostCarrierComparisonRow]] - code - src/contracts/calculator.ts
-- [[CropGroupId]] - code - src/contracts/agronomy.ts
-- [[CropStageGuide]] - code - src/contracts/agronomy.ts
-- [[KarnatakaZoneNumber]] - code - src/contracts/agronomy.ts
-- [[LocalizedText]] - code - src/contracts/product.ts
-- [[ProblemCategory]] - code - src/contracts/agronomy.ts
-- [[STATUTORY_BENCHMARKS]] - code - src/core/calculators/cost.ts
-- [[SeasonId]] - code - src/contracts/agronomy.ts
-- [[StoreProfile]] - code - src/contracts/store.ts
-- [[agronomy.ts]] - code - src/contracts/agronomy.ts
-- [[cost.ts]] - code - src/core/calculators/cost.ts
-- [[store.ts]] - code - src/contracts/store.ts
+- [[AreaUnit]] - code - src/contracts/calculator.ts
+- [[CalculatorCompatibilityOption]] - code - src/contracts/calculator.ts
+- [[CalculatorPackSizeOption]] - code - src/contracts/calculator.ts
+- [[CalculatorPesticideOption]] - code - src/contracts/calculator.ts
+- [[CompatibilityCheckInput]] - code - src/contracts/calculator.ts
+- [[CompatibilityCheckResult]] - code - src/contracts/calculator.ts
+- [[CompatibilityChemClass]] - code - src/contracts/calculator.ts
+- [[CompatibilitySeverity]] - code - src/contracts/calculator.ts
+- [[CostCalcInput]] - code - src/contracts/calculator.ts
+- [[FarmingCondition]] - code - src/contracts/calculator.ts
+- [[FertilizerCalcInput]] - code - src/contracts/calculator.ts
+- [[FormulationCode]] - code - src/contracts/product.ts
+- [[LabelDosageRow]] - code - src/contracts/product.ts
+- [[PCarrierChoice]] - code - src/contracts/calculator.ts
+- [[PackMixRecommendation]] - code - src/contracts/calculator.ts
+- [[PesticideCalcInput]] - code - src/contracts/calculator.ts
+- [[PesticideMode]] - code - src/contracts/calculator.ts
+- [[SharedCalculatorResultsState]] - code - src/contracts/calculator.ts
+- [[SubcategoryId]] - code - src/contracts/product.ts
+- [[ToxicityCategory]] - code - src/contracts/product.ts
+- [[calculator.ts]] - code - src/contracts/calculator.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[LocalizedText]] - degree 30, connects to 9 communities
-- [[CalcError]] - degree 9, connects to 6 communities
-- [[cost.ts]] - degree 14, connects to 5 communities
-- [[agronomy.ts]] - degree 11, connects to 3 communities
-- [[store.ts]] - degree 4, connects to 2 communities
+- [[calculator.ts]] - degree 34, connects to 5 communities
+- [[ToxicityCategory]] - degree 4, connects to 2 communities
+- [[CalculatorPesticideOption]] - degree 5, connects to 1 community
+- [[FormulationCode]] - degree 5, connects to 1 community
+- [[CalculatorCompatibilityOption]] - degree 4, connects to 1 community

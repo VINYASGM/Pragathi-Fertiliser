@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SoilCropFinderIsland from '../components/islands/SoilCropFinderIsland';
+import { getLocaleFromCookieOrUrl } from '../core/i18n';
+import { filterCompliantProducts } from '../core/compliance';
+import { PRODUCTS } from '../data/products';
+
+const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const compliantProducts = filterCompliantProducts(PRODUCTS);
+---
+<BaseLayout
+  title={locale === 'kn' ? 'ಮಣ್ಣು ಮತ್ತು ಬೆಳೆ ಹುಡುಕಿ' : 'Ajjampura Soil & Crop Finder'}
+  locale={locale}
+  activeTab="crops"
+>
+  <div class="max-w-[1200px] mx-auto px-4 lg:px-8 py-6 space-y-6">
+    <nav aria-label="Breadcrumb" class="text-xs text-[#434B46]">
+      <a href={`/?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}</a> /{' '}
+      <span class="font-semibold text-[#1C231F]">{locale === 'kn' ? 'ಮಣ್ಣು ಮತ್ತು ಬೆಳೆ ಹುಡುಕಿ' : 'Soil & Crop Finder'}</span>
+    </nav>
+
+    <SoilCropFinderIsland client:load locale={locale} products={compliantProducts} />
+  </div>
+</BaseLayout>

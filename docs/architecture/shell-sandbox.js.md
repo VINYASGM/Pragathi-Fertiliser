@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/shell-sandbox.js"
 type: "code"
-community: "Community 4"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_7
 ---
 
 # shell-sandbox.js
@@ -24,4 +24,4 @@ tags:
 - [[path_5]] - `contains` [EXTRACTED]
 - [[test-hooks.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_7

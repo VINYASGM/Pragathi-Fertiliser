@@ -12,7 +12,7 @@ export { P_CARRIER_SPECS };
 
 /**
  * Computes P-source first (deducting bonus N & K) before Urea (45 kg) and MOP (50 kg),
- * with support for Karnataka crops, SHC LMH adjustments, and Arecanut/Coconut per-palm schedules.
+ * with support for Karnataka crops and Arecanut/Coconut per-palm schedules.
  */
 export function calculateFertilizerRequirement(
   input: FertilizerCalcInput,

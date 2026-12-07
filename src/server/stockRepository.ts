@@ -77,6 +77,14 @@ function syncSeedSkus(db: Database.Database): void {
     ) VALUES (@skuId, @productId, @manualStatus, @quantityNote, @lastUpdatedIso, @updatedBy)
   `);
   const tx = db.transaction((rows: PackStockRecord[]) => {
+    const validSkuIds = new Set(rows.map((r) => r.skuId));
+    const existingRows = db.prepare('SELECT sku_id FROM pack_stock').all() as { sku_id: string }[];
+    const del = db.prepare('DELETE FROM pack_stock WHERE sku_id = ?');
+    for (const existing of existingRows) {
+      if (!validSkuIds.has(existing.sku_id)) {
+        del.run(existing.sku_id);
+      }
+    }
     for (const row of rows) {
       insert.run({
         skuId: row.skuId,

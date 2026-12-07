@@ -203,41 +203,6 @@ function validateFcoProduct(product: ProductRecord, violations: string[]): void 
   }
 }
 
-function validateSeedsActProduct(product: ProductRecord, violations: string[]): void {
-  const meta = product.seedMeta;
-  if (!meta) {
-    violations.push('Seeds Act 1966 product requires seedMeta (tagColor, germination, purity, validity).');
-    return;
-  }
-  if (meta.minGerminationPct <= 0 || meta.minGerminationPct > 100) {
-    violations.push('Seed minGerminationPct must be within (0, 100].');
-  }
-  if (meta.physicalPurityPct <= 0 || meta.physicalPurityPct > 100) {
-    violations.push('Seed physicalPurityPct must be within (0, 100].');
-  }
-  if (meta.validityMonths <= 0) {
-    violations.push('Seed validityMonths must be greater than 0.');
-  }
-  validateBtCottonCaps(product, violations);
-}
-
-function validateBtCottonCaps(product: ProductRecord, violations: string[]): void {
-  const isBt = Boolean(product.seedMeta?.isBtCotton || product.activeKey.toLowerCase().includes('bt-cotton'));
-  if (!isBt) return;
-
-  const descriptor = `${product.name.en} ${product.activeIngredients.en} ${product.activeKey}`.toLowerCase();
-  const isBg1 = (descriptor.includes('bg-i') || descriptor.includes('bg1')) && !descriptor.includes('bg-ii') && !descriptor.includes('bg2');
-  const cap = isBg1 ? 635 : 901;
-
-  for (const variant of product.packVariants) {
-    if (variant.indicativePriceInr > cap) {
-      violations.push(
-        `SKU ${variant.skuId}: Bt Cotton packet price ₹${variant.indicativePriceInr} exceeds statutory ceiling ₹${cap}.`
-      );
-    }
-  }
-}
-
 function validatePackVariantPricing(product: ProductRecord, violations: string[]): void {
   if (product.packVariants.length === 0) {
     violations.push(`Product ${product.id} must define at least one pack variant.`);
@@ -262,10 +227,9 @@ const FRAMEWORK_VALIDATORS: Partial<
 > = {
   CIBRC: validateCibrcProduct,
   FCO: validateFcoProduct,
-  SEEDS_ACT: validateSeedsActProduct,
 };
 
-/** Validates a product record against CIB&RC, FCO 1985, and Seeds Act 1966 invariants. */
+/** Validates a product record against CIB&RC and FCO 1985 invariants. */
 export function validateProductCompliance(product: ProductRecord): ComplianceCheckResult {
   const violations: string[] = [];
 

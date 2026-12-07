@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/calculator.ts"
 type: "code"
-community: "Community 12"
-location: "L79"
+community: "Community 23"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_23
 ---
 
 # FertilizerCalcOutput
@@ -16,6 +16,5 @@ tags:
 - [[LocalizedText]] - `references` [EXTRACTED]
 - [[StoredCalcPlan]] - `references` [EXTRACTED]
 - [[calculator.ts]] - `contains` [EXTRACTED]
-- [[fertilizer.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_23

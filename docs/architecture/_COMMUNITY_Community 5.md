@@ -1,50 +1,53 @@
 ---
 type: community
-cohesion: 0.12
-members: 35
+cohesion: 0.11
+members: 38
 ---
 
 # Community 5
 
-**Cohesion:** 0.12 - loosely connected
-**Members:** 35 nodes
+**Cohesion:** 0.11 - loosely connected
+**Members:** 38 nodes
 
 ## Members
-- [[ComplianceCheckResult]] - code - src/core/compliance.ts
-- [[GET()_1]] - code - src/pages/api/stock.ts
-- [[KARNATAKA_ZONES]] - code - src/data/zones.ts
-- [[NATIONAL_BANNED_ACTIVES]] - code - src/core/compliance.ts
-- [[POST()]] - code - src/pages/api/stock.ts
-- [[PackStockRecord]] - code - src/contracts/stock.ts
-- [[ROUND2()_3]] - code - src/core/calculators/pesticide.ts
-- [[STANDARD_MIXING_ORDER]] - code - src/core/calculators/pesticide.ts
-- [[StockUpdateInput]] - code - src/contracts/stock.ts
-- [[StockUpdateResult]] - code - src/contracts/stock.ts
-- [[VALID_STATUSES]] - code - src/server/stockRepository.ts
-- [[apistock.ts]] - code - src/pages/api/stock.ts
-- [[baseProduct]] - code - tests/compliance-stock.test.ts
-- [[calculatePesticideDosage()]] - code - src/core/calculators/pesticide.ts
-- [[collectFiles()]] - code - tests/routes-and-budget.test.ts
-- [[compliance-stock.test.ts]] - code - tests/compliance-stock.test.ts
-- [[compliance.ts]] - code - src/core/compliance.ts
-- [[contractsindex.ts]] - code - src/contracts/index.ts
-- [[contractsstock.ts]] - code - src/contracts/stock.ts
-- [[getAllEffectiveStock()]] - code - src/server/stockRepository.ts
-- [[getDb()]] - code - src/server/stockRepository.ts
-- [[getDbPath()]] - code - src/server/stockRepository.ts
-- [[getProductEffectiveStock()]] - code - src/server/stockRepository.ts
-- [[isBannedActive()]] - code - src/core/compliance.ts
-- [[isCropAllowedForProduct()]] - code - src/core/compliance.ts
-- [[normalizeToDoseUnit()]] - code - src/core/calculators/pesticide.ts
-- [[optimizePacks()]] - code - src/core/calculators/pesticide.ts
-- [[pesticide.ts]] - code - src/core/calculators/pesticide.ts
-- [[resolveEffectiveStock()]] - code - src/core/stockFreshness.ts
-- [[routes-and-budget.test.ts]] - code - tests/routes-and-budget.test.ts
-- [[rowToRecord()]] - code - src/server/stockRepository.ts
-- [[stockRepository.ts]] - code - src/server/stockRepository.ts
-- [[updatePackStock()]] - code - src/server/stockRepository.ts
-- [[validateProductCompliance()]] - code - src/core/compliance.ts
-- [[zones.ts]] - code - src/data/zones.ts
+- [[ACTION_CHECKERS]] - code - .antigravity/scripts/branch-guard.js
+- [[GIT_GLOBAL_VALUE_FLAGS]] - code - .antigravity/scripts/branch-guard.js
+- [[PROTECTED_BRANCHES]] - code - .antigravity/scripts/branch-guard.js
+- [[SAFE_ENV_TEMPLATES]] - code - .antigravity/scripts/branch-guard.js
+- [[SENSITIVE_PATH_PATTERNS]] - code - .antigravity/scripts/branch-guard.js
+- [[branch-guard.js]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGhCli()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[checkGitAdd()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitCommit()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitPush()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitReset()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushDelete()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushRefspec()]] - code - .antigravity/scripts/branch-guard.js
+- [[dispatchPr()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[extractGitInvocation()]] - code - .antigravity/scripts/branch-guard.js
+- [[findSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[findTrackedSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[getCurrentGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[getDelimiterLength()]] - code - .antigravity/scripts/branch-guard.js
+- [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[getGitFileList()]] - code - .antigravity/scripts/branch-guard.js
+- [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[hasAnyCommits()]] - code - .antigravity/scripts/branch-guard.js
+- [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[inspectCommand()]] - code - .antigravity/scripts/branch-guard.js
+- [[isForcePushFlag()]] - code - .antigravity/scripts/branch-guard.js
+- [[isProtectedBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[isSensitiveFile()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[path]] - code - .antigravity/scripts/branch-guard.js
+- [[path_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[splitShellCommands()]] - code - .antigravity/scripts/branch-guard.js
+- [[{ execFileSync }]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[{ execSync, execFileSync }]] - code - .antigravity/scripts/branch-guard.js
+- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,22 +55,3 @@ members: 35
 TABLE source_file, type FROM #community/Community_5
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 45 edges to [[_COMMUNITY_Community 0]]
-- 20 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-
-## Top bridge nodes
-- [[contractsindex.ts]] - degree 35, connects to 10 communities
-- [[pesticide.ts]] - degree 19, connects to 5 communities
-- [[calculatePesticideDosage()]] - degree 10, connects to 3 communities
-- [[contractsstock.ts]] - degree 8, connects to 3 communities
-- [[stockRepository.ts]] - degree 29, connects to 2 communities

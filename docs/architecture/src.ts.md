@@ -1,12 +1,12 @@
 ---
 source_file: "tsconfig.json"
 type: "concept"
-community: "Community 8"
+community: "Community 10"
 location: "L16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_10
 ---
 
 # src/**/*.ts
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[include]] - `extends` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_10

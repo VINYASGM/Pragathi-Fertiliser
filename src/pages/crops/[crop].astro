@@ -9,8 +9,12 @@ import { PRODUCTS } from '../../data/products';
 import { getEffectiveStockMap } from '../../server/stockRepository';
 
 const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
-const cropSlug = Astro.params.crop ?? 'paddy';
-const crop = CROPS.find((c) => c.slug === cropSlug) ?? CROPS[0];
+const cropSlug = Astro.params.crop ?? 'arecanut';
+const matchedCrop = CROPS.find((c) => c.slug === cropSlug);
+if (!matchedCrop) {
+  return new Response('Crop not found', { status: 404 });
+}
+const crop = matchedCrop;
 
 const selectedStageId = Astro.url.searchParams.get('stage') ?? crop.stages[0]?.stageId ?? 'basal_sowing';
 const activeStage = crop.stages.find((s) => s.stageId === selectedStageId) ?? crop.stages[0];
@@ -40,13 +44,18 @@ const stageProducts = compliantProducts.filter((p) => activeStage?.recommendedPr
           <strong>{locale === 'kn' ? 'ಪ್ರಮುಖ ತಳಿಗಳು:' : 'Popular Varieties:'}</strong> {crop.popularVarieties.join(', ')}
         </p>
         <p class="text-sm text-[#1C231F] pt-1">{t(crop.seasonalConsiderations, locale)}</p>
+        <p class="text-xs text-[#434B46] pt-1">
+          {locale === 'kn'
+            ? 'ಮೂಲ: UAHS ಶಿವಮೊಗ್ಗ / UAS ಬೆಂಗಳೂರು ಪ್ಯಾಕೇಜ್ ಆಫ್ ಪ್ರಾಕ್ಟೀಸಸ್ · ಭಾರೀ ಮಣ್ಣು ಸುಧಾರಣೆಗೆ ಮುನ್ನ RSK ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ (SHC) ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ.'
+            : 'Source: UAHS Shivamogga / UAS Bengaluru Package of Practices · Get a Soil Health Card (SHC) test before heavy corrective applications.'}
+        </p>
       </div>
       <div class="flex flex-col sm:flex-row gap-2 shrink-0">
         <a href={`/calculators/fertilizer?lang=${locale}`} class="btn-fluid bg-[#B5471E] text-white text-sm">
           {locale === 'kn' ? 'ಗೊಬ್ಬರ ಲೆಕ್ಕ ಹಾಕಿ' : 'Fertilizer Calculator'}
         </a>
-        <a href={`/calculators/seed?lang=${locale}`} class="btn-fluid border-2 border-[#1F5137] text-[#1F5137] bg-white text-sm">
-          {locale === 'kn' ? 'ಬೀಜದ ಲೆಕ್ಕ' : 'Seed Calculator'}
+        <a href={`/calculators/pesticide?lang=${locale}`} class="btn-fluid border-2 border-[#1F5137] text-[#1F5137] bg-white text-sm">
+          {locale === 'kn' ? 'ಕೀಟನಾಶಕ ಲೆಕ್ಕ' : 'Pesticide Calculator'}
         </a>
       </div>
     </div>

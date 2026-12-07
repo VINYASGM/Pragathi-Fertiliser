@@ -1,31 +1,40 @@
 ---
 type: community
-cohesion: 0.26
-members: 16
+cohesion: 0.08
+members: 25
 ---
 
 # Community 9
 
-**Cohesion:** 0.26 - loosely connected
-**Members:** 16 nodes
+**Cohesion:** 0.08 - loosely connected
+**Members:** 25 nodes
 
 ## Members
-- [[CACHE_DIR]] - code - .antigravity/scripts/lint-enforcer.js
-- [[CACHE_FILE]] - code - .antigravity/scripts/lint-enforcer.js
-- [[ensureCacheDir()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[fs_1]] - code - .antigravity/scripts/lint-enforcer.js
-- [[handlePostTool()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[handlePreTool()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[handleStop()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[lint-enforcer.js]] - code - .antigravity/scripts/lint-enforcer.js
-- [[loadCache()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[main()_2]] - code - .antigravity/scripts/lint-enforcer.js
-- [[path_2]] - code - .antigravity/scripts/lint-enforcer.js
-- [[runProjectLinter()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[saveCache()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[validateFileSyntax()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[validateTrackedFiles()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[{ execSync, execFileSync }_1]] - code - .antigravity/scripts/lint-enforcer.js
+- [[$schema_1]] - code - .antigravity/settings.json
+- [[.antigravitysettings.json]] - code - .antigravity/settings.json
+- [[autoRemediation_1]] - code - .antigravity/settings.json
+- [[automatedReviewEngine_1]] - code - .antigravity/settings.json
+- [[automatedReviewer_1]] - code - .antigravity/settings.json
+- [[baseBranch_1]] - code - .antigravity/settings.json
+- [[configPath_1]] - code - .antigravity/settings.json
+- [[disallowHallucinatedDependencies_1]] - code - .antigravity/settings.json
+- [[enabled_1]] - code - .antigravity/settings.json
+- [[enforceSurgicalEdits_1]] - code - .antigravity/settings.json
+- [[enforceTdd_1]] - code - .antigravity/settings.json
+- [[goalPolicy_1]] - code - .antigravity/settings.json
+- [[instructions_3]] - code - .antigravity/settings.json
+- [[instructions_2]] - code - .antigravity/settings.json
+- [[knowledgeSources_1]] - code - .antigravity/settings.json
+- [[name_1]] - code - .antigravity/settings.json
+- [[openPrOnExhaustion_1]] - code - .antigravity/settings.json
+- [[parserScript_1]] - code - .antigravity/settings.json
+- [[planningPolicy_1]] - code - .antigravity/settings.json
+- [[primaryContextSource_1]] - code - .antigravity/settings.json
+- [[requireGraphTopologyQuery_1]] - code - .antigravity/settings.json
+- [[reviewGate_1]] - code - .antigravity/settings.json
+- [[secondaryContextSource_1]] - code - .antigravity/settings.json
+- [[taskPrefix_1]] - code - .antigravity/settings.json
+- [[version_1]] - code - .antigravity/settings.json
 
 ## Live Query (requires Dataview plugin)
 

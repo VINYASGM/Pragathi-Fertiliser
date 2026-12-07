@@ -15,9 +15,6 @@ import type {
   PesticideCalcInput,
   PesticideCalcOutput,
   ProductRecord,
-  ShcCalcInput,
-  ShcCalcOutput,
-  ShcRating,
   ToxicityCategory,
 } from '../../contracts';
 import {
@@ -214,7 +211,7 @@ export function buildCalculatorCompatibilityOptions(
   products: readonly ProductRecord[]
 ): CalculatorCompatibilityOption[] {
   return filterCompliantProducts(products)
-    .filter((p) => p.subcategory !== 'seeds' && p.subcategory !== 'accessories')
+    .filter((p) => p.subcategory !== 'accessories')
     .map((p) => ({
       id: p.id,
       name: p.name,
@@ -372,10 +369,6 @@ export function calculateFertilizerWithCrops(
     };
   }
 
-  const shcStep = input.shcStandard === 'NATIONAL_30' ? 0.3 : 0.25;
-  const ratingMult = (r?: ShcRating): number =>
-    r === 'LOW' ? 1 + shcStep : r === 'HIGH' ? 1 - shcStep : 1;
-
   let fullN = 0;
   let fullP = 0;
   let fullK = 0;
@@ -400,10 +393,6 @@ export function calculateFertilizerWithCrops(
     fullP = baseRdf.p2o5 * input.areaAcres * rainfedFactor;
     fullK = baseRdf.k2o * input.areaAcres * rainfedFactor;
   }
-
-  fullN *= ratingMult(input.shcRatings?.n);
-  fullP *= ratingMult(input.shcRatings?.p);
-  fullK *= ratingMult(input.shcRatings?.k);
 
   const share = getStageShares(input.stageId);
   const targetNkg = ROUND2(fullN * share.n);
@@ -700,164 +689,5 @@ export function calculatePesticideWithOptions(
     phiDays,
     mixingOrder: STANDARD_MIXING_ORDER,
     safetyAlerts,
-  };
-}
-
-function rateN(nKgHa: number): ShcRating {
-  if (nKgHa < 280) return 'LOW';
-  if (nKgHa <= 560) return 'MEDIUM';
-  return 'HIGH';
-}
-
-function rateP2O5(p2o5KgHa: number): ShcRating {
-  if (p2o5KgHa < 22.9) return 'LOW';
-  if (p2o5KgHa <= 57.25) return 'MEDIUM';
-  return 'HIGH';
-}
-
-function rateK2O(k2oKgHa: number): ShcRating {
-  if (k2oKgHa < 144) return 'LOW';
-  if (k2oKgHa <= 336) return 'MEDIUM';
-  return 'HIGH';
-}
-
-function buildShcAmendmentsAndAlerts(
-  input: ShcCalcInput
-): {
-  amendmentRecommendations: ShcCalcOutput['amendmentRecommendations'][number][];
-  alerts: LocalizedText[];
-} {
-  const alerts: LocalizedText[] = [];
-  const amendmentRecommendations: ShcCalcOutput['amendmentRecommendations'][number][] = [];
-
-  if (input.ph < 5.5) {
-    amendmentRecommendations.push({
-      title: { en: 'Agricultural Lime / Dolomite Required', kn: 'ಕೃಷಿ ಸುಣ್ಣ / ಡೋಲೋಮೈಟ್ ಅಗತ್ಯವಿದೆ' },
-      reason: {
-        en: `Acidic soil (pH ${input.ph}) locks Phosphorus & Calcium. Apply 200–400 kg/ac lime 3 weeks before fertilizing.`,
-        kn: `ಆಮ್ಲೀಯ ಮಣ್ಣು (pH ${input.ph}) ರಂಜಕ ಹೀರುವಿಕೆಯನ್ನು ತಡೆಯುತ್ತದೆ. ಗೊಬ್ಬರಕ್ಕೂ 3 ವಾರ ಮುನ್ನ ಸುಣ್ಣ ಹಾಕಿ.`,
-      },
-      suggestedSubcategory: 'soil_conditioners',
-    });
-  }
-  if (input.ph > 8.5) {
-    amendmentRecommendations.push({
-      title: { en: 'Agricultural Gypsum + Chelated Zn/Fe EDTA', kn: 'ಕೃಷಿ ಜಿಪ್ಸಂ + ಕಿಲೇಟೆಡ್ Zn/Fe EDTA' },
-      reason: {
-        en: `Sodic/alkaline soil (pH ${input.ph}) locks Zinc & Iron. Apply Gypsum with leaching and switch foliar sprays to EDTA chelates.`,
-        kn: `ಕ್ಷಾರ ಮಣ್ಣು (pH ${input.ph}) ಜಿಂಕ್ ಮತ್ತು ಕಬ್ಬಿಣವನ್ನು ತಡೆಯುತ್ತದೆ. ಜಿಪ್ಸಂ ಮತ್ತು ಕಿಲೇಟೆಡ್ EDTA ಸಿಂಪಡಣೆ ಬಳಸಿ.`,
-      },
-      suggestedSubcategory: 'micronutrients',
-    });
-  }
-  if (input.ecDsM > 4.0) {
-    alerts.push({
-      en: `High Salinity Alert (EC ${input.ecDsM} dS/m > 4.0): Prioritize field drainage and freshwater leaching before basal fertilizers.`,
-      kn: `ಹೆಚ್ಚಿನ ಲವಣಾಂಶ ಎಚ್ಚರಿಕೆ (EC ${input.ecDsM} dS/m > 4.0): ಗೊಬ್ಬರ ಹಾಕುವ ಮೊದಲು ಬಸಿಕಾಲುವೆ ಮೂಲಕ ನೀರು ಬಸಿದು ತೊಳೆಯಿರಿ.`,
-    });
-  }
-  if (input.znPpm !== undefined && input.znPpm < 0.6) {
-    amendmentRecommendations.push({
-      title: { en: 'Zinc Correction Required (Zn < 0.6 ppm)', kn: 'ಜಿಂಕ್ ಪೋಷಕಾಂಶದ ಕೊರತೆ (Zn < 0.6 ppm)' },
-      reason: {
-        en: 'Apply Zinc Sulphate 10 kg/ac (separate from DAP) or Zn-EDTA foliar spray if pH > 7.5.',
-        kn: 'ಡಿಎಪಿಯಿಂದ ಪ್ರತ್ಯೇಕವಾಗಿ ಎಕರೆಗೆ 10 ಕೆ.ಜಿ ಜಿಂಕ್ ಸಲ್ಫೇಟ್ ಅಥವಾ pH > 7.5 ಇದ್ದರೆ Zn-EDTA ಸಿಂಪಡಿಸಿ.',
-      },
-      suggestedSubcategory: 'micronutrients',
-    });
-  }
-  if (input.sPpm !== undefined && input.sPpm < 10) {
-    amendmentRecommendations.push({
-      title: { en: 'Sulphur Deficiency Correction (S < 10 ppm)', kn: 'ಗಂಧಕದ ಕೊರತೆ ಸರಿಪಡಿಸಿ (S < 10 ppm)' },
-      reason: {
-        en: 'Prefer SSP (11% S) or Complex 20:20:0:13 or Ammonium Sulphate (23% S) instead of DAP.',
-        kn: 'ಡಿಎಪಿ ಬದಲು ಎಸ್.ಎಸ್.ಪಿ (11% S) ಅಥವಾ 20:20:0:13 ಅಥವಾ ಅಮೋನಿಯಂ ಸಲ್ಫೇಟ್ ಬಳಸಿ.',
-      },
-      suggestedSubcategory: 'phosphatic',
-    });
-  }
-  if (input.bPpm !== undefined && input.bPpm < 0.5) {
-    amendmentRecommendations.push({
-      title: { en: 'Boron Correction Required (B < 0.5 ppm)', kn: 'ಬೋರಾನ್ ಕೊರತೆ ಸರಿಪಡಿಸಿ (B < 0.5 ppm)' },
-      reason: {
-        en: 'Apply Boron 20% at 2–4 kg/ac soil or 1 g/L foliar spray (never mix with Calcium Nitrate).',
-        kn: 'ಮಣ್ಣಿಗೆ 2–4 ಕೆ.ಜಿ/ಎಕರೆ ಬೋರಾನ್ 20% ಅಥವಾ 1 ಗ್ರಾಂ/ಲೀ ಸಿಂಪಡಿಸಿ.',
-      },
-      suggestedSubcategory: 'micronutrients',
-    });
-  }
-
-  return { amendmentRecommendations, alerts };
-}
-
-/**
- * Pure zero-data Soil Health Card (SHC) calculator accepting full `CropProfile[]` or slim `CalculatorCropOption[]`.
- */
-export function calculateShcWithCrops(
-  input: ShcCalcInput,
-  crops: readonly (CropProfile | CalculatorCropOption)[]
-): ShcCalcOutput | CalcError {
-  if (input.areaAcres <= 0 || input.ph < 2 || input.ph > 11 || input.ecDsM < 0) {
-    return {
-      ok: false,
-      code: 'INVALID_SHC_INPUT',
-      message: {
-        en: 'Enter valid positive area, soil pH (2–11), and EC (dS/m >= 0).',
-        kn: 'ಸರಿಯಾದ ವಿಸ್ತೀರ್ಣ, ಮಣ್ಣಿನ pH (2–11) ಮತ್ತು EC ನಮೂದಿಸಿ.',
-      },
-    };
-  }
-
-  const crop = crops.find((c) => c.id === input.cropId) ?? crops[0];
-  if (!crop) {
-    return {
-      ok: false,
-      code: 'UNKNOWN_CROP',
-      message: { en: 'No crop data available for SHC calculation.', kn: 'ಬೆಳೆ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ.' },
-    };
-  }
-
-  let nRating: ShcRating = input.nRating ?? 'MEDIUM';
-  let pRating: ShcRating = input.pRating ?? 'MEDIUM';
-  let kRating: ShcRating = input.kRating ?? 'MEDIUM';
-  let p2o5KgHaConverted: number | undefined;
-  let k2oKgHaConverted: number | undefined;
-
-  if (input.mode === 'LAB_NUMERIC') {
-    if (input.nKgHa !== undefined) nRating = rateN(input.nKgHa);
-    if (input.pValueKgHa !== undefined) {
-      p2o5KgHaConverted = ROUND2(input.pUnit === 'P' ? input.pValueKgHa * 2.29 : input.pValueKgHa);
-      pRating = rateP2O5(p2o5KgHaConverted);
-    }
-    if (input.kValueKgHa !== undefined) {
-      k2oKgHaConverted = ROUND2(input.kUnit === 'K' ? input.kValueKgHa * 1.2 : input.kValueKgHa);
-      kRating = rateK2O(k2oKgHaConverted);
-    }
-  }
-
-  const step = input.standard === 'NATIONAL_30' ? 0.3 : 0.25;
-  const mult = (r: ShcRating): number => (r === 'LOW' ? 1 + step : r === 'HIGH' ? 1 - step : 1);
-  const rdf = getCropRdf(crop, false);
-
-  const adjN = ROUND2(rdf.n * mult(nRating));
-  const adjP = ROUND2(rdf.p2o5 * mult(pRating));
-  const adjK = ROUND2(rdf.k2o * mult(kRating));
-  const { amendmentRecommendations, alerts } = buildShcAmendmentsAndAlerts(input);
-
-  return {
-    ok: true,
-    nRating,
-    pRating,
-    kRating,
-    p2o5KgHaConverted,
-    k2oKgHaConverted,
-    adjustedPerAcre: { n: adjN, p2o5: adjP, k2o: adjK },
-    totalForArea: {
-      n: ROUND2(adjN * input.areaAcres),
-      p2o5: ROUND2(adjP * input.areaAcres),
-      k2o: ROUND2(adjK * input.areaAcres),
-    },
-    amendmentRecommendations,
-    alerts,
   };
 }

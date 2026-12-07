@@ -2,7 +2,7 @@
 source_file: "src/data/storeProfile.ts"
 type: "code"
 community: "Community 2"
-location: "L89"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # buildWhatsappUrl()
 
 ## Connections
-- [[BaseLayout.astro]] - `imports` [EXTRACTED]
 - [[CalculatorResultsIsland()]] - `calls` [EXTRACTED]
 - [[CalculatorResultsIsland.tsx]] - `imports` [EXTRACTED]
 - [[CalculatorSuiteIsland()]] - `calls` [EXTRACTED]

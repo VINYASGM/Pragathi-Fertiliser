@@ -1,12 +1,12 @@
 ---
 source_file: "src/server/stockRepository.ts"
 type: "code"
-community: "Community 5"
-location: "L72"
+community: "Community 6"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_6
 ---
 
 # rowToRecord()
@@ -15,6 +15,6 @@ tags:
 - [[getAllEffectiveStock()]] - `calls` [EXTRACTED]
 - [[getProductEffectiveStock()]] - `calls` [EXTRACTED]
 - [[stockRepository.ts]] - `contains` [EXTRACTED]
-- [[updatePackStock()]] - `calls` [EXTRACTED]
+- [[upsertSkuAndAudit()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -68,13 +68,8 @@ describe('Tier 4 — Realistic Mandya Farmer & Store-Staff End-to-End Journeys (
     assert.ok(stock.html.includes('dir_action=navigate'));
   });
 
-  it('Journey 2 (Archetype 2): Medium/Large Arecanut & Sugarcane Grower (SHC Acidic Soil -> Lime -> Per-Palm -> Cost Comparison)', async () => {
-    // 1. Opens SHC calculator
-    const shc = await server.fetchHtml('/calculators/shc?lang=en');
-    assert.equal(shc.status, 200);
-    assert.ok(stripHtmlTags(shc.html).includes('Soil Health Card'));
-
-    // 2. Visits Soil Conditioners to check Agricultural Lime / Dolomite stock
+  it('Journey 2 (Archetype 2): Medium/Large Arecanut & Sugarcane Grower (Lime -> Per-Palm -> Cost Comparison)', async () => {
+    // 1. Visits Soil Conditioners to check Agricultural Lime / Dolomite stock
     const conditioners = await server.fetchHtml('/products/soil_conditioners?lang=en');
     assert.equal(conditioners.status, 200);
     assert.ok(stripHtmlTags(extractMainHtml(conditioners.html)).includes('Lime'));
@@ -233,9 +228,9 @@ describe('Tier 4 — Realistic Mandya Farmer & Store-Staff End-to-End Journeys (
     assert.ok(aboutText.includes('DAESI'));
     assert.ok(aboutText.includes(STORE_CONSTANTS.gstin));
 
-    // 3. Verifies Spray, Seed & Results calculators are precached by /sw.js and carry offline banner
+    // 3. Verifies Spray & Results calculators are precached by /sw.js and carry offline banner
     const swUrls = extractSwPrecacheUrls(await (await server.fetchRaw('/sw.js')).text());
-    for (const r of ['/calculators/spray', '/calculators/seed', '/calculators/results']) {
+    for (const r of ['/calculators/spray', '/calculators/results']) {
       assert.ok(swUrls.includes(r), `Missing ${r} from /sw.js PRECACHE_URLS`);
       const res = await server.fetchHtml(`${r}?lang=en`);
       assert.equal(res.status, 200);
@@ -325,7 +320,7 @@ describe('Tier 4 — Realistic Mandya Farmer & Store-Staff End-to-End Journeys (
           name: 'Mahesh',
           phone: '9845998877',
           village: 'Mandya',
-          message: 'Confirm 10 bags 20:20:0:13 and Ragi GPU-28 seed lot',
+          message: 'Confirm 10 bags 20:20:0:13 and Urea stock',
         }),
       });
       assert.equal(post.status, 201);

@@ -25,8 +25,8 @@ export const DIVISIONS: readonly {
     id: 'other_products',
     name: { en: 'Other Products', kn: 'ಇತರ ಕೃಷಿ ಸಾಮಗ್ರಿಗಳು' },
     description: {
-      en: 'Certified & TL seeds, growth regulators, soil conditioners, sprayers, traps & PPE kits.',
-      kn: 'ಪ್ರಮಾಣೀಕೃತ ಬಿತ್ತನೆ ಬೀಜಗಳು, ಬೆಳವಣಿಗೆ ನಿಯಂತ್ರಕಗಳು, ಮಣ್ಣು ಸುಧಾರಕ, ಸ್ಪ್ರೇಯರ್ ಮತ್ತು ಸುರಕ್ಷತಾ ಕಿಟ್‌ಗಳು.',
+      en: 'Plant growth regulators, soil conditioners, sprayers, IPM traps & PPE kits.',
+      kn: 'ಸಸ್ಯ ಬೆಳವಣಿಗೆ ನಿಯಂತ್ರಕಗಳು, ಮಣ್ಣು ಸುಧಾರಕಗಳು, ಸ್ಪ್ರೇಯರ್, ಬಲೆ ಮತ್ತು ಸುರಕ್ಷತಾ ಕಿಟ್‌ಗಳು.',
     },
   },
 ];
@@ -50,8 +50,7 @@ export const SUBCATEGORIES: readonly SubcategoryMeta[] = [
   { id: 'acaricides', division: 'crop_protection', name: { en: 'Acaricides / Miticides', kn: 'ನುಸಿ ನಾಶಕಗಳು' }, shortDesc: { en: 'Chilli murda mites, red spider & wettable sulphur', kn: 'ಮೆಣಸಿನಕಾಯಿ ಮುರುಟು ಮತ್ತು ಕೆಂಪು ನುಸಿ ನಾಶಕ' }, iconId: 'acaricide' },
   { id: 'biopesticides', division: 'crop_protection', name: { en: 'Biopesticides', kn: 'ಜೈವಿಕ ಕೀಟ / ರೋಗ ನಾಶಕಗಳು' }, shortDesc: { en: 'Azadirachtin, Trichoderma, Pseudomonas, Beauveria', kn: 'ಬೇವಿನ ಎಣ್ಣೆ, ಟ್ರೈಕೋಡರ್ಮಾ, ಸುಡೋಮೊನಾಸ್' }, iconId: 'bio' },
 
-  // 3. Other Products (4)
-  { id: 'seeds', division: 'other_products', name: { en: 'Seeds', kn: 'ಬಿತ್ತನೆ ಬೀಜಗಳು' }, shortDesc: { en: 'Ragi GPU-28, Paddy, Maize, Arka Vegetables, Bt Cotton', kn: 'ರಾಗಿ, ಭತ್ತ, ಮೆಕ್ಕೆಜೋಳ, ಅರ್ಕಾ ತರಕಾರಿ ಬೀಜಗಳು' }, iconId: 'seed' },
+  // 3. Other Products (3)
   { id: 'pgr', division: 'other_products', name: { en: 'Plant Growth Regulators', kn: 'ಸಸ್ಯ ಬೆಳವಣಿಗೆ ನಿಯಂತ್ರಕಗಳು' }, shortDesc: { en: 'NAA flower-drop control, Seaweed & Humic', kn: 'ಹೂವು ಉದುರುವಿಕೆ ತಡೆ, ಕಡಲಕಳೆ ಸಾರ' }, iconId: 'pgr' },
   { id: 'soil_conditioners', division: 'other_products', name: { en: 'Soil Conditioners', kn: 'ಮಣ್ಣು ಸುಧಾರಕಗಳು' }, shortDesc: { en: 'Ag Lime, Dolomite, Gypsum, Bentonite Sulphur', kn: 'ಕೃಷಿ ಸುಣ್ಣ, ಜಿಪ್ಸಂ, ಗಂಧಕ' }, iconId: 'soil' },
   { id: 'accessories', division: 'other_products', name: { en: 'Agricultural Accessories', kn: 'ಕೃಷಿ ಪರಿಕರಗಳು' }, shortDesc: { en: '16L Sprayers, Sticky Traps, Mulch Film, PPE Kits', kn: '16 ಲೀ ಸ್ಪ್ರೇಯರ್, ಅಂಟು ಬಲೆ, ಸುರಕ್ಷತಾ ಕಿಟ್' }, iconId: 'hardware' },
