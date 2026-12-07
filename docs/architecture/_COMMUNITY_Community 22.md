@@ -1,22 +1,21 @@
 ---
 type: community
-cohesion: 0.29
-members: 7
+cohesion: 0.47
+members: 6
 ---
 
 # Community 22
 
-**Cohesion:** 0.29 - loosely connected
-**Members:** 7 nodes
+**Cohesion:** 0.47 - moderately connected
+**Members:** 6 nodes
 
 ## Members
-- [[....componentsislandsCalculatorSuiteIsland]] - code - src/components/islands/CalculatorSuiteIsland
-- [[..serverstockRepository]] - code - src/server/stockRepository
-- [[unnamed]] - code - src/pages/calculators/[tool].astro
-- [[tool.astro]] - code - src/pages/calculators/[tool].astro
-- [[compliantProducts_3]] - code - src/pages/calculators/[tool].astro
-- [[locale_6]] - code - src/pages/calculators/[tool].astro
-- [[stockMap_3]] - code - src/pages/calculators/[tool].astro
+- [[LandAreaInput]] - code - src/contracts/calculator.ts
+- [[LandConversionResult]] - code - src/contracts/calculator.ts
+- [[ROUND2()]] - code - src/core/calculators/area.ts
+- [[ROUND4()]] - code - src/core/calculators/area.ts
+- [[area.ts]] - code - src/core/calculators/area.ts
+- [[convertLandArea()]] - code - src/core/calculators/area.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[tool.astro]] - degree 21, connects to 7 communities
-- [[..serverstockRepository]] - degree 7, connects to 3 communities
+- [[area.ts]] - degree 7, connects to 2 communities
+- [[LandConversionResult]] - degree 3, connects to 2 communities
+- [[LandAreaInput]] - degree 2, connects to 1 community

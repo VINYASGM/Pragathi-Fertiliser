@@ -10,7 +10,7 @@ import { buildWhatsappUrl } from '../../data/storeProfile';
 import { getEffectiveStockMap } from '../../server/stockRepository';
 import type { ProblemCategory } from '../../contracts';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 const cropFilter = Astro.url.searchParams.get('crop') ?? 'ALL';
 const catFilter = (Astro.url.searchParams.get('cat') ?? 'ALL') as 'ALL' | ProblemCategory;
 const selectedProblemId = Astro.url.searchParams.get('problem') ?? '';

@@ -6,7 +6,7 @@ import { getLocaleFromCookieOrUrl, t } from '../core/i18n';
 import { SUBCATEGORIES } from '../data/taxonomy';
 import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../data/storeProfile';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 ---
 <BaseLayout
   title={locale === 'kn' ? 'ಅಂಗಡಿ ವಿಳಾಸ ಮತ್ತು ಸಂಪರ್ಕ' : 'Store Locator & Contact'}

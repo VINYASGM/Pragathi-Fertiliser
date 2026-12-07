@@ -1,25 +1,21 @@
 ---
 type: community
-cohesion: 0.20
-members: 10
+cohesion: 0.40
+members: 6
 ---
 
 # Community 21
 
-**Cohesion:** 0.20 - loosely connected
-**Members:** 10 nodes
+**Cohesion:** 0.40 - moderately connected
+**Members:** 6 nodes
 
 ## Members
-- [[__dirname]] - code - tests/e2e/run-e2e.mjs
-- [[__filename]] - code - tests/e2e/run-e2e.mjs
-- [[forwardedArgs]] - code - tests/e2e/run-e2e.mjs
-- [[hasSkipBuildFlag]] - code - tests/e2e/run-e2e.mjs
-- [[rawArgs]] - code - tests/e2e/run-e2e.mjs
-- [[repoRoot]] - code - tests/e2e/run-e2e.mjs
-- [[run-e2e.mjs]] - code - tests/e2e/run-e2e.mjs
-- [[serverEntryPath]] - code - tests/e2e/run-e2e.mjs
-- [[testResult]] - code - tests/e2e/run-e2e.mjs
-- [[tierFiles]] - code - tests/e2e/run-e2e.mjs
+- [[CalcError]] - code - src/contracts/calculator.ts
+- [[ROUND2()_1]] - code - src/core/calculators/spray.ts
+- [[SprayCalcInput]] - code - src/contracts/calculator.ts
+- [[SprayCalcOutput]] - code - src/contracts/calculator.ts
+- [[calculateSpraySolution()]] - code - src/core/calculators/spray.ts
+- [[spray.ts]] - code - src/core/calculators/spray.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +23,15 @@ members: 10
 TABLE source_file, type FROM #community/Community_21
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+
+## Top bridge nodes
+- [[CalcError]] - degree 4, connects to 3 communities
+- [[SprayCalcOutput]] - degree 3, connects to 2 communities
+- [[spray.ts]] - degree 6, connects to 1 community
+- [[SprayCalcInput]] - degree 2, connects to 1 community

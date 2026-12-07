@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/islands/SearchBarIsland.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # SearchBarIsland.tsx
 
 ## Connections
 - [[CropProfile]] - `imports` [EXTRACTED]
-- [[Locale_4]] - `imports` [EXTRACTED]
+- [[Locale]] - `imports` [EXTRACTED]
 - [[ProblemCard]] - `imports` [EXTRACTED]
 - [[ProductRecord]] - `imports` [EXTRACTED]
 - [[Props_1]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[searchCatalog()]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

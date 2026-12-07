@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import CalculatorResultsIsland from '../../components/islands/CalculatorResultsIsland';
 import { getLocaleFromCookieOrUrl } from '../../core/i18n';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 ---
 <BaseLayout
   title={locale === 'kn' ? 'ಕೃಷಿ ಸಾಮಗ್ರಿ ಯೋಜನೆ ಪಟ್ಟಿ' : 'Farm Input Plan Sheet'}

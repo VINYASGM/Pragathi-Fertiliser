@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/product.ts"
 type: "code"
-community: "Community 0"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_17
 ---
 
 # product.ts
@@ -17,7 +17,7 @@ tags:
 - [[FormulationCode]] - `contains` [EXTRACTED]
 - [[FormulationGuide]] - `contains` [EXTRACTED]
 - [[LabelDosageRow]] - `contains` [EXTRACTED]
-- [[Locale_4]] - `contains` [EXTRACTED]
+- [[Locale]] - `contains` [EXTRACTED]
 - [[LocalizedText]] - `contains` [EXTRACTED]
 - [[PackVariant]] - `contains` [EXTRACTED]
 - [[PpeItem]] - `contains` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[contractsindex.ts]] - `re_exports` [EXTRACTED]
 - [[store.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_17

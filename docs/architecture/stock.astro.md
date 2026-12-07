@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/admin/stock.astro"
 type: "code"
-community: "Community 11"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_0
 ---
 
 # stock.astro
@@ -16,17 +16,10 @@ tags:
 - [[..corecompliance]] - `imports_from` [EXTRACTED]
 - [[..corei18n]] - `imports_from` [EXTRACTED]
 - [[..dataproducts]] - `imports_from` [EXTRACTED]
+- [[..layoutsBaseLayout.astro]] - `imports_from` [EXTRACTED]
 - [[..serverstockRepository]] - `imports_from` [EXTRACTED]
-- [[AdminStockIsland.tsx]] - `imports_from` [EXTRACTED]
-- [[BaseLayout.astro]] - `imports_from` [EXTRACTED]
-- [[PRODUCTS]] - `imports` [EXTRACTED]
-- [[compliance.ts]] - `imports_from` [EXTRACTED]
-- [[compliantProducts_2]] - `contains` [EXTRACTED]
-- [[filterCompliantProducts()]] - `imports` [EXTRACTED]
-- [[getEffectiveStockMap()]] - `imports` [EXTRACTED]
-- [[locale_5]] - `contains` [EXTRACTED]
-- [[products.ts]] - `imports_from` [EXTRACTED]
-- [[stockMap_2]] - `contains` [EXTRACTED]
-- [[stockRepository.ts]] - `imports_from` [EXTRACTED]
+- [[compliantProducts]] - `contains` [EXTRACTED]
+- [[locale_1]] - `contains` [EXTRACTED]
+- [[stockMap]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_0

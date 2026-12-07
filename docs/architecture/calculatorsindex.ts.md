@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/index.ts"
 type: "code"
-community: "Community 3"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_4
 ---
 
 # calculators/index.ts
@@ -22,4 +22,4 @@ tags:
 - [[fertilizer.ts]] - `re_exports` [EXTRACTED]
 - [[pure.ts]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/compatibilityPure.ts"
 type: "code"
-community: "Community 18"
+community: "Community 15"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_15
 ---
 
 # SULPHATE_TOKENS
@@ -15,4 +15,4 @@ tags:
 - [[classifyFertilizerOrConditioner()]] - `references` [EXTRACTED]
 - [[compatibilityPure.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,17 +1,17 @@
 ---
-source_file: "src/pages/calculators/[tool].astro"
+source_file: "src/pages/soil-finder.astro"
 type: "code"
-community: "Community 22"
-location: "L10"
+community: "Community 0"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_0
 ---
 
 # locale
 
 ## Connections
-- [[tool.astro]] - `contains` [EXTRACTED]
+- [[soil-finder.astro]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_0

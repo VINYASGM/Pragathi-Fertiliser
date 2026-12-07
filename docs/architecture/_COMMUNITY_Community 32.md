@@ -10,7 +10,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[extractAnchorLinks]] - code - tests/e2e/harness.ts
+- [[..stylesglobal.css]] - code - src/styles/global.css
 
 ## Live Query (requires Dataview plugin)
 

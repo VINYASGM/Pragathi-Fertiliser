@@ -1,18 +1,17 @@
 ---
 source_file: "src/data/storeProfile.ts"
 type: "code"
-community: "Community 7"
+community: "Community 1"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_1
 ---
 
 # buildWhatsappUrl()
 
 ## Connections
-- [[BaseLayout.astro]] - `imports` [EXTRACTED]
 - [[CalculatorResultsIsland()]] - `calls` [EXTRACTED]
 - [[CalculatorResultsIsland.tsx]] - `imports` [EXTRACTED]
 - [[CalculatorSuiteIsland()]] - `calls` [EXTRACTED]
@@ -27,11 +26,6 @@ tags:
 - [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
 - [[StockCheckerIsland()]] - `calls` [EXTRACTED]
 - [[StockCheckerIsland.tsx]] - `imports` [EXTRACTED]
-- [[slug.astro]] - `imports` [EXTRACTED]
-- [[pagesindex.astro]] - `imports` [EXTRACTED]
-- [[problemsindex.astro]] - `imports` [EXTRACTED]
-- [[productsindex.astro]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `contains` [EXTRACTED]
-- [[visit-contact.astro]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_1

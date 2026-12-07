@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/lint-enforcer.js"
 type: "code"
-community: "Community 16"
+community: "Community 14"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_14
 ---
 
 # handlePostTool()
@@ -18,4 +18,4 @@ tags:
 - [[saveCache()]] - `calls` [EXTRACTED]
 - [[validateFileSyntax()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/pure.ts"
 type: "code"
-community: "Community 3"
+community: "Community 4"
 location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_4
 ---
 
 # calculatePesticideWithOptions()
@@ -23,4 +23,4 @@ tags:
 - [[pure.ts]] - `contains` [EXTRACTED]
 - [[toPackCandidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_4

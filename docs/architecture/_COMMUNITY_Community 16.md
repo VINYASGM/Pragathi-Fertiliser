@@ -1,31 +1,28 @@
 ---
 type: community
-cohesion: 0.26
-members: 16
+cohesion: 0.18
+members: 13
 ---
 
 # Community 16
 
-**Cohesion:** 0.26 - loosely connected
-**Members:** 16 nodes
+**Cohesion:** 0.18 - loosely connected
+**Members:** 13 nodes
 
 ## Members
-- [[CACHE_DIR]] - code - .antigravity/scripts/lint-enforcer.js
-- [[CACHE_FILE]] - code - .antigravity/scripts/lint-enforcer.js
-- [[ensureCacheDir()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[fs_1]] - code - .antigravity/scripts/lint-enforcer.js
-- [[handlePostTool()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[handlePreTool()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[handleStop()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[lint-enforcer.js]] - code - .antigravity/scripts/lint-enforcer.js
-- [[loadCache()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[main()_2]] - code - .antigravity/scripts/lint-enforcer.js
-- [[path_2]] - code - .antigravity/scripts/lint-enforcer.js
-- [[runProjectLinter()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[saveCache()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[validateFileSyntax()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[validateTrackedFiles()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[{ execSync, execFileSync }_1]] - code - .antigravity/scripts/lint-enforcer.js
+- [[AgroClimaticZone]] - code - src/contracts/agronomy.ts
+- [[CalculatorCropOption]] - code - src/contracts/calculator.ts
+- [[CostCalcOutput]] - code - src/contracts/calculator.ts
+- [[CostCarrierComparisonRow]] - code - src/contracts/calculator.ts
+- [[CropGroupId]] - code - src/contracts/agronomy.ts
+- [[CropStageGuide]] - code - src/contracts/agronomy.ts
+- [[FertilizerCalcOutput]] - code - src/contracts/calculator.ts
+- [[FertilizerLineResult]] - code - src/contracts/calculator.ts
+- [[KarnatakaZoneNumber]] - code - src/contracts/agronomy.ts
+- [[LocalizedText]] - code - src/contracts/product.ts
+- [[ProblemCategory]] - code - src/contracts/agronomy.ts
+- [[SeasonId]] - code - src/contracts/agronomy.ts
+- [[agronomy.ts]] - code - src/contracts/agronomy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +30,19 @@ members: 16
 TABLE source_file, type FROM #community/Community_16
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+
+## Top bridge nodes
+- [[LocalizedText]] - degree 23, connects to 7 communities
+- [[agronomy.ts]] - degree 11, connects to 2 communities
+- [[CalculatorCropOption]] - degree 2, connects to 1 community
+- [[CostCalcOutput]] - degree 2, connects to 1 community
+- [[CostCarrierComparisonRow]] - degree 2, connects to 1 community

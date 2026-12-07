@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/spray.ts"
 type: "code"
-community: "Community 0"
+community: "Community 21"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_21
 ---
 
 # calculateSpraySolution()
@@ -15,4 +15,4 @@ tags:
 - [[ROUND2()_1]] - `calls` [EXTRACTED]
 - [[spray.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_21

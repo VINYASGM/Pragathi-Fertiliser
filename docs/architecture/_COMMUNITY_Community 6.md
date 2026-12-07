@@ -1,50 +1,53 @@
 ---
 type: community
-cohesion: 0.09
-members: 35
+cohesion: 0.11
+members: 38
 ---
 
 # Community 6
 
-**Cohesion:** 0.09 - loosely connected
-**Members:** 35 nodes
+**Cohesion:** 0.11 - loosely connected
+**Members:** 38 nodes
 
 ## Members
-- [[ADR-0005]] - concept - tests/test-hooks.js
-- [[ADR-0006]] - concept - tests/test-hooks.js
-- [[ASK_CONFIRMATION_PATTERNS]] - code - .antigravity/scripts/shell-sandbox.js
-- [[BLOCKED_COMMAND_PATTERNS]] - code - .antigravity/scripts/shell-sandbox.js
-- [[SCRIPTS_DIR]] - code - tests/test-hooks.js
-- [[WORKSPACE_DIR]] - code - tests/test-hooks.js
-- [[assert()]] - code - tests/test-hooks.js
-- [[evaluateCommand()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[extractCategory()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[extractSeverity()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fetchGithubPrComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fs_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fs_4]] - code - tests/test-hooks.js
-- [[getNextRemediationIndex()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[isAuthorizedScratchDir()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isPathWithinWorkspace()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isSubPath()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[isWindowsPath()]] - code - .antigravity/scripts/shell-sandbox.js
-- [[main()_4]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[main()_5]] - code - .antigravity/scripts/shell-sandbox.js
-- [[os]] - code - .antigravity/scripts/shell-sandbox.js
-- [[parse-coderabbit-review.js]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseJsonComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseMarkdownComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseReviewComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[path_4]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[path_5]] - code - .antigravity/scripts/shell-sandbox.js
-- [[path_7]] - code - tests/test-hooks.js
-- [[runHook()]] - code - tests/test-hooks.js
-- [[shell-sandbox.js]] - code - .antigravity/scripts/shell-sandbox.js
-- [[test-hooks.js]] - code - tests/test-hooks.js
-- [[testTempDir]] - code - tests/test-hooks.js
-- [[updatePrdWithRemediations()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[{ execFileSync }_1]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[{ spawnSync }_1]] - code - tests/test-hooks.js
+- [[ACTION_CHECKERS]] - code - .antigravity/scripts/branch-guard.js
+- [[GIT_GLOBAL_VALUE_FLAGS]] - code - .antigravity/scripts/branch-guard.js
+- [[PROTECTED_BRANCHES]] - code - .antigravity/scripts/branch-guard.js
+- [[SAFE_ENV_TEMPLATES]] - code - .antigravity/scripts/branch-guard.js
+- [[SENSITIVE_PATH_PATTERNS]] - code - .antigravity/scripts/branch-guard.js
+- [[branch-guard.js]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGhCli()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[checkGitAdd()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitCommit()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitPush()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkGitReset()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushDelete()]] - code - .antigravity/scripts/branch-guard.js
+- [[checkPushRefspec()]] - code - .antigravity/scripts/branch-guard.js
+- [[dispatchPr()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[extractGitInvocation()]] - code - .antigravity/scripts/branch-guard.js
+- [[findSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[findTrackedSensitiveFiles()]] - code - .antigravity/scripts/branch-guard.js
+- [[getCurrentGitBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[getDelimiterLength()]] - code - .antigravity/scripts/branch-guard.js
+- [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[getGitFileList()]] - code - .antigravity/scripts/branch-guard.js
+- [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[hasAnyCommits()]] - code - .antigravity/scripts/branch-guard.js
+- [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[inspectCommand()]] - code - .antigravity/scripts/branch-guard.js
+- [[isForcePushFlag()]] - code - .antigravity/scripts/branch-guard.js
+- [[isProtectedBranch()]] - code - .antigravity/scripts/branch-guard.js
+- [[isSensitiveFile()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()]] - code - .antigravity/scripts/branch-guard.js
+- [[main()_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[path]] - code - .antigravity/scripts/branch-guard.js
+- [[path_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[splitShellCommands()]] - code - .antigravity/scripts/branch-guard.js
+- [[{ execFileSync }]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[{ execSync, execFileSync }]] - code - .antigravity/scripts/branch-guard.js
+- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
 
 ## Live Query (requires Dataview plugin)
 

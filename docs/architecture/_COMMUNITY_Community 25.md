@@ -1,21 +1,19 @@
 ---
 type: community
-cohesion: 0.40
-members: 6
+cohesion: 0.50
+members: 4
 ---
 
 # Community 25
 
-**Cohesion:** 0.40 - moderately connected
-**Members:** 6 nodes
+**Cohesion:** 0.50 - moderately connected
+**Members:** 4 nodes
 
 ## Members
-- [[....datazones]] - code - src/data/zones
-- [[..dataajjampuraAgronomy]] - code - src/data/ajjampuraAgronomy
-- [[KARNATAKA_ZONES]] - code - src/data/zones.ts
-- [[cropsindex.astro]] - code - src/pages/crops/index.astro
-- [[t()_2]] - code - src/pages/crops/index.astro
-- [[zones.ts]] - code - src/data/zones.ts
+- [[UI_LABELS]] - code - src/core/i18n.ts
+- [[getLocaleFromCookieOrUrl()]] - code - src/core/i18n.ts
+- [[i18n.ts]] - code - src/core/i18n.ts
+- [[t()]] - code - src/core/i18n.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[cropsindex.astro]] - degree 18, connects to 6 communities
-- [[..dataajjampuraAgronomy]] - degree 5, connects to 3 communities
+- [[i18n.ts]] - degree 6, connects to 3 communities

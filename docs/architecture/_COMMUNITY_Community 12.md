@@ -1,37 +1,37 @@
 ---
 type: community
-cohesion: 0.09
+cohesion: 0.12
 members: 22
 ---
 
 # Community 12
 
-**Cohesion:** 0.09 - loosely connected
+**Cohesion:** 0.12 - loosely connected
 **Members:** 22 nodes
 
 ## Members
-- [[.astro]] - concept - tsconfig.json
-- [[astrotsconfigsstrict]] - concept - tsconfig.json
-- [[compilerOptions]] - code - tsconfig.json
-- [[dist]] - concept - tsconfig.json
-- [[exclude]] - code - tsconfig.json
-- [[extends]] - code - tsconfig.json
-- [[include]] - code - tsconfig.json
-- [[jsx]] - code - tsconfig.json
-- [[jsxImportSource]] - code - tsconfig.json
-- [[module]] - code - tsconfig.json
-- [[moduleResolution]] - code - tsconfig.json
-- [[noImplicitAny]] - code - tsconfig.json
-- [[node_modules]] - concept - tsconfig.json
-- [[paths]] - code - tsconfig.json
-- [[skipLibCheck]] - code - tsconfig.json
-- [[src.astro]] - concept - tsconfig.json
-- [[src.ts]] - concept - tsconfig.json
-- [[src.tsx]] - concept - tsconfig.json
-- [[strict]] - code - tsconfig.json
-- [[target]] - code - tsconfig.json
-- [[tests.ts]] - concept - tsconfig.json
-- [[tsconfig.json]] - code - tsconfig.json
+- [[AreaUnit]] - code - src/contracts/calculator.ts
+- [[CalculatorCompatibilityOption]] - code - src/contracts/calculator.ts
+- [[CalculatorPackSizeOption]] - code - src/contracts/calculator.ts
+- [[CalculatorPesticideOption]] - code - src/contracts/calculator.ts
+- [[CompatibilityCheckInput]] - code - src/contracts/calculator.ts
+- [[CompatibilityCheckResult]] - code - src/contracts/calculator.ts
+- [[CompatibilityChemClass]] - code - src/contracts/calculator.ts
+- [[CompatibilitySeverity]] - code - src/contracts/calculator.ts
+- [[CostCalcInput]] - code - src/contracts/calculator.ts
+- [[FarmingCondition]] - code - src/contracts/calculator.ts
+- [[FertilizerCalcInput]] - code - src/contracts/calculator.ts
+- [[FormulationCode]] - code - src/contracts/product.ts
+- [[LabelDosageRow]] - code - src/contracts/product.ts
+- [[PCarrierChoice]] - code - src/contracts/calculator.ts
+- [[PackMixRecommendation]] - code - src/contracts/calculator.ts
+- [[PesticideCalcInput]] - code - src/contracts/calculator.ts
+- [[PesticideCalcOutput]] - code - src/contracts/calculator.ts
+- [[PesticideMode]] - code - src/contracts/calculator.ts
+- [[SharedCalculatorResultsState]] - code - src/contracts/calculator.ts
+- [[SubcategoryId]] - code - src/contracts/product.ts
+- [[ToxicityCategory]] - code - src/contracts/product.ts
+- [[calculator.ts]] - code - src/contracts/calculator.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +39,16 @@ members: 22
 TABLE source_file, type FROM #community/Community_12
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+
+## Top bridge nodes
+- [[calculator.ts]] - degree 34, connects to 4 communities
+- [[CalculatorPesticideOption]] - degree 5, connects to 1 community
+- [[FormulationCode]] - degree 5, connects to 1 community
+- [[CalculatorCompatibilityOption]] - degree 4, connects to 1 community
+- [[ToxicityCategory]] - degree 4, connects to 1 community

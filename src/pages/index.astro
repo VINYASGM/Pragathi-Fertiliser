@@ -15,7 +15,7 @@ import { AJJAMPURA_GAP_COLLECTIONS } from '../data/ajjampuraAgronomy';
 import { AUTHORIZED_BRANDS, buildWhatsappUrl, STORE_PROFILE } from '../data/storeProfile';
 import { getEffectiveStockMap } from '../server/stockRepository';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 const compliantProducts = filterCompliantProducts(PRODUCTS);
 const stockMap = getEffectiveStockMap();
 const popularProducts = compliantProducts.filter((p) => p.isPopular).slice(0, 4);

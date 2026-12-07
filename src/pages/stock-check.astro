@@ -6,7 +6,7 @@ import { filterCompliantProducts } from '../core/compliance';
 import { PRODUCTS } from '../data/products';
 import { getEffectiveStockMap } from '../server/stockRepository';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
+const locale = getLocaleFromCookieOrUrl(Astro.url);
 const compliantProducts = filterCompliantProducts(PRODUCTS);
 const stockMap = getEffectiveStockMap();
 ---

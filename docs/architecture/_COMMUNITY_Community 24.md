@@ -1,22 +1,19 @@
 ---
 type: community
-cohesion: 0.38
-members: 7
+cohesion: 0.50
+members: 4
 ---
 
 # Community 24
 
-**Cohesion:** 0.38 - loosely connected
-**Members:** 7 nodes
+**Cohesion:** 0.50 - moderately connected
+**Members:** 4 nodes
 
 ## Members
-- [[fs_3]] - code - scripts/graphify-cli.js
-- [[graphify-cli.js]] - code - scripts/graphify-cli.js
-- [[main()_6]] - code - scripts/graphify-cli.js
-- [[parseArgs()]] - code - scripts/graphify-cli.js
-- [[path_6]] - code - scripts/graphify-cli.js
-- [[runPython()]] - code - scripts/graphify-cli.js
-- [[{ spawnSync }]] - code - scripts/graphify-cli.js
+- [[fs]] - code - .antigravity/scripts/knowledge-injector.js
+- [[knowledge-injector.js]] - code - .antigravity/scripts/knowledge-injector.js
+- [[main()_1]] - code - .antigravity/scripts/knowledge-injector.js
+- [[path_1]] - code - .antigravity/scripts/knowledge-injector.js
 
 ## Live Query (requires Dataview plugin)
 

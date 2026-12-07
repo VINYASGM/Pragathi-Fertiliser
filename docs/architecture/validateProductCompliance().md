@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/compliance.ts"
 type: "code"
-community: "Community 3"
+community: "Community 2"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # validateProductCompliance()
@@ -22,4 +22,4 @@ tags:
 - [[routes-and-budget.test.ts]] - `imports` [EXTRACTED]
 - [[validatePackVariantPricing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_2

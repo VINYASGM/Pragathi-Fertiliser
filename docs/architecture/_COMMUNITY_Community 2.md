@@ -1,62 +1,66 @@
 ---
 type: community
-cohesion: 0.12
-members: 47
+cohesion: 0.08
+members: 51
 ---
 
 # Community 2
 
-**Cohesion:** 0.12 - loosely connected
-**Members:** 47 nodes
+**Cohesion:** 0.08 - loosely connected
+**Members:** 51 nodes
 
 ## Members
-- [[AnchorInfo]] - code - tests/e2e/harness.ts
-- [[HtmlFetchResult]] - code - tests/e2e/harness.ts
-- [[IslandInfo]] - code - tests/e2e/harness.ts
-- [[IsolatedServer]] - code - tests/e2e/harness.ts
-- [[JsonFetchResult]] - code - tests/e2e/harness.ts
-- [[PackSelectorProps]] - code - tests/e2e/tier1.test.ts
-- [[REPO_ROOT]] - code - tests/e2e/harness.ts
-- [[STORE_CONSTANTS]] - code - tests/e2e/harness.ts
-- [[SearchIslandProps]] - code - tests/e2e/tier1.test.ts
-- [[SearchIslandProps_1]] - code - tests/e2e/tier2.test.ts
-- [[SearchIslandProps_2]] - code - tests/e2e/tier3.test.ts
-- [[StockApiItem]] - code - tests/e2e/tier1.test.ts
-- [[StockApiItem_1]] - code - tests/e2e/tier2.test.ts
-- [[StockApiItem_2]] - code - tests/e2e/tier3.test.ts
-- [[StockApiItem_3]] - code - tests/e2e/tier4.test.ts
-- [[StockStatusValue]] - code - tests/e2e/harness.ts
-- [[__dirname_1]] - code - tests/e2e/harness.ts
-- [[__filename_1]] - code - tests/e2e/harness.ts
-- [[assertHasKannadaUnicode()]] - code - tests/e2e/harness.ts
-- [[assertNoGreenwash()]] - code - tests/e2e/harness.ts
-- [[assertNoThirdPartyTrackers()]] - code - tests/e2e/harness.ts
-- [[assertSafeExternalLinks()]] - code - tests/e2e/harness.ts
-- [[assertZeroEcommerce()]] - code - tests/e2e/harness.ts
-- [[decodeHtmlEntities()]] - code - tests/e2e/harness.ts
-- [[extractAnchors()]] - code - tests/e2e/harness.ts
-- [[extractHtmlLang()]] - code - tests/e2e/harness.ts
-- [[extractIframes()]] - code - tests/e2e/harness.ts
-- [[extractImgSrcs()]] - code - tests/e2e/harness.ts
-- [[extractIslandProps()]] - code - tests/e2e/harness.ts
-- [[extractIslands()]] - code - tests/e2e/harness.ts
-- [[extractMainHtml()]] - code - tests/e2e/harness.ts
-- [[extractPasswordInputs()]] - code - tests/e2e/harness.ts
-- [[extractStylesheetHrefs()]] - code - tests/e2e/harness.ts
-- [[extractSwPrecacheUrls()]] - code - tests/e2e/harness.ts
-- [[extractTitle()]] - code - tests/e2e/harness.ts
-- [[getAttr()]] - code - tests/e2e/harness.ts
-- [[harness.ts]] - code - tests/e2e/harness.ts
-- [[measureRouteBundleGz()]] - code - tests/e2e/harness.ts
-- [[reviveArray()]] - code - tests/e2e/harness.ts
-- [[reviveObject()]] - code - tests/e2e/harness.ts
-- [[reviveTuple()]] - code - tests/e2e/harness.ts
-- [[startIsolatedServer()]] - code - tests/e2e/harness.ts
-- [[stripHtmlTags()]] - code - tests/e2e/harness.ts
-- [[tier1.test.ts]] - code - tests/e2e/tier1.test.ts
-- [[tier2.test.ts]] - code - tests/e2e/tier2.test.ts
-- [[tier3.test.ts]] - code - tests/e2e/tier3.test.ts
-- [[tier4.test.ts]] - code - tests/e2e/tier4.test.ts
+- [[BUILTIN_ACTIVE_RESTRICTIONS]] - code - src/core/compliance.ts
+- [[BuiltinRestriction]] - code - src/core/compliance.ts
+- [[ComplianceCheckResult]] - code - src/core/compliance.ts
+- [[DIVISIONS]] - code - src/data/taxonomy.ts
+- [[FCO_GRADE_REQUIRED_SUBCATEGORIES]] - code - src/core/compliance.ts
+- [[FRAMEWORK_VALIDATORS]] - code - src/core/compliance.ts
+- [[FarmerEnquiryRow]] - code - src/server/stockRepository.ts
+- [[NATIONAL_BANNED_ACTIVES]] - code - src/core/compliance.ts
+- [[PackStockRow]] - code - src/server/stockRepository.ts
+- [[RFC-4180]] - concept - src/server/stockRepository.ts
+- [[SUBCATEGORIES]] - code - src/data/taxonomy.ts
+- [[StockAuditRow]] - code - src/server/stockRepository.ts
+- [[VALID_ENQUIRY_STATUSES]] - code - src/server/stockRepository.ts
+- [[VALID_STATUSES]] - code - src/server/stockRepository.ts
+- [[baseProduct]] - code - tests/compliance-stock.test.ts
+- [[bulkUpdatePackStock()]] - code - src/server/stockRepository.ts
+- [[collectBilingualText()]] - code - src/core/compliance.ts
+- [[collectFiles()]] - code - tests/routes-and-budget.test.ts
+- [[compliance-stock.test.ts]] - code - tests/compliance-stock.test.ts
+- [[compliance.ts]] - code - src/core/compliance.ts
+- [[createFarmerEnquiry()]] - code - src/server/stockRepository.ts
+- [[escapeCsvCell()]] - code - src/server/stockRepository.ts
+- [[exportStockSnapshot()]] - code - src/server/stockRepository.ts
+- [[findProductIdForSku()]] - code - src/server/stockRepository.ts
+- [[getAllEffectiveStock()]] - code - src/server/stockRepository.ts
+- [[getDb()]] - code - src/server/stockRepository.ts
+- [[getDbPath()]] - code - src/server/stockRepository.ts
+- [[getEffectiveStockMap()]] - code - src/server/stockRepository.ts
+- [[getProductEffectiveStock()]] - code - src/server/stockRepository.ts
+- [[getStockAuditLog()]] - code - src/server/stockRepository.ts
+- [[isBannedActive()]] - code - src/core/compliance.ts
+- [[isCropAllowedForProduct()]] - code - src/core/compliance.ts
+- [[isRegisteredProductValid()]] - code - src/core/calculators/pure.ts
+- [[isValidAdminPin()]] - code - src/server/stockRepository.ts
+- [[listFarmerEnquiries()]] - code - src/server/stockRepository.ts
+- [[matchesBuiltinRestriction()]] - code - src/core/compliance.ts
+- [[routes-and-budget.test.ts]] - code - tests/routes-and-budget.test.ts
+- [[rowToAuditEntry()]] - code - src/server/stockRepository.ts
+- [[rowToEnquiry()]] - code - src/server/stockRepository.ts
+- [[rowToRecord()]] - code - src/server/stockRepository.ts
+- [[scanGreenwashViolations()]] - code - src/core/compliance.ts
+- [[stockRepository.ts]] - code - src/server/stockRepository.ts
+- [[syncSeedSkus()]] - code - src/server/stockRepository.ts
+- [[taxonomy.ts]] - code - src/data/taxonomy.ts
+- [[updateFarmerEnquiryStatus()]] - code - src/server/stockRepository.ts
+- [[updatePackStock()]] - code - src/server/stockRepository.ts
+- [[upsertSkuAndAudit()]] - code - src/server/stockRepository.ts
+- [[validateCibrcProduct()]] - code - src/core/compliance.ts
+- [[validateFcoProduct()]] - code - src/core/compliance.ts
+- [[validatePackVariantPricing()]] - code - src/core/compliance.ts
+- [[validateProductCompliance()]] - code - src/core/compliance.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,3 +68,14 @@ members: 47
 TABLE source_file, type FROM #community/Community_2
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[compliance.ts]] - degree 21, connects to 2 communities
+- [[validateProductCompliance()]] - degree 9, connects to 2 communities
+- [[stockRepository.ts]] - degree 30, connects to 1 community
+- [[routes-and-budget.test.ts]] - degree 10, connects to 1 community
+- [[isBannedActive()]] - degree 6, connects to 1 community

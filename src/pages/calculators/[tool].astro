@@ -7,13 +7,19 @@ import { CROPS } from '../../data/crops';
 import { PRODUCTS } from '../../data/products';
 import { getEffectiveStockMap } from '../../server/stockRepository';
 
-const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
 const VALID_TOOLS: readonly CalculatorToolId[] = ['fertilizer', 'pesticide', 'area', 'spray', 'cost'];
-const rawTool = Astro.params.tool ?? 'fertilizer';
-if (!VALID_TOOLS.includes(rawTool as CalculatorToolId)) {
-  return new Response('Calculator tool not found', { status: 404 });
+
+export function getStaticPaths() {
+  return ['fertilizer', 'pesticide', 'area', 'spray', 'cost'].map((tool) => ({
+    params: { tool },
+  }));
 }
-const tool: CalculatorToolId = rawTool as CalculatorToolId;
+
+const locale = getLocaleFromCookieOrUrl(Astro.url);
+const rawTool = Astro.params.tool ?? 'fertilizer';
+const tool: CalculatorToolId = VALID_TOOLS.includes(rawTool as CalculatorToolId)
+  ? (rawTool as CalculatorToolId)
+  : 'fertilizer';
 
 const titles: Record<CalculatorToolId, { en: string; kn: string }> = {
   fertilizer: { en: 'Fertilizer Requirement Calculator', kn: 'ರಸಗೊಬ್ಬರ ಲೆಕ್ಕಾಚಾರ' },
