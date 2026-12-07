@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/islands/AdminStockIsland.tsx"
+source_file: "src/components/islands/CalculatorResultsIsland.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 4"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_4
 ---
 
 # Props
 
 ## Connections
-- [[AdminStockIsland.tsx]] - `contains` [EXTRACTED]
+- [[CalculatorResultsIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Community 3"
+community: "Community 2"
 location: "L36"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # astro
@@ -15,4 +15,4 @@ tags:
 - [[astro]] - `imports` [EXTRACTED]
 - [[keywords]] - `extends` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_2

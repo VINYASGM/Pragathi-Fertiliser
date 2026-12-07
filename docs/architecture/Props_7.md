@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/islands/PackStockSelectorIsland.tsx"
+source_file: "src/components/islands/SearchBarIsland.tsx"
 type: "code"
-community: "Community 1"
-location: "L6"
+community: "Community 4"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # Props
 
 ## Connections
-- [[PackStockSelectorIsland.tsx]] - `contains` [EXTRACTED]
+- [[SearchBarIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

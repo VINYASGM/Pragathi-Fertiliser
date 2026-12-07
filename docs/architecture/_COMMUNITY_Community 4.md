@@ -1,62 +1,61 @@
 ---
 type: community
-cohesion: 0.09
-members: 47
+cohesion: 0.06
+members: 46
 ---
 
 # Community 4
 
-**Cohesion:** 0.09 - loosely connected
-**Members:** 47 nodes
+**Cohesion:** 0.06 - loosely connected
+**Members:** 46 nodes
 
 ## Members
-- [[CORE_PRODUCTS]] - code - src/data/products.ts
-- [[CROPS]] - code - src/data/crops.ts
-- [[CarrierSpec]] - code - src/core/calculators/pure.ts
-- [[EXTRA_PRODUCTS]] - code - src/data/productsExtra.ts
-- [[PALM_DEFAULTS]] - code - src/core/calculators/pure.ts
-- [[PROBLEMS]] - code - src/data/problems.ts
-- [[PRODUCTS]] - code - src/data/products.ts
-- [[P_CARRIER_SPECS]] - code - src/core/calculators/pure.ts
-- [[PackCandidate]] - code - src/core/calculators/pure.ts
-- [[PalmNorm]] - code - src/core/calculators/pure.ts
-- [[ROUND2()_2]] - code - src/core/calculators/cost.ts
-- [[ROUND2()_3]] - code - src/core/calculators/pure.ts
-- [[STANDARD_MIXING_ORDER]] - code - src/core/calculators/pure.ts
-- [[STATUTORY_BENCHMARKS]] - code - src/core/calculators/cost.ts
-- [[buildCalculatorCompatibilityOptions()]] - code - src/core/calculators/pure.ts
-- [[buildCalculatorCropOptions()]] - code - src/core/calculators/pure.ts
-- [[buildCalculatorPesticideOptions()]] - code - src/core/calculators/pure.ts
-- [[buildFertilizerLines()]] - code - src/core/calculators/pure.ts
-- [[buildFieldCropSplitTimetable()]] - code - src/core/calculators/pure.ts
-- [[buildLine()]] - code - src/core/calculators/pure.ts
-- [[buildPalmSplitTimetable()]] - code - src/core/calculators/pure.ts
-- [[calculateFertilizerCost()]] - code - src/core/calculators/cost.ts
-- [[calculateFertilizerRequirement()]] - code - src/core/calculators/fertilizer.ts
-- [[calculateFertilizerWithCrops()]] - code - src/core/calculators/pure.ts
-- [[calculatePesticideDosage()]] - code - src/core/calculators/pesticide.ts
-- [[calculatePesticideWithOptions()]] - code - src/core/calculators/pure.ts
-- [[calculators.test.ts]] - code - tests/calculators.test.ts
-- [[calculatorsindex.ts]] - code - src/core/calculators/index.ts
-- [[cost.ts]] - code - src/core/calculators/cost.ts
-- [[crops.ts]] - code - src/data/crops.ts
-- [[fertilizer.ts]] - code - src/core/calculators/fertilizer.ts
-- [[getCropRdf()]] - code - src/core/calculators/pure.ts
-- [[getPalmNormForCrop()]] - code - src/core/calculators/pure.ts
-- [[getStageShares()]] - code - src/core/calculators/pure.ts
-- [[isRegisteredProductAllowedForCrop()]] - code - src/core/calculators/pure.ts
-- [[isSlimOptionAllowedForCrop()]] - code - src/core/calculators/pure.ts
-- [[m1-catalog-integrity.test.ts]] - code - tests/m1-catalog-integrity.test.ts
-- [[optimizePacksFromCandidates()]] - code - src/core/calculators/pure.ts
-- [[pesticide.ts]] - code - src/core/calculators/pesticide.ts
-- [[problems.ts]] - code - src/data/problems.ts
-- [[products.ts]] - code - src/data/products.ts
-- [[productsExtra.ts]] - code - src/data/productsExtra.ts
-- [[pure.ts]] - code - src/core/calculators/pure.ts
-- [[resolveDefaultLabelImage()]] - code - src/data/products.ts
-- [[search.test.ts]] - code - tests/search.test.ts
-- [[toPackCandidates()]] - code - src/core/calculators/pure.ts
-- [[toSizeInMlOrG()]] - code - src/core/calculators/pure.ts
+- [[AdminStockIsland()]] - code - src/components/islands/AdminStockIsland.tsx
+- [[AdminStockIsland.tsx]] - code - src/components/islands/AdminStockIsland.tsx
+- [[AreaCompoundFields()]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[BADGE_CLASS]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[BADGE_CLASSES]] - code - src/components/islands/PackStockSelectorIsland.tsx
+- [[BADGE_LABEL]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[CROP_SOIL_EXTRA_PRODUCTS]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[CalculatorResultsIsland()]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[CalculatorResultsIsland.tsx]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[CalculatorSuiteIsland()]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[CalculatorSuiteIsland.tsx]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[CalculatorToolId]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[EnquiryFormIsland()]] - code - src/components/islands/EnquiryFormIsland.tsx
+- [[EnquiryFormIsland.tsx]] - code - src/components/islands/EnquiryFormIsland.tsx
+- [[FINDER_CROPS]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[LazyMapIsland()]] - code - src/components/islands/LazyMapIsland.tsx
+- [[LazyMapIsland.tsx]] - code - src/components/islands/LazyMapIsland.tsx
+- [[PackStockSelectorIsland()]] - code - src/components/islands/PackStockSelectorIsland.tsx
+- [[PackStockSelectorIsland.tsx]] - code - src/components/islands/PackStockSelectorIsland.tsx
+- [[Props_1]] - code - src/components/islands/AdminStockIsland.tsx
+- [[Props_2]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[Props_3]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[Props_4]] - code - src/components/islands/EnquiryFormIsland.tsx
+- [[Props_5]] - code - src/components/islands/LazyMapIsland.tsx
+- [[Props_6]] - code - src/components/islands/PackStockSelectorIsland.tsx
+- [[Props_7]] - code - src/components/islands/SearchBarIsland.tsx
+- [[Props_8]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[Props_9]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[QUICK_CHIPS]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[SOIL_STYLES]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[STATUSES]] - code - src/components/islands/AdminStockIsland.tsx
+- [[STATUS_TEXT]] - code - src/components/islands/PackStockSelectorIsland.tsx
+- [[SearchBarIsland()]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SearchBarIsland.tsx]] - code - src/components/islands/SearchBarIsland.tsx
+- [[SlimFinderCrop]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[SlimFinderProduct]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[SoilCropFinderIsland()]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[SoilCropFinderIsland.tsx]] - code - src/components/islands/SoilCropFinderIsland.tsx
+- [[SpeechRecognitionLike]] - code - src/components/islands/SearchBarIsland.tsx
+- [[StockCheckerIsland()]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[StockCheckerIsland.tsx]] - code - src/components/islands/StockCheckerIsland.tsx
+- [[StockRowEditor()]] - code - src/components/islands/AdminStockIsland.tsx
+- [[StoredCalcPlan]] - code - src/components/islands/CalculatorResultsIsland.tsx
+- [[TOOL_TABS]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[basePath.ts]] - code - src/core/basePath.ts
+- [[withBase()]] - code - src/core/basePath.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,14 +65,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[pure.ts]] - degree 36, connects to 3 communities
-- [[products.ts]] - degree 13, connects to 3 communities
-- [[PRODUCTS]] - degree 10, connects to 3 communities
-- [[m1-catalog-integrity.test.ts]] - degree 11, connects to 2 communities
-- [[buildCalculatorCompatibilityOptions()]] - degree 5, connects to 2 communities
+- [[withBase()]] - degree 20, connects to 1 community
+- [[basePath.ts]] - degree 11, connects to 1 community

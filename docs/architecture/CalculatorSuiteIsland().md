@@ -1,20 +1,18 @@
 ---
 source_file: "src/components/islands/CalculatorSuiteIsland.tsx"
 type: "code"
-community: "Community 1"
-location: "L103"
+community: "Community 4"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # CalculatorSuiteIsland()
 
 ## Connections
 - [[CalculatorSuiteIsland.tsx]] - `contains` [EXTRACTED]
-- [[buildDirectionsUrl()]] - `calls` [EXTRACTED]
-- [[buildWhatsappUrl()]] - `calls` [EXTRACTED]
-- [[calculateFertilizerRequirement()]] - `calls` [EXTRACTED]
+- [[withBase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

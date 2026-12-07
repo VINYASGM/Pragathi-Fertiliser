@@ -1,23 +1,21 @@
 ---
 source_file: "src/components/islands/CalculatorResultsIsland.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # CalculatorResultsIsland.tsx
 
 ## Connections
 - [[CalculatorResultsIsland()]] - `contains` [EXTRACTED]
-- [[Props_3]] - `contains` [EXTRACTED]
-- [[STORE_PROFILE]] - `imports` [EXTRACTED]
+- [[Props_2]] - `contains` [EXTRACTED]
 - [[StoredCalcPlan]] - `contains` [EXTRACTED]
-- [[buildDirectionsUrl()]] - `imports` [EXTRACTED]
-- [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
-- [[storeProfile.ts]] - `imports_from` [EXTRACTED]
+- [[basePath.ts]] - `imports_from` [EXTRACTED]
+- [[withBase()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

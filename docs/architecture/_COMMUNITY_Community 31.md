@@ -1,16 +1,17 @@
 ---
 type: community
 cohesion: 1.00
-members: 1
+members: 2
 ---
 
 # Community 31
 
 **Cohesion:** 1.00 - tightly connected
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.StockBadge.astro]] - code - src/components/StockBadge.astro
+- [[GET()]] - code - src/pages/api/health.ts
+- [[health.ts]] - code - src/pages/api/health.ts
 
 ## Live Query (requires Dataview plugin)
 

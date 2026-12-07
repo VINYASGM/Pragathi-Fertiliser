@@ -1,22 +1,20 @@
 ---
 source_file: "src/core/search.ts"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # search.ts
 
 ## Connections
 - [[KANGLISH_SYNONYMS]] - `contains` [EXTRACTED]
-- [[SearchBarIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchIndexData]] - `contains` [EXTRACTED]
 - [[SearchResults]] - `contains` [EXTRACTED]
-- [[StockCheckerIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[ajjampura-agronomy.test.ts]] - `imports_from` [EXTRACTED]
 - [[aliasMatches()]] - `contains` [EXTRACTED]
 - [[compliance.ts]] - `imports_from` [EXTRACTED]
@@ -27,4 +25,4 @@ tags:
 - [[search.test.ts]] - `imports_from` [EXTRACTED]
 - [[searchCatalog()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

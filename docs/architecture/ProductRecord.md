@@ -12,8 +12,6 @@ tags:
 # ProductRecord
 
 ## Connections
-- [[Props_1]] - `references` [EXTRACTED]
-- [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
 - [[product.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,81 +1,88 @@
 ---
 type: community
 cohesion: 0.06
-members: 66
+members: 73
 ---
 
 # Community 0
 
 **Cohesion:** 0.06 - loosely connected
-**Members:** 66 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[......componentsToxicityDiamond.astro]] - code - src/components/ToxicityDiamond.astro
-- [[......componentsislandsPackStockSelectorIsland]] - code - src/components/islands/PackStockSelectorIsland
-- [[....componentsislandsAdminStockIsland]] - code - src/components/islands/AdminStockIsland
-- [[....componentsislandsCalculatorResultsIsland]] - code - src/components/islands/CalculatorResultsIsland
-- [[....componentsislandsCalculatorSuiteIsland]] - code - src/components/islands/CalculatorSuiteIsland
-- [[....componentsislandsCompatibilityCheckerIsland]] - code - src/components/islands/CompatibilityCheckerIsland
-- [[....corecalculatorspure]] - code - src/core/calculators/pure
-- [[....datazones]] - code - src/data/zones
-- [[..componentsProductCard.astro]] - code - src/components/ProductCard.astro
-- [[..componentsSeasonalBanner.astro]] - code - src/components/SeasonalBanner.astro
-- [[..componentsislandsEnquiryFormIsland]] - code - src/components/islands/EnquiryFormIsland
-- [[..componentsislandsLazyMapIsland]] - code - src/components/islands/LazyMapIsland
-- [[..componentsislandsSearchBarIsland]] - code - src/components/islands/SearchBarIsland
-- [[..componentsislandsSoilCropFinderIsland]] - code - src/components/islands/SoilCropFinderIsland
-- [[..componentsislandsStockCheckerIsland]] - code - src/components/islands/StockCheckerIsland
-- [[..corecompliance]] - code - src/core/compliance
-- [[..corei18n]] - code - src/core/i18n
-- [[..dataajjampuraAgronomy]] - code - src/data/ajjampuraAgronomy
-- [[..datacrops]] - code - src/data/crops
-- [[..dataproblems]] - code - src/data/problems
-- [[..dataproducts]] - code - src/data/products
-- [[..datastoreProfile]] - code - src/data/storeProfile
-- [[..datataxonomy]] - code - src/data/taxonomy
-- [[..layoutsBaseLayout.astro]] - code - src/layouts/BaseLayout.astro
-- [[..serverstockRepository]] - code - src/server/stockRepository
-- [[unnamed]] - code - src/pages/calculators/[tool].astro
-- [[categoryindex.astro]] - code - src/pages/products/[category]/index.astro
-- [[crop.astro]] - code - src/pages/crops/[crop].astro
-- [[slug.astro]] - code - src/pages/products/[category]/[slug].astro
-- [[tool.astro]] - code - src/pages/calculators/[tool].astro
-- [[about.astro]] - code - src/pages/about.astro
-- [[compatOptions]] - code - src/pages/calculators/compatibility.astro
-- [[compatibility.astro]] - code - src/pages/calculators/compatibility.astro
-- [[compliantProducts]] - code - src/pages/admin/stock.astro
-- [[compliantProducts_2]] - code - src/pages/calculators/compatibility.astro
-- [[compliantProducts_1]] - code - src/pages/calculators/[tool].astro
-- [[compliantProducts_3]] - code - src/pages/problems/index.astro
-- [[compliantProducts_4]] - code - src/pages/soil-finder.astro
-- [[compliantProducts_5]] - code - src/pages/stock-check.astro
-- [[cropsindex.astro]] - code - src/pages/crops/index.astro
-- [[filteredProblems]] - code - src/pages/problems/index.astro
-- [[getStaticPaths()]] - code - src/pages/calculators/[tool].astro
-- [[getStaticPaths()_1]] - code - src/pages/crops/[crop].astro
-- [[getStaticPaths()_3]] - code - src/pages/products/[category]/index.astro
-- [[getStaticPaths()_2]] - code - src/pages/products/[category]/[slug].astro
-- [[locale_1]] - code - src/pages/admin/stock.astro
-- [[locale_3]] - code - src/pages/calculators/compatibility.astro
-- [[locale_4]] - code - src/pages/calculators/results.astro
-- [[locale_2]] - code - src/pages/calculators/[tool].astro
-- [[locale_5]] - code - src/pages/problems/index.astro
-- [[locale_6]] - code - src/pages/soil-finder.astro
-- [[locale_7]] - code - src/pages/stock-check.astro
-- [[locale_8]] - code - src/pages/visit-contact.astro
-- [[pagesindex.astro]] - code - src/pages/index.astro
-- [[problemsindex.astro]] - code - src/pages/problems/index.astro
-- [[productsindex.astro]] - code - src/pages/products/index.astro
-- [[results.astro]] - code - src/pages/calculators/results.astro
-- [[soil-finder.astro]] - code - src/pages/soil-finder.astro
-- [[stock-check.astro]] - code - src/pages/stock-check.astro
-- [[stock.astro]] - code - src/pages/admin/stock.astro
-- [[stockMap]] - code - src/pages/admin/stock.astro
-- [[stockMap_1]] - code - src/pages/calculators/[tool].astro
-- [[stockMap_2]] - code - src/pages/problems/index.astro
-- [[stockMap_3]] - code - src/pages/stock-check.astro
-- [[t()_1]] - code - src/pages/crops/index.astro
-- [[visit-contact.astro]] - code - src/pages/visit-contact.astro
+- [[BUILTIN_ACTIVE_RESTRICTIONS]] - code - src/core/compliance.ts
+- [[BuiltinRestriction]] - code - src/core/compliance.ts
+- [[CORE_PRODUCTS]] - code - src/data/products.ts
+- [[CROPS]] - code - src/data/crops.ts
+- [[CarrierSpec]] - code - src/core/calculators/pure.ts
+- [[ComplianceCheckResult]] - code - src/core/compliance.ts
+- [[EXTRA_PRODUCTS]] - code - src/data/productsExtra.ts
+- [[FCO_GRADE_REQUIRED_SUBCATEGORIES]] - code - src/core/compliance.ts
+- [[FRAMEWORK_VALIDATORS]] - code - src/core/compliance.ts
+- [[KANGLISH_SYNONYMS]] - code - src/core/search.ts
+- [[NATIONAL_BANNED_ACTIVES]] - code - src/core/compliance.ts
+- [[PALM_DEFAULTS]] - code - src/core/calculators/pure.ts
+- [[PROBLEMS]] - code - src/data/problems.ts
+- [[P_CARRIER_SPECS]] - code - src/core/calculators/pure.ts
+- [[PackCandidate]] - code - src/core/calculators/pure.ts
+- [[PalmNorm]] - code - src/core/calculators/pure.ts
+- [[ROUND2()_2]] - code - src/core/calculators/cost.ts
+- [[ROUND2()_3]] - code - src/core/calculators/pure.ts
+- [[STANDARD_MIXING_ORDER]] - code - src/core/calculators/pure.ts
+- [[STATUTORY_BENCHMARKS]] - code - src/core/calculators/cost.ts
+- [[SearchIndexData]] - code - src/core/search.ts
+- [[SearchResults]] - code - src/core/search.ts
+- [[aliasMatches()]] - code - src/core/search.ts
+- [[buildCalculatorCompatibilityOptions()]] - code - src/core/calculators/pure.ts
+- [[buildCalculatorCropOptions()]] - code - src/core/calculators/pure.ts
+- [[buildCalculatorPesticideOptions()]] - code - src/core/calculators/pure.ts
+- [[buildFertilizerLines()]] - code - src/core/calculators/pure.ts
+- [[buildFieldCropSplitTimetable()]] - code - src/core/calculators/pure.ts
+- [[buildLine()]] - code - src/core/calculators/pure.ts
+- [[buildPalmSplitTimetable()]] - code - src/core/calculators/pure.ts
+- [[calculateFertilizerCost()]] - code - src/core/calculators/cost.ts
+- [[calculateFertilizerRequirement()]] - code - src/core/calculators/fertilizer.ts
+- [[calculateFertilizerWithCrops()]] - code - src/core/calculators/pure.ts
+- [[calculatePesticideDosage()]] - code - src/core/calculators/pesticide.ts
+- [[calculatePesticideWithOptions()]] - code - src/core/calculators/pure.ts
+- [[calculators.test.ts]] - code - tests/calculators.test.ts
+- [[calculatorsindex.ts]] - code - src/core/calculators/index.ts
+- [[collectBilingualText()]] - code - src/core/compliance.ts
+- [[compliance.ts]] - code - src/core/compliance.ts
+- [[cost.ts]] - code - src/core/calculators/cost.ts
+- [[crops.ts]] - code - src/data/crops.ts
+- [[escapeRegex()]] - code - src/core/search.ts
+- [[fertilizer.ts]] - code - src/core/calculators/fertilizer.ts
+- [[filterCompliantProducts()]] - code - src/core/compliance.ts
+- [[getCropRdf()]] - code - src/core/calculators/pure.ts
+- [[getPalmNormForCrop()]] - code - src/core/calculators/pure.ts
+- [[getStageShares()]] - code - src/core/calculators/pure.ts
+- [[isBannedActive()]] - code - src/core/compliance.ts
+- [[isCropAllowedForProduct()]] - code - src/core/compliance.ts
+- [[isRegisteredProductAllowedForCrop()]] - code - src/core/calculators/pure.ts
+- [[isRegisteredProductValid()]] - code - src/core/calculators/pure.ts
+- [[isSlimOptionAllowedForCrop()]] - code - src/core/calculators/pure.ts
+- [[m1-catalog-integrity.test.ts]] - code - tests/m1-catalog-integrity.test.ts
+- [[matchesAnyToken()]] - code - src/core/search.ts
+- [[matchesBuiltinRestriction()]] - code - src/core/compliance.ts
+- [[normalizeQuery()]] - code - src/core/search.ts
+- [[optimizePacksFromCandidates()]] - code - src/core/calculators/pure.ts
+- [[pesticide.ts]] - code - src/core/calculators/pesticide.ts
+- [[problems.ts]] - code - src/data/problems.ts
+- [[products.ts]] - code - src/data/products.ts
+- [[productsExtra.ts]] - code - src/data/productsExtra.ts
+- [[pure.ts]] - code - src/core/calculators/pure.ts
+- [[resolveDefaultLabelImage()]] - code - src/data/products.ts
+- [[scanGreenwashViolations()]] - code - src/core/compliance.ts
+- [[search.test.ts]] - code - tests/search.test.ts
+- [[search.ts]] - code - src/core/search.ts
+- [[searchCatalog()]] - code - src/core/search.ts
+- [[toPackCandidates()]] - code - src/core/calculators/pure.ts
+- [[toSizeInMlOrG()]] - code - src/core/calculators/pure.ts
+- [[validateCibrcProduct()]] - code - src/core/compliance.ts
+- [[validateFcoProduct()]] - code - src/core/compliance.ts
+- [[validatePackVariantPricing()]] - code - src/core/compliance.ts
+- [[validateProductCompliance()]] - code - src/core/compliance.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,8 +92,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[problemsindex.astro]] - degree 14, connects to 1 community
-- [[..datastoreProfile]] - degree 8, connects to 1 community
+- [[products.ts]] - degree 13, connects to 3 communities
+- [[m1-catalog-integrity.test.ts]] - degree 11, connects to 2 communities
+- [[pure.ts]] - degree 36, connects to 1 community
+- [[compliance.ts]] - degree 21, connects to 1 community
+- [[search.ts]] - degree 12, connects to 1 community

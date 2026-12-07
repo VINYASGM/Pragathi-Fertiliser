@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/compliance.ts"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L168"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # validateCibrcProduct()
@@ -15,4 +15,4 @@ tags:
 - [[compliance.ts]] - `indirect_call` [INFERRED]
 - [[scanGreenwashViolations()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/Community_0

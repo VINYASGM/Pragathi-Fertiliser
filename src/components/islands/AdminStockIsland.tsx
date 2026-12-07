@@ -8,6 +8,7 @@ import type {
   StockStatus,
 } from '../../contracts';
 import { formatFreshnessTimestamp } from '../../core/stockFreshness';
+import { withBase } from '../../core/basePath';
 
 interface Props {
   locale: Locale;
@@ -41,7 +42,7 @@ export default function AdminStockIsland({ locale, products, initialStockMap }: 
     setSavingSku(skuId);
     setStatusMessage(null);
     try {
-      const res = await fetch('/api/stock', {
+      const res = await fetch(withBase('/api/stock'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-admin-pin': pin.trim() },
         body: JSON.stringify({ skuId, manualStatus, quantityNote, updatedBy: staffName }),
@@ -80,7 +81,7 @@ export default function AdminStockIsland({ locale, products, initialStockMap }: 
           updatedBy: staffName,
         }))
       );
-      const res = await fetch('/api/stock/bulk', {
+      const res = await fetch(withBase('/api/stock/bulk'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-admin-pin': pin.trim() },
         body: JSON.stringify({ items, updatedBy: staffName }),
@@ -106,7 +107,7 @@ export default function AdminStockIsland({ locale, products, initialStockMap }: 
       setStatusMessage(locale === 'kn' ? 'ದಯವಿಟ್ಟು ಸ್ಟಾಫ್ PIN ನಮೂದಿಸಿ.' : 'Enter Staff PIN first.');
       return;
     }
-    const res = await fetch('/api/stock/audit?limit=25', { headers: { 'x-admin-pin': pin.trim() } });
+    const res = await fetch(withBase('/api/stock/audit?limit=25'), { headers: { 'x-admin-pin': pin.trim() } });
     const json = await res.json();
     if (res.ok && json.ok) setAuditEntries(json.entries ?? []);
     else setStatusMessage(`Audit error: ${json.error || res.status}`);
@@ -117,14 +118,14 @@ export default function AdminStockIsland({ locale, products, initialStockMap }: 
       setStatusMessage(locale === 'kn' ? 'ದಯವಿಟ್ಟು ಸ್ಟಾಫ್ PIN ನಮೂದಿಸಿ.' : 'Enter Staff PIN first.');
       return;
     }
-    const res = await fetch('/api/enquiry?limit=25', { headers: { 'x-admin-pin': pin.trim() } });
+    const res = await fetch(withBase('/api/enquiry?limit=25'), { headers: { 'x-admin-pin': pin.trim() } });
     const json = await res.json();
     if (res.ok && json.ok) setEnquiries(json.enquiries ?? []);
     else setStatusMessage(`Enquiry error: ${json.error || res.status}`);
   };
 
   const markFollowedUp = async (id: number) => {
-    const res = await fetch('/api/enquiry', {
+    const res = await fetch(withBase('/api/enquiry'), {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json', 'x-admin-pin': pin.trim() },
       body: JSON.stringify({ id, status: 'FOLLOWED_UP' }),
@@ -140,7 +141,7 @@ export default function AdminStockIsland({ locale, products, initialStockMap }: 
       setStatusMessage(locale === 'kn' ? 'ದಯವಿಟ್ಟು ಸ್ಟಾಫ್ PIN ನಮೂದಿಸಿ.' : 'Enter Staff PIN first.');
       return;
     }
-    const res = await fetch(`/api/stock/export?format=${format}`, { headers: { 'x-admin-pin': pin.trim() } });
+    const res = await fetch(withBase(`/api/stock/export?format=${format}`), { headers: { 'x-admin-pin': pin.trim() } });
     if (!res.ok) {
       setStatusMessage(`Export error: ${res.status}`);
       return;

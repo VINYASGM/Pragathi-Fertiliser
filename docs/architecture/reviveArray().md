@@ -1,12 +1,12 @@
 ---
 source_file: "tests/e2e/harness.ts"
 type: "code"
-community: "Community 5"
+community: "Community 3"
 location: "L520"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_3
 ---
 
 # reviveArray()
@@ -15,4 +15,4 @@ tags:
 - [[harness.ts]] - `contains` [EXTRACTED]
 - [[reviveTuple()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_3

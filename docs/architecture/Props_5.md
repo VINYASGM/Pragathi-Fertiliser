@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/islands/CompatibilityCheckerIsland.tsx"
+source_file: "src/components/islands/LazyMapIsland.tsx"
 type: "code"
-community: "Community 1"
-location: "L13"
+community: "Community 4"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # Props
 
 ## Connections
-- [[CompatibilityCheckerIsland.tsx]] - `contains` [EXTRACTED]
+- [[LazyMapIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

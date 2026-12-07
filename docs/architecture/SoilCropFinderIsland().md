@@ -1,20 +1,19 @@
 ---
 source_file: "src/components/islands/SoilCropFinderIsland.tsx"
 type: "code"
-community: "Community 11"
-location: "L70"
+community: "Community 4"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_4
 ---
 
 # SoilCropFinderIsland()
 
 ## Connections
-- [[AJJAMPURA_SOIL_PROFILES]] - `references` [EXTRACTED]
 - [[FINDER_CROPS]] - `references` [EXTRACTED]
-- [[SHC_MATCHER_RULES]] - `references` [EXTRACTED]
 - [[SoilCropFinderIsland.tsx]] - `contains` [EXTRACTED]
+- [[withBase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_4

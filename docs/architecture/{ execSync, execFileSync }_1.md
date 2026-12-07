@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/lint-enforcer.js"
 type: "code"
-community: "Community 14"
+community: "Community 13"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_13
 ---
 
 # { execSync, execFileSync }
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[lint-enforcer.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_13

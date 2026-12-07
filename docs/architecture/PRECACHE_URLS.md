@@ -1,12 +1,12 @@
 ---
 source_file: "public/sw.js"
 type: "code"
-community: "Community 26"
-location: "L2"
+community: "Community 22"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_22
 ---
 
 # PRECACHE_URLS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sw.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_22

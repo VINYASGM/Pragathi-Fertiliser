@@ -3,6 +3,7 @@ import '../styles/global.css';
 import type { Locale } from '../contracts';
 import { STORE_PROFILE, buildDirectionsUrl, buildWhatsappUrl } from '../data/storeProfile';
 import { UI_LABELS, t } from '../core/i18n';
+import { withBase } from '../core/basePath';
 import TokenSlipWidget from '../components/TokenSlipWidget.astro';
 
 interface Props {
@@ -249,10 +250,10 @@ const bottomActive =
       </nav>
     )}
 
-    <script is:inline>
+    <script is:inline define:vars={{ swPath: withBase('/sw.js') }}>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/sw.js').catch(() => {});
+          navigator.serviceWorker.register(swPath).catch(() => {});
         });
       }
       const syncOnlineBanner = () => {

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/PackStockSelectorIsland.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # PackStockSelectorIsland.tsx
@@ -14,10 +14,9 @@ tags:
 ## Connections
 - [[BADGE_CLASSES]] - `contains` [EXTRACTED]
 - [[PackStockSelectorIsland()]] - `contains` [EXTRACTED]
-- [[Props_7]] - `contains` [EXTRACTED]
+- [[Props_6]] - `contains` [EXTRACTED]
 - [[STATUS_TEXT]] - `contains` [EXTRACTED]
-- [[STORE_PROFILE]] - `imports` [EXTRACTED]
-- [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
-- [[storeProfile.ts]] - `imports_from` [EXTRACTED]
+- [[basePath.ts]] - `imports_from` [EXTRACTED]
+- [[withBase()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

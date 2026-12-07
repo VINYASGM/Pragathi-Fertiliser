@@ -13,8 +13,6 @@ tags:
 
 ## Connections
 - [[LocalizedText]] - `references` [EXTRACTED]
-- [[Props_1]] - `references` [EXTRACTED]
-- [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
 - [[agronomy.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

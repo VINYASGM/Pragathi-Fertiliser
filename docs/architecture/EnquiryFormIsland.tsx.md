@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/islands/EnquiryFormIsland.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # EnquiryFormIsland.tsx
 
 ## Connections
 - [[EnquiryFormIsland()]] - `contains` [EXTRACTED]
-- [[Props_6]] - `contains` [EXTRACTED]
-- [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
-- [[storeProfile.ts]] - `imports_from` [EXTRACTED]
+- [[Props_4]] - `contains` [EXTRACTED]
+- [[basePath.ts]] - `imports_from` [EXTRACTED]
+- [[withBase()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

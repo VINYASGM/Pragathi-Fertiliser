@@ -15,6 +15,7 @@ import {
   convertLandArea,
 } from '../../core/calculators';
 import { buildDirectionsUrl, buildWhatsappUrl, STORE_PROFILE } from '../../data/storeProfile';
+import { withBase } from '../../core/basePath';
 
 export type CalculatorToolId =
   | 'fertilizer'
@@ -248,7 +249,7 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
         {TOOL_TABS.map((tab) => (
           <a
             key={tab.id}
-            href={`/calculators/${tab.id}?lang=${locale}`}
+            href={withBase(`/calculators/${tab.id}?lang=${locale}`)}
             class={`shrink-0 min-h-[44px] px-3.5 py-2 rounded-full border text-sm font-semibold inline-flex items-center ${
               tool === tab.id
                 ? 'bg-[#B5471E] text-white border-[#B5471E]'
@@ -697,7 +698,7 @@ export default function CalculatorSuiteIsland({ tool, locale, crops, products }:
 
           {/* Universal Thumb-Zone Actions */}
           <div class="pt-3 border-t border-[#EFECE4] grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-            <a href={`/calculators/results?lang=${locale}`} class="btn-fluid bg-[#1F5137] text-white text-xs sm:text-sm">
+            <a href={withBase(`/calculators/results?lang=${locale}`)} class="btn-fluid bg-[#1F5137] text-white text-xs sm:text-sm">
               {locale === 'kn' ? 'ಸಂಪೂರ್ಣ ಯೋಜನೆ / ಪ್ರಿಂಟ್' : 'Full Input Plan Sheet'}
             </a>
             <a href={buildWhatsappUrl(shareSummaryText)} target="_blank" rel="noopener noreferrer" class="btn-fluid bg-[#126E3C] text-white text-xs sm:text-sm">

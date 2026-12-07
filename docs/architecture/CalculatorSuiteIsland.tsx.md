@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/CalculatorSuiteIsland.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # CalculatorSuiteIsland.tsx
@@ -15,13 +15,9 @@ tags:
 - [[AreaCompoundFields()]] - `contains` [EXTRACTED]
 - [[CalculatorSuiteIsland()]] - `contains` [EXTRACTED]
 - [[CalculatorToolId]] - `contains` [EXTRACTED]
-- [[Props_4]] - `contains` [EXTRACTED]
-- [[STORE_PROFILE]] - `imports` [EXTRACTED]
+- [[Props_3]] - `contains` [EXTRACTED]
 - [[TOOL_TABS]] - `contains` [EXTRACTED]
-- [[buildDirectionsUrl()]] - `imports` [EXTRACTED]
-- [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
-- [[calculateFertilizerRequirement()]] - `imports` [EXTRACTED]
-- [[calculatorsindex.ts]] - `imports_from` [EXTRACTED]
-- [[storeProfile.ts]] - `imports_from` [EXTRACTED]
+- [[basePath.ts]] - `imports_from` [EXTRACTED]
+- [[withBase()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/compliance.ts"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # matchesBuiltinRestriction()
@@ -15,4 +15,4 @@ tags:
 - [[compliance.ts]] - `contains` [EXTRACTED]
 - [[isCropAllowedForProduct()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

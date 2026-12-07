@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks';
 import type { EffectiveStockView, Locale, PackVariant, ProductRecord, StockStatus } from '../../contracts';
 import { buildWhatsappUrl, STORE_PROFILE } from '../../data/storeProfile';
 import { formatFreshnessTimestamp } from '../../core/stockFreshness';
+import { withBase } from '../../core/basePath';
 
 interface Props {
   locale: Locale;
@@ -112,7 +113,7 @@ export default function PackStockSelectorIsland({
             {alternatives.map((alt) => (
               <a
                 key={alt.id}
-                href={`/products/${alt.subcategory}/${alt.slug}?lang=${locale}`}
+                href={withBase(`/products/${alt.subcategory}/${alt.slug}?lang=${locale}`)}
                 class="flex items-center justify-between p-2.5 rounded-lg bg-white border border-[#D8D2C5] hover:border-[#1F5137]"
               >
                 <div>

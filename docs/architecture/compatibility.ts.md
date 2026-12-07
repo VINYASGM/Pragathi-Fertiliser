@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/compatibility.ts"
 type: "code"
-community: "Community 15"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_14
 ---
 
 # compatibility.ts
@@ -19,4 +19,4 @@ tags:
 - [[products.ts]] - `imports_from` [EXTRACTED]
 - [[pure.ts]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_14

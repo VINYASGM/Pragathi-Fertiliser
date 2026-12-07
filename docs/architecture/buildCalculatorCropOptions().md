@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/pure.ts"
 type: "code"
-community: "Community 4"
+community: "Community 0"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_0
 ---
 
 # buildCalculatorCropOptions()
@@ -17,4 +17,4 @@ tags:
 - [[getPalmNormForCrop()]] - `calls` [EXTRACTED]
 - [[pure.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_0
