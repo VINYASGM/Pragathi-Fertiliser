@@ -1,19 +1,17 @@
 ---
 type: community
-cohesion: 0.50
-members: 4
+cohesion: 1.00
+members: 2
 ---
 
 # Community 27
 
-**Cohesion:** 0.50 - moderately connected
-**Members:** 4 nodes
+**Cohesion:** 1.00 - tightly connected
+**Members:** 2 nodes
 
 ## Members
-- [[compliantProducts_5]] - code - src/pages/stock-check.astro
-- [[locale_7]] - code - src/pages/stock-check.astro
-- [[stock-check.astro]] - code - src/pages/stock-check.astro
-- [[stockMap_3]] - code - src/pages/stock-check.astro
+- [[astro.config.mjs]] - code - astro.config.mjs
+- [[prefixStaticHtmlWithBase()]] - code - astro.config.mjs
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_27
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[stock-check.astro]] - degree 4, connects to 1 community

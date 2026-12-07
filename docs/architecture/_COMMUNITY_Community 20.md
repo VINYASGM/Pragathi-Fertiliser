@@ -10,12 +10,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[..componentsTokenSlipWidget.astro]] - code - src/components/TokenSlipWidget.astro
-- [[..contracts]] - code - src/contracts
-- [[..corebasePath]] - code - src/core/basePath
-- [[..stylesglobal.css]] - code - src/styles/global.css
-- [[BaseLayout.astro]] - code - src/layouts/BaseLayout.astro
-- [[t()_2]] - code - src/layouts/BaseLayout.astro
+- [[AreaCompoundFields()]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[CalculatorSuiteIsland()]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[CalculatorSuiteIsland.tsx]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[CalculatorToolId]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[Props_3]] - code - src/components/islands/CalculatorSuiteIsland.tsx
+- [[TOOL_TABS]] - code - src/components/islands/CalculatorSuiteIsland.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[BaseLayout.astro]] - degree 9, connects to 3 communities
-- [[..contracts]] - degree 2, connects to 1 community
+- [[CalculatorSuiteIsland.tsx]] - degree 7, connects to 1 community
+- [[CalculatorSuiteIsland()]] - degree 2, connects to 1 community

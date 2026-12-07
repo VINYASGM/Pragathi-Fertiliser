@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/settings.json"
 type: "code"
-community: "Community 8"
+community: "Community 7"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_7
 ---
 
 # secondaryContextSource
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[planningPolicy]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,34 +1,31 @@
 ---
 type: community
-cohesion: 0.12
-members: 19
+cohesion: 0.26
+members: 16
 ---
 
 # Community 12
 
-**Cohesion:** 0.12 - loosely connected
-**Members:** 19 nodes
+**Cohesion:** 0.26 - loosely connected
+**Members:** 16 nodes
 
 ## Members
-- [[EffectiveStockView]] - code - src/contracts/stock.ts
-- [[FarmerEnquiry]] - code - src/contracts/stock.ts
-- [[FarmerEnquiryCreateResult]] - code - src/contracts/stock.ts
-- [[FarmerEnquiryInput]] - code - src/contracts/stock.ts
-- [[FarmerEnquiryListResult]] - code - src/contracts/stock.ts
-- [[FarmerEnquiryStatus]] - code - src/contracts/stock.ts
-- [[FarmerEnquiryUpdateResult]] - code - src/contracts/stock.ts
-- [[MANUAL_CADENCE_NOTE]] - code - src/core/stockFreshness.ts
-- [[PackStockRecord]] - code - src/contracts/stock.ts
-- [[StockAuditEntry]] - code - src/contracts/stock.ts
-- [[StockBulkUpdateItem]] - code - src/contracts/stock.ts
-- [[StockBulkUpdateResult]] - code - src/contracts/stock.ts
-- [[StockStatus]] - code - src/contracts/stock.ts
-- [[StockUpdateInput]] - code - src/contracts/stock.ts
-- [[StockUpdateResult]] - code - src/contracts/stock.ts
-- [[contractsstock.ts]] - code - src/contracts/stock.ts
-- [[formatFreshnessTimestamp()]] - code - src/core/stockFreshness.ts
-- [[resolveEffectiveStock()]] - code - src/core/stockFreshness.ts
-- [[stockFreshness.ts]] - code - src/core/stockFreshness.ts
+- [[CACHE_DIR]] - code - .antigravity/scripts/lint-enforcer.js
+- [[CACHE_FILE]] - code - .antigravity/scripts/lint-enforcer.js
+- [[ensureCacheDir()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[fs_1]] - code - .antigravity/scripts/lint-enforcer.js
+- [[handlePostTool()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[handlePreTool()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[handleStop()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[lint-enforcer.js]] - code - .antigravity/scripts/lint-enforcer.js
+- [[loadCache()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[main()_2]] - code - .antigravity/scripts/lint-enforcer.js
+- [[path_2]] - code - .antigravity/scripts/lint-enforcer.js
+- [[runProjectLinter()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[saveCache()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[validateFileSyntax()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[validateTrackedFiles()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[{ execSync, execFileSync }_1]] - code - .antigravity/scripts/lint-enforcer.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +33,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_12
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[contractsstock.ts]] - degree 15, connects to 1 community
-- [[stockFreshness.ts]] - degree 8, connects to 1 community

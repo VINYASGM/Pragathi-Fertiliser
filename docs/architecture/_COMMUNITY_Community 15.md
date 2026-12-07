@@ -1,25 +1,27 @@
 ---
 type: community
-cohesion: 0.24
-members: 10
+cohesion: 0.20
+members: 12
 ---
 
 # Community 15
 
-**Cohesion:** 0.24 - loosely connected
-**Members:** 10 nodes
+**Cohesion:** 0.20 - loosely connected
+**Members:** 12 nodes
 
 ## Members
-- [[..componentsProductCard.astro]] - code - src/components/ProductCard.astro
-- [[..componentsSeasonalBanner.astro]] - code - src/components/SeasonalBanner.astro
+- [[..componentsTokenSlipWidget.astro]] - code - src/components/TokenSlipWidget.astro
+- [[..contracts]] - code - src/contracts
+- [[..corebasePath]] - code - src/core/basePath
+- [[..corei18n]] - code - src/core/i18n
 - [[..datastoreProfile]] - code - src/data/storeProfile
-- [[categoryindex.astro]] - code - src/pages/products/[category]/index.astro
-- [[crop.astro]] - code - src/pages/crops/[crop].astro
-- [[about.astro]] - code - src/pages/about.astro
-- [[getStaticPaths()_1]] - code - src/pages/crops/[crop].astro
-- [[getStaticPaths()_3]] - code - src/pages/products/[category]/index.astro
-- [[pagesindex.astro]] - code - src/pages/index.astro
-- [[productsindex.astro]] - code - src/pages/products/index.astro
+- [[..stylesglobal.css]] - code - src/styles/global.css
+- [[BaseLayout.astro]] - code - src/layouts/BaseLayout.astro
+- [[UI_LABELS]] - code - src/core/i18n.ts
+- [[getLocaleFromCookieOrUrl()]] - code - src/core/i18n.ts
+- [[i18n.ts]] - code - src/core/i18n.ts
+- [[t()]] - code - src/core/i18n.ts
+- [[t()_1]] - code - src/layouts/BaseLayout.astro
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[..datastoreProfile]] - degree 8, connects to 4 communities
-- [[..componentsProductCard.astro]] - degree 5, connects to 1 community
-- [[pagesindex.astro]] - degree 4, connects to 1 community
-- [[categoryindex.astro]] - degree 4, connects to 1 community
-- [[crop.astro]] - degree 3, connects to 1 community
+- [[BaseLayout.astro]] - degree 12, connects to 1 community

@@ -31,7 +31,6 @@ tags:
 - [[StoreProfile]] - `references` [EXTRACTED]
 - [[agronomy.ts]] - `imports` [EXTRACTED]
 - [[calculator.ts]] - `imports` [EXTRACTED]
-- [[i18n.ts]] - `imports` [EXTRACTED]
 - [[product.ts]] - `contains` [EXTRACTED]
 - [[stockFreshness.ts]] - `imports` [EXTRACTED]
 - [[store.ts]] - `imports` [EXTRACTED]

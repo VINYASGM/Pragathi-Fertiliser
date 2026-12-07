@@ -9,7 +9,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": ".agents/settings.json",
       "id": "agents_settings"
     },
@@ -19,7 +19,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L2",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "$schema",
       "id": "agents_settings_schema"
     },
@@ -29,7 +29,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "name",
       "id": "agents_settings_name"
     },
@@ -39,7 +39,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L4",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "version",
       "id": "agents_settings_version"
     },
@@ -49,7 +49,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "knowledgesources",
       "id": "agents_settings_knowledgesources"
     },
@@ -59,7 +59,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L34",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "planningpolicy",
       "id": "agents_settings_planningpolicy"
     },
@@ -69,7 +69,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L35",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "requiregraphtopologyquery",
       "id": "agents_settings_planningpolicy_requiregraphtopologyquery"
     },
@@ -79,7 +79,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "disallowhallucinateddependencies",
       "id": "agents_settings_planningpolicy_disallowhallucinateddependencies"
     },
@@ -89,7 +89,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "primarycontextsource",
       "id": "agents_settings_planningpolicy_primarycontextsource"
     },
@@ -99,7 +99,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L38",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "secondarycontextsource",
       "id": "agents_settings_planningpolicy_secondarycontextsource"
     },
@@ -109,7 +109,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L39",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "instructions",
       "id": "agents_settings_planningpolicy_instructions"
     },
@@ -119,7 +119,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L41",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "goalpolicy",
       "id": "agents_settings_goalpolicy"
     },
@@ -129,7 +129,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "openpronexhaustion",
       "id": "agents_settings_goalpolicy_openpronexhaustion"
     },
@@ -139,7 +139,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L43",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "basebranch",
       "id": "agents_settings_goalpolicy_basebranch"
     },
@@ -149,7 +149,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L44",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "automatedreviewer",
       "id": "agents_settings_goalpolicy_automatedreviewer"
     },
@@ -159,7 +159,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "instructions",
       "id": "agents_settings_goalpolicy_instructions"
     },
@@ -169,7 +169,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "reviewgate",
       "id": "agents_settings_reviewgate"
     },
@@ -179,7 +179,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L48",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "automatedreviewengine",
       "id": "agents_settings_reviewgate_automatedreviewengine"
     },
@@ -189,7 +189,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L49",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "configpath",
       "id": "agents_settings_reviewgate_configpath"
     },
@@ -199,7 +199,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L50",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "autoremediation",
       "id": "agents_settings_reviewgate_autoremediation"
     },
@@ -209,7 +209,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "enabled",
       "id": "agents_settings_autoremediation_enabled"
     },
@@ -219,7 +219,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L52",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "parserscript",
       "id": "agents_settings_autoremediation_parserscript"
     },
@@ -229,7 +229,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L53",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "taskprefix",
       "id": "agents_settings_autoremediation_taskprefix"
     },
@@ -239,7 +239,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L54",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "enforcetdd",
       "id": "agents_settings_autoremediation_enforcetdd"
     },
@@ -249,7 +249,7 @@
       "source_file": ".agents/settings.json",
       "source_location": "L55",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "enforcesurgicaledits",
       "id": "agents_settings_autoremediation_enforcesurgicaledits"
     },
@@ -259,7 +259,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "branch-guard.js",
       "id": "antigravity_scripts_branch_guard"
     },
@@ -269,7 +269,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "{ execsync, execfilesync }",
       "id": "antigravity_scripts_branch_guard_execsync_execfilesync"
     },
@@ -279,7 +279,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "path",
       "id": "antigravity_scripts_branch_guard_path"
     },
@@ -289,7 +289,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "protected_branches",
       "id": "antigravity_scripts_branch_guard_protected_branches"
     },
@@ -299,7 +299,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "git_global_value_flags",
       "id": "antigravity_scripts_branch_guard_git_global_value_flags"
     },
@@ -309,7 +309,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "safe_env_templates",
       "id": "antigravity_scripts_branch_guard_safe_env_templates"
     },
@@ -319,7 +319,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L23",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "sensitive_path_patterns",
       "id": "antigravity_scripts_branch_guard_sensitive_path_patterns"
     },
@@ -329,7 +329,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "isprotectedbranch()",
       "id": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
@@ -339,7 +339,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "issensitivefile()",
       "id": "antigravity_scripts_branch_guard_issensitivefile"
     },
@@ -349,7 +349,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L58",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "findsensitivefiles()",
       "id": "antigravity_scripts_branch_guard_findsensitivefiles"
     },
@@ -359,7 +359,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L62",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "getgitfilelist()",
       "id": "antigravity_scripts_branch_guard_getgitfilelist"
     },
@@ -369,7 +369,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L76",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "findtrackedsensitivefiles()",
       "id": "antigravity_scripts_branch_guard_findtrackedsensitivefiles"
     },
@@ -379,7 +379,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L80",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "getcurrentgitbranch()",
       "id": "antigravity_scripts_branch_guard_getcurrentgitbranch"
     },
@@ -389,7 +389,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L93",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "hasanycommits()",
       "id": "antigravity_scripts_branch_guard_hasanycommits"
     },
@@ -399,7 +399,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L106",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "getdelimiterlength()",
       "id": "antigravity_scripts_branch_guard_getdelimiterlength"
     },
@@ -409,7 +409,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L117",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "splitshellcommands()",
       "id": "antigravity_scripts_branch_guard_splitshellcommands"
     },
@@ -419,7 +419,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L149",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "extractgitinvocation()",
       "id": "antigravity_scripts_branch_guard_extractgitinvocation"
     },
@@ -429,7 +429,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L177",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkpushrefspec()",
       "id": "antigravity_scripts_branch_guard_checkpushrefspec"
     },
@@ -439,7 +439,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L196",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "isforcepushflag()",
       "id": "antigravity_scripts_branch_guard_isforcepushflag"
     },
@@ -449,7 +449,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L200",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkpushdelete()",
       "id": "antigravity_scripts_branch_guard_checkpushdelete"
     },
@@ -459,7 +459,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L209",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkgitpush()",
       "id": "antigravity_scripts_branch_guard_checkgitpush"
     },
@@ -469,7 +469,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L252",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkgitadd()",
       "id": "antigravity_scripts_branch_guard_checkgitadd"
     },
@@ -479,7 +479,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L271",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkgitbranch()",
       "id": "antigravity_scripts_branch_guard_checkgitbranch"
     },
@@ -489,7 +489,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L284",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkgitcommit()",
       "id": "antigravity_scripts_branch_guard_checkgitcommit"
     },
@@ -499,7 +499,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L306",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkgitreset()",
       "id": "antigravity_scripts_branch_guard_checkgitreset"
     },
@@ -509,7 +509,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L318",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "action_checkers",
       "id": "antigravity_scripts_branch_guard_action_checkers"
     },
@@ -519,7 +519,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L327",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "inspectcommand()",
       "id": "antigravity_scripts_branch_guard_inspectcommand"
     },
@@ -529,7 +529,7 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L350",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "main()",
       "id": "antigravity_scripts_branch_guard_main"
     },
@@ -539,7 +539,7 @@
       "source_file": ".antigravity/scripts/knowledge-injector.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 24,
+      "community": 25,
       "norm_label": "knowledge-injector.js",
       "id": "antigravity_scripts_knowledge_injector"
     },
@@ -549,7 +549,7 @@
       "source_file": ".antigravity/scripts/knowledge-injector.js",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 24,
+      "community": 25,
       "norm_label": "fs",
       "id": "antigravity_scripts_knowledge_injector_fs"
     },
@@ -559,7 +559,7 @@
       "source_file": ".antigravity/scripts/knowledge-injector.js",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 24,
+      "community": 25,
       "norm_label": "path",
       "id": "antigravity_scripts_knowledge_injector_path"
     },
@@ -569,7 +569,7 @@
       "source_file": ".antigravity/scripts/knowledge-injector.js",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 24,
+      "community": 25,
       "norm_label": "main()",
       "id": "antigravity_scripts_knowledge_injector_main"
     },
@@ -579,7 +579,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "lint-enforcer.js",
       "id": "antigravity_scripts_lint_enforcer"
     },
@@ -589,7 +589,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "fs",
       "id": "antigravity_scripts_lint_enforcer_fs"
     },
@@ -599,7 +599,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "path",
       "id": "antigravity_scripts_lint_enforcer_path"
     },
@@ -609,7 +609,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "{ execsync, execfilesync }",
       "id": "antigravity_scripts_lint_enforcer_execsync_execfilesync"
     },
@@ -619,7 +619,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "cache_dir",
       "id": "antigravity_scripts_lint_enforcer_cache_dir"
     },
@@ -629,7 +629,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "cache_file",
       "id": "antigravity_scripts_lint_enforcer_cache_file"
     },
@@ -639,7 +639,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L19",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "ensurecachedir()",
       "id": "antigravity_scripts_lint_enforcer_ensurecachedir"
     },
@@ -649,7 +649,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "loadcache()",
       "id": "antigravity_scripts_lint_enforcer_loadcache"
     },
@@ -659,7 +659,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L38",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "savecache()",
       "id": "antigravity_scripts_lint_enforcer_savecache"
     },
@@ -669,7 +669,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "validatefilesyntax()",
       "id": "antigravity_scripts_lint_enforcer_validatefilesyntax"
     },
@@ -679,7 +679,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L87",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "validatetrackedfiles()",
       "id": "antigravity_scripts_lint_enforcer_validatetrackedfiles"
     },
@@ -689,7 +689,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L110",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "runprojectlinter()",
       "id": "antigravity_scripts_lint_enforcer_runprojectlinter"
     },
@@ -699,7 +699,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L130",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "handleposttool()",
       "id": "antigravity_scripts_lint_enforcer_handleposttool"
     },
@@ -709,7 +709,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L157",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "handlepretool()",
       "id": "antigravity_scripts_lint_enforcer_handlepretool"
     },
@@ -719,7 +719,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L186",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "handlestop()",
       "id": "antigravity_scripts_lint_enforcer_handlestop"
     },
@@ -729,7 +729,7 @@
       "source_file": ".antigravity/scripts/lint-enforcer.js",
       "source_location": "L201",
       "_origin": "ast",
-      "community": 13,
+      "community": 12,
       "norm_label": "main()",
       "id": "antigravity_scripts_lint_enforcer_main"
     },
@@ -739,7 +739,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "open-pr-on-goal.js",
       "id": "antigravity_scripts_open_pr_on_goal"
     },
@@ -749,7 +749,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "{ execfilesync }",
       "id": "antigravity_scripts_open_pr_on_goal_execfilesync"
     },
@@ -759,7 +759,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "path",
       "id": "antigravity_scripts_open_pr_on_goal_path"
     },
@@ -769,7 +769,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "{ isprotectedbranch, findtrackedsensitivefiles }",
       "id": "antigravity_scripts_open_pr_on_goal_isprotectedbranch_findtrackedsensitivefiles"
     },
@@ -779,7 +779,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "getgitbranch()",
       "id": "antigravity_scripts_open_pr_on_goal_getgitbranch"
     },
@@ -789,7 +789,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L28",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "hasunpushedcommits()",
       "id": "antigravity_scripts_open_pr_on_goal_hasunpushedcommits"
     },
@@ -799,7 +799,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "getlatestcommitmessage()",
       "id": "antigravity_scripts_open_pr_on_goal_getlatestcommitmessage"
     },
@@ -809,7 +809,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L58",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "checkghcli()",
       "id": "antigravity_scripts_open_pr_on_goal_checkghcli"
     },
@@ -819,7 +819,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L72",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "dispatchpr()",
       "id": "antigravity_scripts_open_pr_on_goal_dispatchpr"
     },
@@ -829,7 +829,7 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L113",
       "_origin": "ast",
-      "community": 5,
+      "community": 4,
       "norm_label": "main()",
       "id": "antigravity_scripts_open_pr_on_goal_main"
     },
@@ -839,7 +839,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "parse-coderabbit-review.js",
       "id": "antigravity_scripts_parse_coderabbit_review"
     },
@@ -849,7 +849,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "fs",
       "id": "antigravity_scripts_parse_coderabbit_review_fs"
     },
@@ -859,7 +859,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "path",
       "id": "antigravity_scripts_parse_coderabbit_review_path"
     },
@@ -869,7 +869,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "{ execfilesync }",
       "id": "antigravity_scripts_parse_coderabbit_review_execfilesync"
     },
@@ -879,7 +879,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L18",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "extractseverity()",
       "id": "antigravity_scripts_parse_coderabbit_review_extractseverity"
     },
@@ -889,7 +889,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "extractcategory()",
       "id": "antigravity_scripts_parse_coderabbit_review_extractcategory"
     },
@@ -899,7 +899,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L33",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "parsejsoncomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_parsejsoncomments"
     },
@@ -909,7 +909,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L64",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "parsemarkdowncomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments"
     },
@@ -919,7 +919,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L88",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "parsereviewcomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_parsereviewcomments"
     },
@@ -929,7 +929,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L96",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "getnextremediationindex()",
       "id": "antigravity_scripts_parse_coderabbit_review_getnextremediationindex"
     },
@@ -939,7 +939,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L108",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "updateprdwithremediations()",
       "id": "antigravity_scripts_parse_coderabbit_review_updateprdwithremediations"
     },
@@ -949,7 +949,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L158",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "fetchgithubprcomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments"
     },
@@ -959,7 +959,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L189",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "main()",
       "id": "antigravity_scripts_parse_coderabbit_review_main"
     },
@@ -969,7 +969,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "shell-sandbox.js",
       "id": "antigravity_scripts_shell_sandbox"
     },
@@ -979,7 +979,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "os",
       "id": "antigravity_scripts_shell_sandbox_os"
     },
@@ -989,7 +989,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "path",
       "id": "antigravity_scripts_shell_sandbox_path"
     },
@@ -999,7 +999,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "blocked_command_patterns",
       "id": "antigravity_scripts_shell_sandbox_blocked_command_patterns"
     },
@@ -1009,7 +1009,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L41",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "ask_confirmation_patterns",
       "id": "antigravity_scripts_shell_sandbox_ask_confirmation_patterns"
     },
@@ -1019,7 +1019,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "iswindowspath()",
       "id": "antigravity_scripts_shell_sandbox_iswindowspath"
     },
@@ -1029,7 +1029,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "issubpath()",
       "id": "antigravity_scripts_shell_sandbox_issubpath"
     },
@@ -1039,7 +1039,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L62",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "ispathwithinworkspace()",
       "id": "antigravity_scripts_shell_sandbox_ispathwithinworkspace"
     },
@@ -1049,7 +1049,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L74",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "isauthorizedscratchdir()",
       "id": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir"
     },
@@ -1059,7 +1059,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L90",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "evaluatecommand()",
       "id": "antigravity_scripts_shell_sandbox_evaluatecommand"
     },
@@ -1069,7 +1069,7 @@
       "source_file": ".antigravity/scripts/shell-sandbox.js",
       "source_location": "L128",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "main()",
       "id": "antigravity_scripts_shell_sandbox_main"
     },
@@ -1079,7 +1079,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": ".antigravity/settings.json",
       "id": "antigravity_settings"
     },
@@ -1089,7 +1089,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L2",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "$schema",
       "id": "antigravity_settings_schema"
     },
@@ -1099,7 +1099,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "name",
       "id": "antigravity_settings_name"
     },
@@ -1109,7 +1109,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L4",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "version",
       "id": "antigravity_settings_version"
     },
@@ -1119,7 +1119,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "knowledgesources",
       "id": "antigravity_settings_knowledgesources"
     },
@@ -1129,7 +1129,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L34",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "planningpolicy",
       "id": "antigravity_settings_planningpolicy"
     },
@@ -1139,7 +1139,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L35",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "requiregraphtopologyquery",
       "id": "antigravity_settings_planningpolicy_requiregraphtopologyquery"
     },
@@ -1149,7 +1149,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "disallowhallucinateddependencies",
       "id": "antigravity_settings_planningpolicy_disallowhallucinateddependencies"
     },
@@ -1159,7 +1159,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "primarycontextsource",
       "id": "antigravity_settings_planningpolicy_primarycontextsource"
     },
@@ -1169,7 +1169,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L38",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "secondarycontextsource",
       "id": "antigravity_settings_planningpolicy_secondarycontextsource"
     },
@@ -1179,7 +1179,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L39",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "instructions",
       "id": "antigravity_settings_planningpolicy_instructions"
     },
@@ -1189,7 +1189,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L41",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "goalpolicy",
       "id": "antigravity_settings_goalpolicy"
     },
@@ -1199,7 +1199,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "openpronexhaustion",
       "id": "antigravity_settings_goalpolicy_openpronexhaustion"
     },
@@ -1209,7 +1209,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L43",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "basebranch",
       "id": "antigravity_settings_goalpolicy_basebranch"
     },
@@ -1219,7 +1219,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L44",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "automatedreviewer",
       "id": "antigravity_settings_goalpolicy_automatedreviewer"
     },
@@ -1229,7 +1229,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "instructions",
       "id": "antigravity_settings_goalpolicy_instructions"
     },
@@ -1239,7 +1239,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "reviewgate",
       "id": "antigravity_settings_reviewgate"
     },
@@ -1249,7 +1249,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L48",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "automatedreviewengine",
       "id": "antigravity_settings_reviewgate_automatedreviewengine"
     },
@@ -1259,7 +1259,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L49",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "configpath",
       "id": "antigravity_settings_reviewgate_configpath"
     },
@@ -1269,7 +1269,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L50",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "autoremediation",
       "id": "antigravity_settings_reviewgate_autoremediation"
     },
@@ -1279,7 +1279,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "enabled",
       "id": "antigravity_settings_autoremediation_enabled"
     },
@@ -1289,7 +1289,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L52",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "parserscript",
       "id": "antigravity_settings_autoremediation_parserscript"
     },
@@ -1299,7 +1299,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L53",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "taskprefix",
       "id": "antigravity_settings_autoremediation_taskprefix"
     },
@@ -1309,7 +1309,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L54",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "enforcetdd",
       "id": "antigravity_settings_autoremediation_enforcetdd"
     },
@@ -1319,7 +1319,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L55",
       "_origin": "ast",
-      "community": 9,
+      "community": 8,
       "norm_label": "enforcesurgicaledits",
       "id": "antigravity_settings_autoremediation_enforcesurgicaledits"
     },
@@ -1469,7 +1469,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "test-hooks.js",
       "id": "tests_test_hooks"
     },
@@ -1479,7 +1479,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "{ spawnsync }",
       "id": "tests_test_hooks_spawnsync"
     },
@@ -1489,7 +1489,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "path",
       "id": "tests_test_hooks_path"
     },
@@ -1499,7 +1499,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L8",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "fs",
       "id": "tests_test_hooks_fs"
     },
@@ -1509,7 +1509,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "scripts_dir",
       "id": "tests_test_hooks_scripts_dir"
     },
@@ -1519,7 +1519,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "workspace_dir",
       "id": "tests_test_hooks_workspace_dir"
     },
@@ -1529,7 +1529,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "runhook()",
       "id": "tests_test_hooks_runhook"
     },
@@ -1539,7 +1539,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "assert()",
       "id": "tests_test_hooks_assert"
     },
@@ -1549,7 +1549,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L397",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "testtempdir",
       "id": "tests_test_hooks_testtempdir"
     },
@@ -1559,7 +1559,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L590",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "adr-0005",
       "id": "docref_adr_0005"
     },
@@ -1569,7 +1569,7 @@
       "source_file": "tests/test-hooks.js",
       "source_location": "L711",
       "_origin": "ast",
-      "community": 6,
+      "community": 5,
       "norm_label": "adr-0006",
       "id": "docref_adr_0006"
     },
@@ -2234,52 +2234,12 @@
       "id": "src_core_calculators_spray_calculatespraysolution"
     },
     {
-      "label": "i18n.ts",
-      "file_type": "code",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 1,
-      "norm_label": "i18n.ts",
-      "id": "src_core_i18n"
-    },
-    {
-      "label": "getLocaleFromCookieOrUrl()",
-      "file_type": "code",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L3",
-      "_origin": "ast",
-      "community": 1,
-      "norm_label": "getlocalefromcookieorurl()",
-      "id": "src_core_i18n_getlocalefromcookieorurl"
-    },
-    {
-      "label": "t()",
-      "file_type": "code",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L13",
-      "_origin": "ast",
-      "community": 1,
-      "norm_label": "t()",
-      "id": "src_core_i18n_t"
-    },
-    {
-      "label": "UI_LABELS",
-      "file_type": "code",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L17",
-      "_origin": "ast",
-      "community": 1,
-      "norm_label": "ui_labels",
-      "id": "src_core_i18n_ui_labels"
-    },
-    {
       "label": "stockFreshness.ts",
       "file_type": "code",
       "source_file": "src/core/stockFreshness.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "stockfreshness.ts",
       "id": "src_core_stockfreshness"
     },
@@ -2289,7 +2249,7 @@
       "source_file": "src/core/stockFreshness.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "manual_cadence_note",
       "id": "src_core_stockfreshness_manual_cadence_note"
     },
@@ -2299,7 +2259,7 @@
       "source_file": "src/core/stockFreshness.ts",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "resolveeffectivestock()",
       "id": "src_core_stockfreshness_resolveeffectivestock"
     },
@@ -2309,7 +2269,7 @@
       "source_file": "src/core/stockFreshness.ts",
       "source_location": "L40",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "formatfreshnesstimestamp()",
       "id": "src_core_stockfreshness_formatfreshnesstimestamp"
     },
@@ -2319,7 +2279,7 @@
       "source_file": "src/pages/api/health.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 31,
+      "community": 44,
       "norm_label": "health.ts",
       "id": "src_pages_api_health"
     },
@@ -2329,7 +2289,7 @@
       "source_file": "src/pages/api/health.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 31,
+      "community": 44,
       "norm_label": "get()",
       "id": "src_pages_api_health_get"
     },
@@ -2339,7 +2299,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "tsconfig.json",
       "id": "tsconfig"
     },
@@ -2349,7 +2309,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L2",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "extends",
       "id": "tsconfig_extends"
     },
@@ -2359,7 +2319,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L2",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "astro/tsconfigs/strict",
       "id": "ref_astro_tsconfigs_strict"
     },
@@ -2369,7 +2329,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "compileroptions",
       "id": "tsconfig_compileroptions"
     },
@@ -2379,7 +2339,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L4",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "target",
       "id": "tsconfig_compileroptions_target"
     },
@@ -2389,7 +2349,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "module",
       "id": "tsconfig_compileroptions_module"
     },
@@ -2399,7 +2359,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "moduleresolution",
       "id": "tsconfig_compileroptions_moduleresolution"
     },
@@ -2409,7 +2369,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "jsx",
       "id": "tsconfig_compileroptions_jsx"
     },
@@ -2419,7 +2379,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L8",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "jsximportsource",
       "id": "tsconfig_compileroptions_jsximportsource"
     },
@@ -2429,7 +2389,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "strict",
       "id": "tsconfig_compileroptions_strict"
     },
@@ -2439,7 +2399,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "noimplicitany",
       "id": "tsconfig_compileroptions_noimplicitany"
     },
@@ -2449,7 +2409,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "skiplibcheck",
       "id": "tsconfig_compileroptions_skiplibcheck"
     },
@@ -2459,7 +2419,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "paths",
       "id": "tsconfig_compileroptions_paths"
     },
@@ -2469,7 +2429,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "include",
       "id": "tsconfig_include"
     },
@@ -2479,7 +2439,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "src/**/*.ts",
       "id": "ref_src_ts"
     },
@@ -2489,7 +2449,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "src/**/*.tsx",
       "id": "ref_src_tsx"
     },
@@ -2499,7 +2459,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "src/**/*.astro",
       "id": "ref_src_astro"
     },
@@ -2509,7 +2469,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "tests/**/*.ts",
       "id": "ref_tests_ts"
     },
@@ -2519,7 +2479,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "exclude",
       "id": "tsconfig_exclude"
     },
@@ -2529,7 +2489,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "node_modules",
       "id": "ref_node_modules"
     },
@@ -2539,7 +2499,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": "dist",
       "id": "ref_dist"
     },
@@ -2549,7 +2509,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 11,
+      "community": 10,
       "norm_label": ".astro",
       "id": "tsconfig_json_ref_astro"
     },
@@ -2559,7 +2519,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "contracts/stock.ts",
       "id": "src_contracts_stock"
     },
@@ -2569,7 +2529,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "stockstatus",
       "id": "src_contracts_stock_stockstatus"
     },
@@ -2579,7 +2539,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "packstockrecord",
       "id": "src_contracts_stock_packstockrecord"
     },
@@ -2589,7 +2549,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L18",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "effectivestockview",
       "id": "src_contracts_stock_effectivestockview"
     },
@@ -2599,7 +2559,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L30",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "stockupdateinput",
       "id": "src_contracts_stock_stockupdateinput"
     },
@@ -2609,7 +2569,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "stockupdateresult",
       "id": "src_contracts_stock_stockupdateresult"
     },
@@ -2619,7 +2579,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L41",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "stockbulkupdateitem",
       "id": "src_contracts_stock_stockbulkupdateitem"
     },
@@ -2629,7 +2589,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L48",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "stockbulkupdateresult",
       "id": "src_contracts_stock_stockbulkupdateresult"
     },
@@ -2639,7 +2599,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L59",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "stockauditentry",
       "id": "src_contracts_stock_stockauditentry"
     },
@@ -2649,7 +2609,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L70",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "farmerenquirystatus",
       "id": "src_contracts_stock_farmerenquirystatus"
     },
@@ -2659,7 +2619,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L72",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "farmerenquiry",
       "id": "src_contracts_stock_farmerenquiry"
     },
@@ -2669,7 +2629,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L82",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "farmerenquiryinput",
       "id": "src_contracts_stock_farmerenquiryinput"
     },
@@ -2679,7 +2639,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L90",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "farmerenquirycreateresult",
       "id": "src_contracts_stock_farmerenquirycreateresult"
     },
@@ -2689,7 +2649,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L94",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "farmerenquirylistresult",
       "id": "src_contracts_stock_farmerenquirylistresult"
     },
@@ -2699,7 +2659,7 @@
       "source_file": "src/contracts/stock.ts",
       "source_location": "L98",
       "_origin": "ast",
-      "community": 12,
+      "community": 11,
       "norm_label": "farmerenquiryupdateresult",
       "id": "src_contracts_stock_farmerenquiryupdateresult"
     },
@@ -2709,7 +2669,7 @@
       "source_file": "src/core/calculators/compatibility.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "compatibility.ts",
       "id": "src_core_calculators_compatibility"
     },
@@ -2719,7 +2679,7 @@
       "source_file": "src/core/calculators/compatibility.ts",
       "source_location": "L19",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "checktankmixcompatibility()",
       "id": "src_core_calculators_compatibility_checktankmixcompatibility"
     },
@@ -2729,7 +2689,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "compatibilitypure.ts",
       "id": "src_core_calculators_compatibilitypure"
     },
@@ -2739,7 +2699,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "standard_wales_mixing_order",
       "id": "src_core_calculators_compatibilitypure_standard_wales_mixing_order"
     },
@@ -2749,7 +2709,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L35",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "chem_class_labels",
       "id": "src_core_calculators_compatibilitypure_chem_class_labels"
     },
@@ -2759,7 +2719,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L55",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "phosphate_tokens",
       "id": "src_core_calculators_compatibilitypure_phosphate_tokens"
     },
@@ -2769,7 +2729,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L66",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "sulphate_tokens",
       "id": "src_core_calculators_compatibilitypure_sulphate_tokens"
     },
@@ -2779,7 +2739,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L75",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "bio_tokens",
       "id": "src_core_calculators_compatibilitypure_bio_tokens"
     },
@@ -2789,7 +2749,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L87",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "classifyfertilizerorconditioner()",
       "id": "src_core_calculators_compatibilitypure_classifyfertilizerorconditioner"
     },
@@ -2799,7 +2759,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L105",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "classifyproduct()",
       "id": "src_core_calculators_compatibilitypure_classifyproduct"
     },
@@ -2809,7 +2769,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L125",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "getwalesbucket()",
       "id": "src_core_calculators_compatibilitypure_getwalesbucket"
     },
@@ -2819,7 +2779,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L133",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "compatibilityrule",
       "id": "src_core_calculators_compatibilitypure_compatibilityrule"
     },
@@ -2829,7 +2789,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L142",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "compatibility_rules",
       "id": "src_core_calculators_compatibilitypure_compatibility_rules"
     },
@@ -2839,7 +2799,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L224",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "evaluateenvironmentcautions()",
       "id": "src_core_calculators_compatibilitypure_evaluateenvironmentcautions"
     },
@@ -2849,7 +2809,7 @@
       "source_file": "src/core/calculators/compatibilityPure.ts",
       "source_location": "L254",
       "_origin": "ast",
-      "community": 14,
+      "community": 13,
       "norm_label": "checktankmixcompatibilitywithcatalog()",
       "id": "src_core_calculators_compatibilitypure_checktankmixcompatibilitywithcatalog"
     },
@@ -2919,7 +2879,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "run-e2e.mjs",
       "id": "tests_e2e_run_e2e"
     },
@@ -2929,7 +2889,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "__filename",
       "id": "tests_e2e_run_e2e_filename"
     },
@@ -2939,7 +2899,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "__dirname",
       "id": "tests_e2e_run_e2e_dirname"
     },
@@ -2949,7 +2909,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L8",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "reporoot",
       "id": "tests_e2e_run_e2e_reporoot"
     },
@@ -2959,7 +2919,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "rawargs",
       "id": "tests_e2e_run_e2e_rawargs"
     },
@@ -2969,7 +2929,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "hasskipbuildflag",
       "id": "tests_e2e_run_e2e_hasskipbuildflag"
     },
@@ -2979,7 +2939,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "forwardedargs",
       "id": "tests_e2e_run_e2e_forwardedargs"
     },
@@ -2989,7 +2949,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "serverentrypath",
       "id": "tests_e2e_run_e2e_serverentrypath"
     },
@@ -2999,7 +2959,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L38",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "tierfiles",
       "id": "tests_e2e_run_e2e_tierfiles"
     },
@@ -3009,7 +2969,7 @@
       "source_file": "tests/e2e/run-e2e.mjs",
       "source_location": "L46",
       "_origin": "ast",
-      "community": 17,
+      "community": 16,
       "norm_label": "testresult",
       "id": "tests_e2e_run_e2e_testresult"
     },
@@ -3029,7 +2989,7 @@
       "source_file": "src/components/StockBadge.astro",
       "confidence": "EXTRACTED",
       "_origin": "ast",
-      "community": 33,
+      "community": 48,
       "norm_label": "./stockbadge.astro",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_stockbadge_astro"
     },
@@ -3039,7 +2999,7 @@
       "source_file": "src/components/islands/CompatibilityCheckerIsland.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "compatibilitycheckerisland.tsx",
       "id": "src_components_islands_compatibilitycheckerisland"
     },
@@ -3049,7 +3009,7 @@
       "source_file": "src/components/islands/CompatibilityCheckerIsland.tsx",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "props",
       "id": "src_components_islands_compatibilitycheckerisland_props"
     },
@@ -3059,7 +3019,7 @@
       "source_file": "src/components/islands/CompatibilityCheckerIsland.tsx",
       "source_location": "L18",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "compatibilitycheckerisland()",
       "id": "src_components_islands_compatibilitycheckerisland_compatibilitycheckerisland"
     },
@@ -3799,7 +3759,7 @@
       "source_file": "src/core/compliance.ts",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 0,
+      "community": 6,
       "norm_label": "national_banned_actives",
       "id": "src_core_compliance_national_banned_actives"
     },
@@ -4049,7 +4009,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampuraagronomy.ts",
       "id": "src_data_ajjampuraagronomy"
     },
@@ -4059,7 +4019,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampurasoilid",
       "id": "src_data_ajjampuraagronomy_ajjampurasoilid"
     },
@@ -4069,7 +4029,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampuragapid",
       "id": "src_data_ajjampuraagronomy_ajjampuragapid"
     },
@@ -4079,7 +4039,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampuraseasonkey",
       "id": "src_data_ajjampuraagronomy_ajjampuraseasonkey"
     },
@@ -4089,7 +4049,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampurasoilprofile",
       "id": "src_data_ajjampuraagronomy_ajjampurasoilprofile"
     },
@@ -4099,7 +4059,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "shcmatcherrule",
       "id": "src_data_ajjampuraagronomy_shcmatcherrule"
     },
@@ -4109,7 +4069,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L34",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampuragapcollection",
       "id": "src_data_ajjampuraagronomy_ajjampuragapcollection"
     },
@@ -4119,7 +4079,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L43",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampuraseasonalbanner",
       "id": "src_data_ajjampuraagronomy_ajjampuraseasonalbanner"
     },
@@ -4129,7 +4089,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L53",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampura_soil_profiles",
       "id": "src_data_ajjampuraagronomy_ajjampura_soil_profiles"
     },
@@ -4139,7 +4099,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L143",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "shc_matcher_rules",
       "id": "src_data_ajjampuraagronomy_shc_matcher_rules"
     },
@@ -4149,7 +4109,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L212",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampura_gap_collections",
       "id": "src_data_ajjampuraagronomy_ajjampura_gap_collections"
     },
@@ -4159,7 +4119,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L318",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampura_seasonal_banners",
       "id": "src_data_ajjampuraagronomy_ajjampura_seasonal_banners"
     },
@@ -4169,7 +4129,7 @@
       "source_file": "src/data/ajjampuraAgronomy.ts",
       "source_location": "L387",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "getactiveajjampuraseason()",
       "id": "src_data_ajjampuraagronomy_getactiveajjampuraseason"
     },
@@ -4249,7 +4209,7 @@
       "source_file": "src/data/products.ts",
       "source_location": "L1154",
       "_origin": "ast",
-      "community": 7,
+      "community": 0,
       "norm_label": "products",
       "id": "src_data_products_products"
     },
@@ -4279,7 +4239,7 @@
       "source_file": "src/data/storeProfile.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "storeprofile.ts",
       "id": "src_data_storeprofile"
     },
@@ -4289,7 +4249,7 @@
       "source_file": "src/data/storeProfile.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "store_profile",
       "id": "src_data_storeprofile_store_profile"
     },
@@ -4299,7 +4259,7 @@
       "source_file": "src/data/storeProfile.ts",
       "source_location": "L75",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampura_catchment_villages",
       "id": "src_data_storeprofile_ajjampura_catchment_villages"
     },
@@ -4309,7 +4269,7 @@
       "source_file": "src/data/storeProfile.ts",
       "source_location": "L87",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "authorized_brands",
       "id": "src_data_storeprofile_authorized_brands"
     },
@@ -4319,7 +4279,7 @@
       "source_file": "src/data/storeProfile.ts",
       "source_location": "L104",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "buildwhatsappurl()",
       "id": "src_data_storeprofile_buildwhatsappurl"
     },
@@ -4329,7 +4289,7 @@
       "source_file": "src/data/storeProfile.ts",
       "source_location": "L108",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "builddirectionsurl()",
       "id": "src_data_storeprofile_builddirectionsurl"
     },
@@ -4339,7 +4299,7 @@
       "source_file": "src/data/storeProfile.ts",
       "source_location": "L70",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "todo: replace remaining placeholders (phone, exact plus code, licences, and exac",
       "id": "src_data_storeprofile_rationale_70"
     },
@@ -4349,7 +4309,7 @@
       "source_file": "src/data/taxonomy.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "taxonomy.ts",
       "id": "src_data_taxonomy"
     },
@@ -4359,7 +4319,7 @@
       "source_file": "src/data/taxonomy.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "divisions",
       "id": "src_data_taxonomy_divisions"
     },
@@ -4369,7 +4329,7 @@
       "source_file": "src/data/taxonomy.ts",
       "source_location": "L34",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "subcategories",
       "id": "src_data_taxonomy_subcategories"
     },
@@ -4379,7 +4339,7 @@
       "source_file": "src/data/zones.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 30,
+      "community": 43,
       "norm_label": "zones.ts",
       "id": "src_data_zones"
     },
@@ -4389,7 +4349,7 @@
       "source_file": "src/data/zones.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 30,
+      "community": 43,
       "norm_label": "karnataka_zones",
       "id": "src_data_zones_karnataka_zones"
     },
@@ -4399,7 +4359,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "stockrepository.ts",
       "id": "src_server_stockrepository"
     },
@@ -4409,7 +4369,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L24",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "valid_statuses",
       "id": "src_server_stockrepository_valid_statuses"
     },
@@ -4419,7 +4379,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L31",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "valid_enquiry_statuses",
       "id": "src_server_stockrepository_valid_enquiry_statuses"
     },
@@ -4429,7 +4389,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L35",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "packstockrow",
       "id": "src_server_stockrepository_packstockrow"
     },
@@ -4439,7 +4399,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L44",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "stockauditrow",
       "id": "src_server_stockrepository_stockauditrow"
     },
@@ -4449,7 +4409,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L55",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "farmerenquiryrow",
       "id": "src_server_stockrepository_farmerenquiryrow"
     },
@@ -4459,7 +4419,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L65",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "getdbpath()",
       "id": "src_server_stockrepository_getdbpath"
     },
@@ -4469,7 +4429,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L73",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "syncseedskus()",
       "id": "src_server_stockrepository_syncseedskus"
     },
@@ -4479,7 +4439,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L103",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "getdb()",
       "id": "src_server_stockrepository_getdb"
     },
@@ -4489,7 +4449,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L144",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "rowtorecord()",
       "id": "src_server_stockrepository_rowtorecord"
     },
@@ -4499,7 +4459,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L155",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "rowtoauditentry()",
       "id": "src_server_stockrepository_rowtoauditentry"
     },
@@ -4509,7 +4469,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L168",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "rowtoenquiry()",
       "id": "src_server_stockrepository_rowtoenquiry"
     },
@@ -4519,7 +4479,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L180",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "findproductidforsku()",
       "id": "src_server_stockrepository_findproductidforsku"
     },
@@ -4529,7 +4489,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L185",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "upsertskuandaudit()",
       "id": "src_server_stockrepository_upsertskuandaudit"
     },
@@ -4539,7 +4499,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L233",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "escapecsvcell()",
       "id": "src_server_stockrepository_escapecsvcell"
     },
@@ -4549,7 +4509,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L242",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "isvalidadminpin()",
       "id": "src_server_stockrepository_isvalidadminpin"
     },
@@ -4559,7 +4519,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L247",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "getalleffectivestock()",
       "id": "src_server_stockrepository_getalleffectivestock"
     },
@@ -4569,7 +4529,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L253",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "geteffectivestockmap()",
       "id": "src_server_stockrepository_geteffectivestockmap"
     },
@@ -4579,7 +4539,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L261",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "getproducteffectivestock()",
       "id": "src_server_stockrepository_getproducteffectivestock"
     },
@@ -4589,7 +4549,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L269",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "updatepackstock()",
       "id": "src_server_stockrepository_updatepackstock"
     },
@@ -4599,7 +4559,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L301",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "bulkupdatepackstock()",
       "id": "src_server_stockrepository_bulkupdatepackstock"
     },
@@ -4609,7 +4569,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L346",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "getstockauditlog()",
       "id": "src_server_stockrepository_getstockauditlog"
     },
@@ -4619,7 +4579,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L356",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "exportstocksnapshot()",
       "id": "src_server_stockrepository_exportstocksnapshot"
     },
@@ -4629,7 +4589,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L384",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "createfarmerenquiry()",
       "id": "src_server_stockrepository_createfarmerenquiry"
     },
@@ -4639,7 +4599,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L411",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "listfarmerenquiries()",
       "id": "src_server_stockrepository_listfarmerenquiries"
     },
@@ -4649,7 +4609,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L424",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "updatefarmerenquirystatus()",
       "id": "src_server_stockrepository_updatefarmerenquirystatus"
     },
@@ -4659,7 +4619,7 @@
       "source_file": "src/server/stockRepository.ts",
       "source_location": "L355",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "rfc-4180",
       "id": "docref_rfc_4180"
     },
@@ -4669,7 +4629,7 @@
       "source_file": "tests/ajjampura-agronomy.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 10,
+      "community": 9,
       "norm_label": "ajjampura-agronomy.test.ts",
       "id": "tests_ajjampura_agronomy_test"
     },
@@ -4689,7 +4649,7 @@
       "source_file": "tests/compliance-stock.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "compliance-stock.test.ts",
       "id": "tests_compliance_stock_test"
     },
@@ -4699,7 +4659,7 @@
       "source_file": "tests/compliance-stock.test.ts",
       "source_location": "L24",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "baseproduct",
       "id": "tests_compliance_stock_test_baseproduct"
     },
@@ -5189,7 +5149,7 @@
       "source_file": "tests/routes-and-budget.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "routes-and-budget.test.ts",
       "id": "tests_routes_and_budget_test"
     },
@@ -5199,7 +5159,7 @@
       "source_file": "tests/routes-and-budget.test.ts",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "collectfiles()",
       "id": "tests_routes_and_budget_test_collectfiles"
     },
@@ -5209,59 +5169,9 @@
       "source_file": "tests/e2e/harness.ts",
       "source_location": "L471",
       "_origin": "ast",
-      "community": 35,
+      "community": 52,
       "norm_label": "extractanchorlinks",
       "id": "tests_e2e_harness_extractanchorlinks"
-    },
-    {
-      "label": "about.astro",
-      "file_type": "code",
-      "source_file": "src/pages/about.astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 15,
-      "norm_label": "about.astro",
-      "id": "src_pages_about"
-    },
-    {
-      "label": "stock.astro",
-      "file_type": "code",
-      "source_file": "src/pages/admin/stock.astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 25,
-      "norm_label": "stock.astro",
-      "id": "src_pages_admin_stock"
-    },
-    {
-      "label": "locale",
-      "file_type": "code",
-      "source_file": "src/pages/admin/stock.astro",
-      "source_location": "L9",
-      "_origin": "ast",
-      "community": 25,
-      "norm_label": "locale",
-      "id": "src_pages_admin_stock_locale"
-    },
-    {
-      "label": "compliantProducts",
-      "file_type": "code",
-      "source_file": "src/pages/admin/stock.astro",
-      "source_location": "L10",
-      "_origin": "ast",
-      "community": 25,
-      "norm_label": "compliantproducts",
-      "id": "src_pages_admin_stock_compliantproducts"
-    },
-    {
-      "label": "stockMap",
-      "file_type": "code",
-      "source_file": "src/pages/admin/stock.astro",
-      "source_location": "L11",
-      "_origin": "ast",
-      "community": 25,
-      "norm_label": "stockmap",
-      "id": "src_pages_admin_stock_stockmap"
     },
     {
       "label": "api/stock.ts",
@@ -5269,7 +5179,7 @@
       "source_file": "src/pages/api/stock.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 32,
+      "community": 45,
       "norm_label": "api/stock.ts",
       "id": "src_pages_api_stock"
     },
@@ -5279,159 +5189,19 @@
       "source_file": "src/pages/api/stock.ts",
       "source_location": "L4",
       "_origin": "ast",
-      "community": 32,
+      "community": 45,
       "norm_label": "get()",
       "id": "src_pages_api_stock_get"
     },
     {
-      "label": "[tool].astro",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 21,
-      "norm_label": "[tool].astro",
-      "id": "src_pages_calculators_tool"
-    },
-    {
-      "label": "[]",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L10",
-      "_origin": "ast",
-      "community": 21,
-      "norm_label": "[]",
-      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_tool"
-    },
-    {
-      "label": "getStaticPaths()",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L12",
-      "_origin": "ast",
-      "community": 21,
-      "norm_label": "getstaticpaths()",
-      "id": "src_pages_calculators_tool_getstaticpaths"
-    },
-    {
-      "label": "locale",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L18",
-      "_origin": "ast",
-      "community": 21,
-      "norm_label": "locale",
-      "id": "src_pages_calculators_tool_locale"
-    },
-    {
-      "label": "compliantProducts",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L32",
-      "_origin": "ast",
-      "community": 21,
-      "norm_label": "compliantproducts",
-      "id": "src_pages_calculators_tool_compliantproducts"
-    },
-    {
-      "label": "stockMap",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L33",
-      "_origin": "ast",
-      "community": 21,
-      "norm_label": "stockmap",
-      "id": "src_pages_calculators_tool_stockmap"
-    },
-    {
-      "label": "compatibility.astro",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 26,
-      "norm_label": "compatibility.astro",
-      "id": "src_pages_calculators_compatibility"
-    },
-    {
-      "label": "locale",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "source_location": "L9",
-      "_origin": "ast",
-      "community": 26,
-      "norm_label": "locale",
-      "id": "src_pages_calculators_compatibility_locale"
-    },
-    {
-      "label": "compliantProducts",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "source_location": "L10",
-      "_origin": "ast",
-      "community": 26,
-      "norm_label": "compliantproducts",
-      "id": "src_pages_calculators_compatibility_compliantproducts"
-    },
-    {
-      "label": "compatOptions",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "source_location": "L11",
-      "_origin": "ast",
-      "community": 26,
-      "norm_label": "compatoptions",
-      "id": "src_pages_calculators_compatibility_compatoptions"
-    },
-    {
-      "label": "calculators/index.astro",
+      "label": "pages/calculators/index.astro",
       "file_type": "code",
       "source_file": "src/pages/calculators/index.astro",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 34,
-      "norm_label": "calculators/index.astro",
+      "community": 50,
+      "norm_label": "pages/calculators/index.astro",
       "id": "src_pages_calculators_index"
-    },
-    {
-      "label": "results.astro",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/results.astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "results.astro",
-      "id": "src_pages_calculators_results"
-    },
-    {
-      "label": "locale",
-      "file_type": "code",
-      "source_file": "src/pages/calculators/results.astro",
-      "source_location": "L6",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "locale",
-      "id": "src_pages_calculators_results_locale"
-    },
-    {
-      "label": "[crop].astro",
-      "file_type": "code",
-      "source_file": "src/pages/crops/[crop].astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 15,
-      "norm_label": "[crop].astro",
-      "id": "src_pages_crops_crop"
-    },
-    {
-      "label": "getStaticPaths()",
-      "file_type": "code",
-      "source_file": "src/pages/crops/[crop].astro",
-      "source_location": "L11",
-      "_origin": "ast",
-      "community": 15,
-      "norm_label": "getstaticpaths()",
-      "id": "src_pages_crops_crop_getstaticpaths"
     },
     {
       "label": "../components/ProductCard.astro",
@@ -5439,39 +5209,9 @@
       "source_file": "src/components/ProductCard.astro",
       "confidence": "EXTRACTED",
       "_origin": "ast",
-      "community": 15,
+      "community": 46,
       "norm_label": "../components/productcard.astro",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_productcard_astro"
-    },
-    {
-      "label": "crops/index.astro",
-      "file_type": "code",
-      "source_file": "src/pages/crops/index.astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "crops/index.astro",
-      "id": "src_pages_crops_index"
-    },
-    {
-      "label": "t()",
-      "file_type": "code",
-      "source_file": "src/pages/crops/index.astro",
-      "source_location": "L122",
-      "_origin": "ast",
-      "community": 16,
-      "norm_label": "t()",
-      "id": "src_pages_crops_index_t"
-    },
-    {
-      "label": "pages/index.astro",
-      "file_type": "code",
-      "source_file": "src/pages/index.astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 15,
-      "norm_label": "pages/index.astro",
-      "id": "src_pages_index"
     },
     {
       "label": "../components/SeasonalBanner.astro",
@@ -5479,79 +5219,9 @@
       "source_file": "src/components/SeasonalBanner.astro",
       "confidence": "EXTRACTED",
       "_origin": "ast",
-      "community": 15,
+      "community": 47,
       "norm_label": "../components/seasonalbanner.astro",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_seasonalbanner_astro"
-    },
-    {
-      "label": "problems/index.astro",
-      "file_type": "code",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 23,
-      "norm_label": "problems/index.astro",
-      "id": "src_pages_problems_index"
-    },
-    {
-      "label": "locale",
-      "file_type": "code",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L13",
-      "_origin": "ast",
-      "community": 23,
-      "norm_label": "locale",
-      "id": "src_pages_problems_index_locale"
-    },
-    {
-      "label": "compliantProducts",
-      "file_type": "code",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L18",
-      "_origin": "ast",
-      "community": 23,
-      "norm_label": "compliantproducts",
-      "id": "src_pages_problems_index_compliantproducts"
-    },
-    {
-      "label": "stockMap",
-      "file_type": "code",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L19",
-      "_origin": "ast",
-      "community": 23,
-      "norm_label": "stockmap",
-      "id": "src_pages_problems_index_stockmap"
-    },
-    {
-      "label": "filteredProblems",
-      "file_type": "code",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L21",
-      "_origin": "ast",
-      "community": 23,
-      "norm_label": "filteredproblems",
-      "id": "src_pages_problems_index_filteredproblems"
-    },
-    {
-      "label": "[slug].astro",
-      "file_type": "code",
-      "source_file": "src/pages/products/[category]/[slug].astro",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 28,
-      "norm_label": "[slug].astro",
-      "id": "src_pages_products_category_slug"
-    },
-    {
-      "label": "getStaticPaths()",
-      "file_type": "code",
-      "source_file": "src/pages/products/[category]/[slug].astro",
-      "source_location": "L12",
-      "_origin": "ast",
-      "community": 28,
-      "norm_label": "getstaticpaths()",
-      "id": "src_pages_products_category_slug_getstaticpaths"
     },
     {
       "label": "../../../components/ToxicityDiamond.astro",
@@ -5559,129 +5229,499 @@
       "source_file": "src/components/ToxicityDiamond.astro",
       "confidence": "EXTRACTED",
       "_origin": "ast",
-      "community": 28,
+      "community": 49,
       "norm_label": "../../../components/toxicitydiamond.astro",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_toxicitydiamond_astro"
     },
     {
-      "label": "[category]/index.astro",
+      "label": "sw.js",
       "file_type": "code",
-      "source_file": "src/pages/products/[category]/index.astro",
+      "source_file": "public/sw.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 15,
-      "norm_label": "[category]/index.astro",
-      "id": "src_pages_products_category_index"
+      "community": 22,
+      "norm_label": "sw.js",
+      "id": "public_sw"
     },
     {
-      "label": "getStaticPaths()",
+      "label": "BASE",
       "file_type": "code",
-      "source_file": "src/pages/products/[category]/index.astro",
+      "source_file": "public/sw.js",
+      "source_location": "L2",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "base",
+      "id": "public_sw_base"
+    },
+    {
+      "label": "withSwBase()",
+      "file_type": "code",
+      "source_file": "public/sw.js",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "withswbase()",
+      "id": "public_sw_withswbase"
+    },
+    {
+      "label": "PRECACHE_ROUTES",
+      "file_type": "code",
+      "source_file": "public/sw.js",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "precache_routes",
+      "id": "public_sw_precache_routes"
+    },
+    {
+      "label": "PRECACHE_URLS",
+      "file_type": "code",
+      "source_file": "public/sw.js",
+      "source_location": "L27",
+      "_origin": "ast",
+      "community": 22,
+      "norm_label": "precache_urls",
+      "id": "public_sw_precache_urls"
+    },
+    {
+      "label": "AdminStockIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/AdminStockIsland.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 23,
+      "norm_label": "adminstockisland.tsx",
+      "id": "src_components_islands_adminstockisland"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "src/components/islands/AdminStockIsland.tsx",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 15,
-      "norm_label": "getstaticpaths()",
-      "id": "src_pages_products_category_index_getstaticpaths"
+      "community": 23,
+      "norm_label": "props",
+      "id": "src_components_islands_adminstockisland_props"
     },
     {
-      "label": "products/index.astro",
+      "label": "STATUSES",
       "file_type": "code",
-      "source_file": "src/pages/products/index.astro",
+      "source_file": "src/components/islands/AdminStockIsland.tsx",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 23,
+      "norm_label": "statuses",
+      "id": "src_components_islands_adminstockisland_statuses"
+    },
+    {
+      "label": "AdminStockIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/AdminStockIsland.tsx",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 23,
+      "norm_label": "adminstockisland()",
+      "id": "src_components_islands_adminstockisland_adminstockisland"
+    },
+    {
+      "label": "StockRowEditor()",
+      "file_type": "code",
+      "source_file": "src/components/islands/AdminStockIsland.tsx",
+      "source_location": "L296",
+      "_origin": "ast",
+      "community": 23,
+      "norm_label": "stockroweditor()",
+      "id": "src_components_islands_adminstockisland_stockroweditor"
+    },
+    {
+      "label": "CalculatorResultsIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 15,
-      "norm_label": "products/index.astro",
-      "id": "src_pages_products_index"
+      "community": 14,
+      "norm_label": "calculatorresultsisland.tsx",
+      "id": "src_components_islands_calculatorresultsisland"
     },
     {
-      "label": "soil-finder.astro",
+      "label": "Props",
       "file_type": "code",
-      "source_file": "src/pages/soil-finder.astro",
+      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 14,
+      "norm_label": "props",
+      "id": "src_components_islands_calculatorresultsisland_props"
+    },
+    {
+      "label": "StoredCalcPlan",
+      "file_type": "code",
+      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 14,
+      "norm_label": "storedcalcplan",
+      "id": "src_components_islands_calculatorresultsisland_storedcalcplan"
+    },
+    {
+      "label": "CalculatorResultsIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 14,
+      "norm_label": "calculatorresultsisland()",
+      "id": "src_components_islands_calculatorresultsisland_calculatorresultsisland"
+    },
+    {
+      "label": "CalculatorSuiteIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 16,
-      "norm_label": "soil-finder.astro",
-      "id": "src_pages_soil_finder"
+      "community": 20,
+      "norm_label": "calculatorsuiteisland.tsx",
+      "id": "src_components_islands_calculatorsuiteisland"
     },
     {
-      "label": "locale",
+      "label": "CalculatorToolId",
       "file_type": "code",
-      "source_file": "src/pages/soil-finder.astro",
-      "source_location": "L8",
+      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
+      "source_location": "L20",
       "_origin": "ast",
-      "community": 16,
-      "norm_label": "locale",
-      "id": "src_pages_soil_finder_locale"
+      "community": 20,
+      "norm_label": "calculatortoolid",
+      "id": "src_components_islands_calculatorsuiteisland_calculatortoolid"
     },
     {
-      "label": "compliantProducts",
+      "label": "Props",
       "file_type": "code",
-      "source_file": "src/pages/soil-finder.astro",
-      "source_location": "L9",
+      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
+      "source_location": "L27",
       "_origin": "ast",
-      "community": 16,
-      "norm_label": "compliantproducts",
-      "id": "src_pages_soil_finder_compliantproducts"
+      "community": 20,
+      "norm_label": "props",
+      "id": "src_components_islands_calculatorsuiteisland_props"
     },
     {
-      "label": "stock-check.astro",
+      "label": "TOOL_TABS",
       "file_type": "code",
-      "source_file": "src/pages/stock-check.astro",
+      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "tool_tabs",
+      "id": "src_components_islands_calculatorsuiteisland_tool_tabs"
+    },
+    {
+      "label": "AreaCompoundFields()",
+      "file_type": "code",
+      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
+      "source_location": "L45",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "areacompoundfields()",
+      "id": "src_components_islands_calculatorsuiteisland_areacompoundfields"
+    },
+    {
+      "label": "CalculatorSuiteIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
+      "source_location": "L104",
+      "_origin": "ast",
+      "community": 20,
+      "norm_label": "calculatorsuiteisland()",
+      "id": "src_components_islands_calculatorsuiteisland_calculatorsuiteisland"
+    },
+    {
+      "label": "EnquiryFormIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/EnquiryFormIsland.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 27,
-      "norm_label": "stock-check.astro",
-      "id": "src_pages_stock_check"
+      "community": 14,
+      "norm_label": "enquiryformisland.tsx",
+      "id": "src_components_islands_enquiryformisland"
     },
     {
-      "label": "locale",
+      "label": "Props",
       "file_type": "code",
-      "source_file": "src/pages/stock-check.astro",
-      "source_location": "L9",
+      "source_file": "src/components/islands/EnquiryFormIsland.tsx",
+      "source_location": "L6",
       "_origin": "ast",
-      "community": 27,
-      "norm_label": "locale",
-      "id": "src_pages_stock_check_locale"
+      "community": 14,
+      "norm_label": "props",
+      "id": "src_components_islands_enquiryformisland_props"
     },
     {
-      "label": "compliantProducts",
+      "label": "EnquiryFormIsland()",
       "file_type": "code",
-      "source_file": "src/pages/stock-check.astro",
+      "source_file": "src/components/islands/EnquiryFormIsland.tsx",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 14,
+      "norm_label": "enquiryformisland()",
+      "id": "src_components_islands_enquiryformisland_enquiryformisland"
+    },
+    {
+      "label": "LazyMapIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/LazyMapIsland.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 14,
+      "norm_label": "lazymapisland.tsx",
+      "id": "src_components_islands_lazymapisland"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "src/components/islands/LazyMapIsland.tsx",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 14,
+      "norm_label": "props",
+      "id": "src_components_islands_lazymapisland_props"
+    },
+    {
+      "label": "LazyMapIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/LazyMapIsland.tsx",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 27,
-      "norm_label": "compliantproducts",
-      "id": "src_pages_stock_check_compliantproducts"
+      "community": 14,
+      "norm_label": "lazymapisland()",
+      "id": "src_components_islands_lazymapisland_lazymapisland"
     },
     {
-      "label": "stockMap",
+      "label": "PackStockSelectorIsland.tsx",
       "file_type": "code",
-      "source_file": "src/pages/stock-check.astro",
-      "source_location": "L11",
-      "_origin": "ast",
-      "community": 27,
-      "norm_label": "stockmap",
-      "id": "src_pages_stock_check_stockmap"
-    },
-    {
-      "label": "visit-contact.astro",
-      "file_type": "code",
-      "source_file": "src/pages/visit-contact.astro",
+      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 16,
-      "norm_label": "visit-contact.astro",
-      "id": "src_pages_visit_contact"
+      "community": 24,
+      "norm_label": "packstockselectorisland.tsx",
+      "id": "src_components_islands_packstockselectorisland"
     },
     {
-      "label": "locale",
+      "label": "Props",
       "file_type": "code",
-      "source_file": "src/pages/visit-contact.astro",
-      "source_location": "L9",
+      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
+      "source_location": "L7",
       "_origin": "ast",
-      "community": 16,
-      "norm_label": "locale",
-      "id": "src_pages_visit_contact_locale"
+      "community": 24,
+      "norm_label": "props",
+      "id": "src_components_islands_packstockselectorisland_props"
+    },
+    {
+      "label": "BADGE_CLASSES",
+      "file_type": "code",
+      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": "badge_classes",
+      "id": "src_components_islands_packstockselectorisland_badge_classes"
+    },
+    {
+      "label": "STATUS_TEXT",
+      "file_type": "code",
+      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
+      "source_location": "L21",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": "status_text",
+      "id": "src_components_islands_packstockselectorisland_status_text"
+    },
+    {
+      "label": "PackStockSelectorIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 24,
+      "norm_label": "packstockselectorisland()",
+      "id": "src_components_islands_packstockselectorisland_packstockselectorisland"
+    },
+    {
+      "label": "SearchBarIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/SearchBarIsland.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 26,
+      "norm_label": "searchbarisland.tsx",
+      "id": "src_components_islands_searchbarisland"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "src/components/islands/SearchBarIsland.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 26,
+      "norm_label": "props",
+      "id": "src_components_islands_searchbarisland_props"
+    },
+    {
+      "label": "SpeechRecognitionLike",
+      "file_type": "code",
+      "source_file": "src/components/islands/SearchBarIsland.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "community": 26,
+      "norm_label": "speechrecognitionlike",
+      "id": "src_components_islands_searchbarisland_speechrecognitionlike"
+    },
+    {
+      "label": "SearchBarIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/SearchBarIsland.tsx",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 26,
+      "norm_label": "searchbarisland()",
+      "id": "src_components_islands_searchbarisland_searchbarisland"
+    },
+    {
+      "label": "SoilCropFinderIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "soilcropfinderisland.tsx",
+      "id": "src_components_islands_soilcropfinderisland"
+    },
+    {
+      "label": "SlimFinderCrop",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "slimfindercrop",
+      "id": "src_components_islands_soilcropfinderisland_slimfindercrop"
+    },
+    {
+      "label": "SlimFinderProduct",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "slimfinderproduct",
+      "id": "src_components_islands_soilcropfinderisland_slimfinderproduct"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "props",
+      "id": "src_components_islands_soilcropfinderisland_props"
+    },
+    {
+      "label": "FINDER_CROPS",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L35",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "finder_crops",
+      "id": "src_components_islands_soilcropfinderisland_finder_crops"
+    },
+    {
+      "label": "CROP_SOIL_EXTRA_PRODUCTS",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L50",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "crop_soil_extra_products",
+      "id": "src_components_islands_soilcropfinderisland_crop_soil_extra_products"
+    },
+    {
+      "label": "SOIL_STYLES",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L65",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "soil_styles",
+      "id": "src_components_islands_soilcropfinderisland_soil_styles"
+    },
+    {
+      "label": "SoilCropFinderIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
+      "source_location": "L71",
+      "_origin": "ast",
+      "community": 17,
+      "norm_label": "soilcropfinderisland()",
+      "id": "src_components_islands_soilcropfinderisland_soilcropfinderisland"
+    },
+    {
+      "label": "StockCheckerIsland.tsx",
+      "file_type": "code",
+      "source_file": "src/components/islands/StockCheckerIsland.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "stockcheckerisland.tsx",
+      "id": "src_components_islands_stockcheckerisland"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "src/components/islands/StockCheckerIsland.tsx",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "props",
+      "id": "src_components_islands_stockcheckerisland_props"
+    },
+    {
+      "label": "QUICK_CHIPS",
+      "file_type": "code",
+      "source_file": "src/components/islands/StockCheckerIsland.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "quick_chips",
+      "id": "src_components_islands_stockcheckerisland_quick_chips"
+    },
+    {
+      "label": "BADGE_CLASS",
+      "file_type": "code",
+      "source_file": "src/components/islands/StockCheckerIsland.tsx",
+      "source_location": "L27",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "badge_class",
+      "id": "src_components_islands_stockcheckerisland_badge_class"
+    },
+    {
+      "label": "BADGE_LABEL",
+      "file_type": "code",
+      "source_file": "src/components/islands/StockCheckerIsland.tsx",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "badge_label",
+      "id": "src_components_islands_stockcheckerisland_badge_label"
+    },
+    {
+      "label": "StockCheckerIsland()",
+      "file_type": "code",
+      "source_file": "src/components/islands/StockCheckerIsland.tsx",
+      "source_location": "L41",
+      "_origin": "ast",
+      "community": 21,
+      "norm_label": "stockcheckerisland()",
+      "id": "src_components_islands_stockcheckerisland_stockcheckerisland"
     },
     {
       "label": "astro.config.mjs",
@@ -5690,7 +5730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "astro_config",
-      "community": 29,
+      "community": 27,
       "norm_label": "astro.config.mjs"
     },
     {
@@ -5700,498 +5740,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "astro_config_prefixstatichtmlwithbase",
-      "community": 29,
+      "community": 27,
       "norm_label": "prefixstatichtmlwithbase()"
-    },
-    {
-      "label": "sw.js",
-      "file_type": "code",
-      "source_file": "public/sw.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "public_sw",
-      "community": 22,
-      "norm_label": "sw.js"
-    },
-    {
-      "label": "BASE",
-      "file_type": "code",
-      "source_file": "public/sw.js",
-      "source_location": "L2",
-      "_origin": "ast",
-      "id": "public_sw_base",
-      "community": 22,
-      "norm_label": "base"
-    },
-    {
-      "label": "withSwBase()",
-      "file_type": "code",
-      "source_file": "public/sw.js",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "public_sw_withswbase",
-      "community": 22,
-      "norm_label": "withswbase()"
-    },
-    {
-      "label": "PRECACHE_ROUTES",
-      "file_type": "code",
-      "source_file": "public/sw.js",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "public_sw_precache_routes",
-      "community": 22,
-      "norm_label": "precache_routes"
-    },
-    {
-      "label": "PRECACHE_URLS",
-      "file_type": "code",
-      "source_file": "public/sw.js",
-      "source_location": "L27",
-      "_origin": "ast",
-      "id": "public_sw_precache_urls",
-      "community": 22,
-      "norm_label": "precache_urls"
-    },
-    {
-      "label": "AdminStockIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/AdminStockIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_adminstockisland",
-      "community": 4,
-      "norm_label": "adminstockisland.tsx"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/AdminStockIsland.tsx",
-      "source_location": "L13",
-      "_origin": "ast",
-      "id": "src_components_islands_adminstockisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "STATUSES",
-      "file_type": "code",
-      "source_file": "src/components/islands/AdminStockIsland.tsx",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "src_components_islands_adminstockisland_statuses",
-      "community": 4,
-      "norm_label": "statuses"
-    },
-    {
-      "label": "AdminStockIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/AdminStockIsland.tsx",
-      "source_location": "L26",
-      "_origin": "ast",
-      "id": "src_components_islands_adminstockisland_adminstockisland",
-      "community": 4,
-      "norm_label": "adminstockisland()"
-    },
-    {
-      "label": "StockRowEditor()",
-      "file_type": "code",
-      "source_file": "src/components/islands/AdminStockIsland.tsx",
-      "source_location": "L296",
-      "_origin": "ast",
-      "id": "src_components_islands_adminstockisland_stockroweditor",
-      "community": 4,
-      "norm_label": "stockroweditor()"
-    },
-    {
-      "label": "CalculatorResultsIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorresultsisland",
-      "community": 4,
-      "norm_label": "calculatorresultsisland.tsx"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
-      "source_location": "L12",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorresultsisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "StoredCalcPlan",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorresultsisland_storedcalcplan",
-      "community": 4,
-      "norm_label": "storedcalcplan"
-    },
-    {
-      "label": "CalculatorResultsIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorResultsIsland.tsx",
-      "source_location": "L26",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorresultsisland_calculatorresultsisland",
-      "community": 4,
-      "norm_label": "calculatorresultsisland()"
-    },
-    {
-      "label": "CalculatorSuiteIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorsuiteisland",
-      "community": 4,
-      "norm_label": "calculatorsuiteisland.tsx"
-    },
-    {
-      "label": "CalculatorToolId",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
-      "source_location": "L20",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorsuiteisland_calculatortoolid",
-      "community": 4,
-      "norm_label": "calculatortoolid"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
-      "source_location": "L27",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorsuiteisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "TOOL_TABS",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
-      "source_location": "L37",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorsuiteisland_tool_tabs",
-      "community": 4,
-      "norm_label": "tool_tabs"
-    },
-    {
-      "label": "AreaCompoundFields()",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
-      "source_location": "L45",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorsuiteisland_areacompoundfields",
-      "community": 4,
-      "norm_label": "areacompoundfields()"
-    },
-    {
-      "label": "CalculatorSuiteIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/CalculatorSuiteIsland.tsx",
-      "source_location": "L104",
-      "_origin": "ast",
-      "id": "src_components_islands_calculatorsuiteisland_calculatorsuiteisland",
-      "community": 4,
-      "norm_label": "calculatorsuiteisland()"
-    },
-    {
-      "label": "EnquiryFormIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/EnquiryFormIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_enquiryformisland",
-      "community": 4,
-      "norm_label": "enquiryformisland.tsx"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/EnquiryFormIsland.tsx",
-      "source_location": "L6",
-      "_origin": "ast",
-      "id": "src_components_islands_enquiryformisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "EnquiryFormIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/EnquiryFormIsland.tsx",
-      "source_location": "L12",
-      "_origin": "ast",
-      "id": "src_components_islands_enquiryformisland_enquiryformisland",
-      "community": 4,
-      "norm_label": "enquiryformisland()"
-    },
-    {
-      "label": "LazyMapIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/LazyMapIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_lazymapisland",
-      "community": 4,
-      "norm_label": "lazymapisland.tsx"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/LazyMapIsland.tsx",
-      "source_location": "L6",
-      "_origin": "ast",
-      "id": "src_components_islands_lazymapisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "LazyMapIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/LazyMapIsland.tsx",
-      "source_location": "L10",
-      "_origin": "ast",
-      "id": "src_components_islands_lazymapisland_lazymapisland",
-      "community": 4,
-      "norm_label": "lazymapisland()"
-    },
-    {
-      "label": "PackStockSelectorIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_packstockselectorisland",
-      "community": 4,
-      "norm_label": "packstockselectorisland.tsx"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "src_components_islands_packstockselectorisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "BADGE_CLASSES",
-      "file_type": "code",
-      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "src_components_islands_packstockselectorisland_badge_classes",
-      "community": 4,
-      "norm_label": "badge_classes"
-    },
-    {
-      "label": "STATUS_TEXT",
-      "file_type": "code",
-      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
-      "source_location": "L21",
-      "_origin": "ast",
-      "id": "src_components_islands_packstockselectorisland_status_text",
-      "community": 4,
-      "norm_label": "status_text"
-    },
-    {
-      "label": "PackStockSelectorIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/PackStockSelectorIsland.tsx",
-      "source_location": "L28",
-      "_origin": "ast",
-      "id": "src_components_islands_packstockselectorisland_packstockselectorisland",
-      "community": 4,
-      "norm_label": "packstockselectorisland()"
-    },
-    {
-      "label": "SearchBarIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/SearchBarIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_searchbarisland",
-      "community": 4,
-      "norm_label": "searchbarisland.tsx"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/SearchBarIsland.tsx",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "src_components_islands_searchbarisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "SpeechRecognitionLike",
-      "file_type": "code",
-      "source_file": "src/components/islands/SearchBarIsland.tsx",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "src_components_islands_searchbarisland_speechrecognitionlike",
-      "community": 4,
-      "norm_label": "speechrecognitionlike"
-    },
-    {
-      "label": "SearchBarIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/SearchBarIsland.tsx",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "src_components_islands_searchbarisland_searchbarisland",
-      "community": 4,
-      "norm_label": "searchbarisland()"
-    },
-    {
-      "label": "SoilCropFinderIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland",
-      "community": 4,
-      "norm_label": "soilcropfinderisland.tsx"
-    },
-    {
-      "label": "SlimFinderCrop",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L10",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland_slimfindercrop",
-      "community": 4,
-      "norm_label": "slimfindercrop"
-    },
-    {
-      "label": "SlimFinderProduct",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L18",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland_slimfinderproduct",
-      "community": 4,
-      "norm_label": "slimfinderproduct"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L30",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "FINDER_CROPS",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L35",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland_finder_crops",
-      "community": 4,
-      "norm_label": "finder_crops"
-    },
-    {
-      "label": "CROP_SOIL_EXTRA_PRODUCTS",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L50",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland_crop_soil_extra_products",
-      "community": 4,
-      "norm_label": "crop_soil_extra_products"
-    },
-    {
-      "label": "SOIL_STYLES",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L65",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland_soil_styles",
-      "community": 4,
-      "norm_label": "soil_styles"
-    },
-    {
-      "label": "SoilCropFinderIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/SoilCropFinderIsland.tsx",
-      "source_location": "L71",
-      "_origin": "ast",
-      "id": "src_components_islands_soilcropfinderisland_soilcropfinderisland",
-      "community": 4,
-      "norm_label": "soilcropfinderisland()"
-    },
-    {
-      "label": "StockCheckerIsland.tsx",
-      "file_type": "code",
-      "source_file": "src/components/islands/StockCheckerIsland.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_components_islands_stockcheckerisland",
-      "community": 4,
-      "norm_label": "stockcheckerisland.tsx"
-    },
-    {
-      "label": "Props",
-      "file_type": "code",
-      "source_file": "src/components/islands/StockCheckerIsland.tsx",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "src_components_islands_stockcheckerisland_props",
-      "community": 4,
-      "norm_label": "props"
-    },
-    {
-      "label": "QUICK_CHIPS",
-      "file_type": "code",
-      "source_file": "src/components/islands/StockCheckerIsland.tsx",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "src_components_islands_stockcheckerisland_quick_chips",
-      "community": 4,
-      "norm_label": "quick_chips"
-    },
-    {
-      "label": "BADGE_CLASS",
-      "file_type": "code",
-      "source_file": "src/components/islands/StockCheckerIsland.tsx",
-      "source_location": "L27",
-      "_origin": "ast",
-      "id": "src_components_islands_stockcheckerisland_badge_class",
-      "community": 4,
-      "norm_label": "badge_class"
-    },
-    {
-      "label": "BADGE_LABEL",
-      "file_type": "code",
-      "source_file": "src/components/islands/StockCheckerIsland.tsx",
-      "source_location": "L34",
-      "_origin": "ast",
-      "id": "src_components_islands_stockcheckerisland_badge_label",
-      "community": 4,
-      "norm_label": "badge_label"
-    },
-    {
-      "label": "StockCheckerIsland()",
-      "file_type": "code",
-      "source_file": "src/components/islands/StockCheckerIsland.tsx",
-      "source_location": "L41",
-      "_origin": "ast",
-      "id": "src_components_islands_stockcheckerisland_stockcheckerisland",
-      "community": 4,
-      "norm_label": "stockcheckerisland()"
     },
     {
       "label": "basePath.ts",
@@ -6200,18 +5750,68 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_core_basepath",
-      "community": 4,
+      "community": 14,
       "norm_label": "basepath.ts"
+    },
+    {
+      "label": "STATIC_ASSET_PREFIXES",
+      "file_type": "code",
+      "source_file": "src/core/basePath.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "src_core_basepath_static_asset_prefixes",
+      "community": 14,
+      "norm_label": "static_asset_prefixes"
     },
     {
       "label": "withBase()",
       "file_type": "code",
       "source_file": "src/core/basePath.ts",
-      "source_location": "L9",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "src_core_basepath_withbase",
-      "community": 4,
+      "community": 14,
       "norm_label": "withbase()"
+    },
+    {
+      "label": "i18n.ts",
+      "file_type": "code",
+      "source_file": "src/core/i18n.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_core_i18n",
+      "community": 15,
+      "norm_label": "i18n.ts"
+    },
+    {
+      "label": "getLocaleFromCookieOrUrl()",
+      "file_type": "code",
+      "source_file": "src/core/i18n.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_core_i18n_getlocalefromcookieorurl",
+      "community": 15,
+      "norm_label": "getlocalefromcookieorurl()"
+    },
+    {
+      "label": "t()",
+      "file_type": "code",
+      "source_file": "src/core/i18n.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "src_core_i18n_t",
+      "community": 15,
+      "norm_label": "t()"
+    },
+    {
+      "label": "UI_LABELS",
+      "file_type": "code",
+      "source_file": "src/core/i18n.ts",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "src_core_i18n_ui_labels",
+      "community": 15,
+      "norm_label": "ui_labels"
     },
     {
       "label": "BaseLayout.astro",
@@ -6220,17 +5820,17 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_layouts_baselayout",
-      "community": 20,
+      "community": 15,
       "norm_label": "baselayout.astro"
     },
     {
       "label": "t()",
       "file_type": "code",
       "source_file": "src/layouts/BaseLayout.astro",
-      "source_location": "L183",
+      "source_location": "L216",
       "_origin": "ast",
       "id": "src_layouts_baselayout_t",
-      "community": 20,
+      "community": 15,
       "norm_label": "t()"
     },
     {
@@ -6240,7 +5840,7 @@
       "confidence": "EXTRACTED",
       "_origin": "ast",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_styles_global_css",
-      "community": 20,
+      "community": 15,
       "norm_label": "../styles/global.css"
     },
     {
@@ -6250,7 +5850,7 @@
       "confidence": "EXTRACTED",
       "_origin": "ast",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_contracts",
-      "community": 20,
+      "community": 15,
       "norm_label": "../contracts"
     },
     {
@@ -6270,7 +5870,7 @@
       "confidence": "EXTRACTED",
       "_origin": "ast",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n",
-      "community": 16,
+      "community": 15,
       "norm_label": "../core/i18n"
     },
     {
@@ -6280,7 +5880,7 @@
       "confidence": "EXTRACTED",
       "_origin": "ast",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_basepath",
-      "community": 20,
+      "community": 15,
       "norm_label": "../core/basepath"
     },
     {
@@ -6290,8 +5890,318 @@
       "confidence": "EXTRACTED",
       "_origin": "ast",
       "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_tokenslipwidget_astro",
-      "community": 20,
+      "community": 15,
       "norm_label": "../components/tokenslipwidget.astro"
+    },
+    {
+      "label": "about.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/about.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_about",
+      "community": 28,
+      "norm_label": "about.astro"
+    },
+    {
+      "label": "../about.astro",
+      "file_type": "code",
+      "source_file": "src/pages/about.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_about_astro",
+      "community": 28,
+      "norm_label": "../about.astro"
+    },
+    {
+      "label": "stock.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/admin/stock.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_admin_stock",
+      "community": 29,
+      "norm_label": "stock.astro"
+    },
+    {
+      "label": "../../admin/stock.astro",
+      "file_type": "code",
+      "source_file": "src/pages/admin/stock.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_admin_stock_astro",
+      "community": 29,
+      "norm_label": "../../admin/stock.astro"
+    },
+    {
+      "label": "[tool].astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/calculators/[tool].astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_calculators_tool",
+      "community": 32,
+      "norm_label": "[tool].astro"
+    },
+    {
+      "label": "../../calculators/[tool].astro",
+      "file_type": "code",
+      "source_file": "src/pages/calculators/[tool].astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_tool_astro",
+      "community": 32,
+      "norm_label": "../../calculators/[tool].astro"
+    },
+    {
+      "label": "compatibility.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/calculators/compatibility.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_calculators_compatibility",
+      "community": 30,
+      "norm_label": "compatibility.astro"
+    },
+    {
+      "label": "../../calculators/compatibility.astro",
+      "file_type": "code",
+      "source_file": "src/pages/calculators/compatibility.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_compatibility_astro",
+      "community": 30,
+      "norm_label": "../../calculators/compatibility.astro"
+    },
+    {
+      "label": "en/calculators/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/calculators/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_calculators_index",
+      "community": 51,
+      "norm_label": "en/calculators/index.astro"
+    },
+    {
+      "label": "results.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/calculators/results.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_calculators_results",
+      "community": 31,
+      "norm_label": "results.astro"
+    },
+    {
+      "label": "../../calculators/results.astro",
+      "file_type": "code",
+      "source_file": "src/pages/calculators/results.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_results_astro",
+      "community": 31,
+      "norm_label": "../../calculators/results.astro"
+    },
+    {
+      "label": "[crop].astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/crops/[crop].astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_crops_crop",
+      "community": 33,
+      "norm_label": "[crop].astro"
+    },
+    {
+      "label": "../../crops/[crop].astro",
+      "file_type": "code",
+      "source_file": "src/pages/crops/[crop].astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_crops_crop_astro",
+      "community": 33,
+      "norm_label": "../../crops/[crop].astro"
+    },
+    {
+      "label": "crops/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/crops/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_crops_index",
+      "community": 34,
+      "norm_label": "crops/index.astro"
+    },
+    {
+      "label": "../../crops/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/crops/index.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_crops_index_astro",
+      "community": 34,
+      "norm_label": "../../crops/index.astro"
+    },
+    {
+      "label": "en/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_index",
+      "community": 35,
+      "norm_label": "en/index.astro"
+    },
+    {
+      "label": "../index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/index.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_index_astro",
+      "community": 35,
+      "norm_label": "../index.astro"
+    },
+    {
+      "label": "problems/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/problems/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_problems_index",
+      "community": 36,
+      "norm_label": "problems/index.astro"
+    },
+    {
+      "label": "../../problems/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/problems/index.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_problems_index_astro",
+      "community": 36,
+      "norm_label": "../../problems/index.astro"
+    },
+    {
+      "label": "[slug].astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/products/[category]/[slug].astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_products_category_slug",
+      "community": 38,
+      "norm_label": "[slug].astro"
+    },
+    {
+      "label": "../../../products/[category]/[slug].astro",
+      "file_type": "code",
+      "source_file": "src/pages/products/[category]/[slug].astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_products_category_slug_astro",
+      "community": 38,
+      "norm_label": "../../../products/[category]/[slug].astro"
+    },
+    {
+      "label": "[category]/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/products/[category]/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_products_category_index",
+      "community": 37,
+      "norm_label": "[category]/index.astro"
+    },
+    {
+      "label": "../../../products/[category]/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/products/[category]/index.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_products_category_index_astro",
+      "community": 37,
+      "norm_label": "../../../products/[category]/index.astro"
+    },
+    {
+      "label": "products/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/products/index.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_products_index",
+      "community": 39,
+      "norm_label": "products/index.astro"
+    },
+    {
+      "label": "../../products/index.astro",
+      "file_type": "code",
+      "source_file": "src/pages/products/index.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_products_index_astro",
+      "community": 39,
+      "norm_label": "../../products/index.astro"
+    },
+    {
+      "label": "soil-finder.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/soil-finder.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_soil_finder",
+      "community": 40,
+      "norm_label": "soil-finder.astro"
+    },
+    {
+      "label": "../soil-finder.astro",
+      "file_type": "code",
+      "source_file": "src/pages/soil-finder.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_soil_finder_astro",
+      "community": 40,
+      "norm_label": "../soil-finder.astro"
+    },
+    {
+      "label": "stock-check.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/stock-check.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_stock_check",
+      "community": 41,
+      "norm_label": "stock-check.astro"
+    },
+    {
+      "label": "../stock-check.astro",
+      "file_type": "code",
+      "source_file": "src/pages/stock-check.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_stock_check_astro",
+      "community": 41,
+      "norm_label": "../stock-check.astro"
+    },
+    {
+      "label": "visit-contact.astro",
+      "file_type": "code",
+      "source_file": "src/pages/en/visit-contact.astro",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_pages_en_visit_contact",
+      "community": 42,
+      "norm_label": "visit-contact.astro"
+    },
+    {
+      "label": "../visit-contact.astro",
+      "file_type": "code",
+      "source_file": "src/pages/visit-contact.astro",
+      "confidence": "EXTRACTED",
+      "_origin": "ast",
+      "id": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_visit_contact_astro",
+      "community": 42,
+      "norm_label": "../visit-contact.astro"
     }
   ],
   "links": [
@@ -9637,18 +9547,6 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_core_i18n",
-      "target": "src_contracts_index"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
       "source_file": "src/core/stockFreshness.ts",
       "source_location": "L1",
       "weight": 1.0,
@@ -9866,63 +9764,6 @@
       "confidence_score": 1.0,
       "source": "src_core_calculators_spray_calculatespraysolution",
       "target": "src_core_calculators_spray_round2"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_core_i18n",
-      "target": "src_contracts_product_locale"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_core_i18n",
-      "target": "src_contracts_product_localizedtext"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_core_i18n",
-      "target": "src_core_i18n_getlocalefromcookieorurl"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L13",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_core_i18n",
-      "target": "src_core_i18n_t"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/core/i18n.ts",
-      "source_location": "L17",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_core_i18n",
-      "target": "src_core_i18n_ui_labels"
     },
     {
       "relation": "imports",
@@ -16352,66 +16193,6 @@
       "target": "tests_routes_and_budget_test_collectfiles"
     },
     {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/about.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_about",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/about.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_about",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/admin/stock.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_admin_stock",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/admin/stock.astro",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_admin_stock",
-      "target": "src_pages_admin_stock_compliantproducts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/admin/stock.astro",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_admin_stock",
-      "target": "src_pages_admin_stock_locale"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/admin/stock.astro",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_admin_stock",
-      "target": "src_pages_admin_stock_stockmap"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/pages/api/stock.ts",
@@ -16423,543 +16204,15 @@
       "target": "src_pages_api_stock_get"
     },
     {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_tool",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_tool",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_tool"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L32",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_tool",
-      "target": "src_pages_calculators_tool_compliantproducts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L12",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_tool",
-      "target": "src_pages_calculators_tool_getstaticpaths"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_tool",
-      "target": "src_pages_calculators_tool_locale"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/[tool].astro",
-      "source_location": "L33",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_tool",
-      "target": "src_pages_calculators_tool_stockmap"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_compatibility",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_compatibility",
-      "target": "src_pages_calculators_compatibility_compatoptions"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_compatibility",
-      "target": "src_pages_calculators_compatibility_compliantproducts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/compatibility.astro",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_compatibility",
-      "target": "src_pages_calculators_compatibility_locale"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/results.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_results",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/calculators/results.astro",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_calculators_results",
-      "target": "src_pages_calculators_results_locale"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/crops/[crop].astro",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_crops_crop",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_productcard_astro"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/crops/[crop].astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_crops_crop",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/crops/[crop].astro",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_crops_crop",
-      "target": "src_pages_crops_crop_getstaticpaths"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/index.astro",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_productcard_astro"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_productcard_astro"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/index.astro",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_productcard_astro"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/index.astro",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_productcard_astro"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/crops/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_crops_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/crops/index.astro",
-      "source_location": "L122",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_crops_index",
-      "target": "src_pages_crops_index_t"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/index.astro",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_seasonalbanner_astro"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_contracts"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L18",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "src_pages_problems_index_compliantproducts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L21",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "src_pages_problems_index_filteredproblems"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L13",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "src_pages_problems_index_locale"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/problems/index.astro",
-      "source_location": "L19",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_problems_index",
-      "target": "src_pages_problems_index_stockmap"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/[slug].astro",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_slug",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_toxicitydiamond_astro"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/[slug].astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_slug",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/[slug].astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_slug",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/[slug].astro",
-      "source_location": "L12",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_slug",
-      "target": "src_pages_products_category_slug_getstaticpaths"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/[category]/index.astro",
-      "source_location": "L13",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_category_index",
-      "target": "src_pages_products_category_index_getstaticpaths"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/products/index.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_products_index",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/soil-finder.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_soil_finder",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/soil-finder.astro",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_soil_finder",
-      "target": "src_pages_soil_finder_compliantproducts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/soil-finder.astro",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_soil_finder",
-      "target": "src_pages_soil_finder_locale"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/stock-check.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_stock_check",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/stock-check.astro",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_stock_check",
-      "target": "src_pages_stock_check_compliantproducts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/stock-check.astro",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_stock_check",
-      "target": "src_pages_stock_check_locale"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/stock-check.astro",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_stock_check",
-      "target": "src_pages_stock_check_stockmap"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/visit-contact.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_visit_contact",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/visit-contact.astro",
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_visit_contact",
-      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/pages/visit-contact.astro",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "src_pages_visit_contact",
-      "target": "src_pages_visit_contact_locale"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "astro.config.mjs",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "astro_config",
-      "target": "astro_config_prefixstatichtmlwithbase",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "public/sw.js",
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "public_sw",
-      "target": "public_sw_base",
-      "confidence_score": 1.0
+      "target": "public_sw_base"
     },
     {
       "relation": "contains",
@@ -16968,9 +16221,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "public_sw",
-      "target": "public_sw_precache_routes",
-      "confidence_score": 1.0
+      "target": "public_sw_precache_routes"
     },
     {
       "relation": "contains",
@@ -16979,9 +16232,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "public_sw",
-      "target": "public_sw_precache_urls",
-      "confidence_score": 1.0
+      "target": "public_sw_precache_urls"
     },
     {
       "relation": "indirect_call",
@@ -16991,9 +16244,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "argument",
+      "confidence_score": 0.5,
       "source": "public_sw",
-      "target": "public_sw_withswbase",
-      "confidence_score": 0.5
+      "target": "public_sw_withswbase"
     },
     {
       "relation": "contains",
@@ -17002,9 +16255,9 @@
       "source_location": "L26",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_adminstockisland",
-      "target": "src_components_islands_adminstockisland_adminstockisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_adminstockisland_adminstockisland"
     },
     {
       "relation": "contains",
@@ -17013,9 +16266,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_adminstockisland",
-      "target": "src_components_islands_adminstockisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_adminstockisland_props"
     },
     {
       "relation": "contains",
@@ -17024,9 +16277,9 @@
       "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_adminstockisland",
-      "target": "src_components_islands_adminstockisland_statuses",
-      "confidence_score": 1.0
+      "target": "src_components_islands_adminstockisland_statuses"
     },
     {
       "relation": "contains",
@@ -17035,9 +16288,9 @@
       "source_location": "L296",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_adminstockisland",
-      "target": "src_components_islands_adminstockisland_stockroweditor",
-      "confidence_score": 1.0
+      "target": "src_components_islands_adminstockisland_stockroweditor"
     },
     {
       "relation": "imports_from",
@@ -17047,9 +16300,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_adminstockisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17059,9 +16312,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_adminstockisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17082,9 +16335,9 @@
       "source_location": "L26",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorresultsisland",
-      "target": "src_components_islands_calculatorresultsisland_calculatorresultsisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorresultsisland_calculatorresultsisland"
     },
     {
       "relation": "contains",
@@ -17093,9 +16346,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorresultsisland",
-      "target": "src_components_islands_calculatorresultsisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorresultsisland_props"
     },
     {
       "relation": "contains",
@@ -17104,9 +16357,9 @@
       "source_location": "L16",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorresultsisland",
-      "target": "src_components_islands_calculatorresultsisland_storedcalcplan",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorresultsisland_storedcalcplan"
     },
     {
       "relation": "imports_from",
@@ -17116,9 +16369,9 @@
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorresultsisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17128,9 +16381,9 @@
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorresultsisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17151,9 +16404,9 @@
       "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorsuiteisland",
-      "target": "src_components_islands_calculatorsuiteisland_areacompoundfields",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorsuiteisland_areacompoundfields"
     },
     {
       "relation": "contains",
@@ -17162,9 +16415,9 @@
       "source_location": "L104",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorsuiteisland",
-      "target": "src_components_islands_calculatorsuiteisland_calculatorsuiteisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorsuiteisland_calculatorsuiteisland"
     },
     {
       "relation": "contains",
@@ -17173,9 +16426,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorsuiteisland",
-      "target": "src_components_islands_calculatorsuiteisland_calculatortoolid",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorsuiteisland_calculatortoolid"
     },
     {
       "relation": "contains",
@@ -17184,9 +16437,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorsuiteisland",
-      "target": "src_components_islands_calculatorsuiteisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorsuiteisland_props"
     },
     {
       "relation": "contains",
@@ -17195,9 +16448,9 @@
       "source_location": "L37",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorsuiteisland",
-      "target": "src_components_islands_calculatorsuiteisland_tool_tabs",
-      "confidence_score": 1.0
+      "target": "src_components_islands_calculatorsuiteisland_tool_tabs"
     },
     {
       "relation": "imports_from",
@@ -17207,9 +16460,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorsuiteisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17219,9 +16472,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_calculatorsuiteisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17242,9 +16495,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_enquiryformisland",
-      "target": "src_components_islands_enquiryformisland_enquiryformisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_enquiryformisland_enquiryformisland"
     },
     {
       "relation": "contains",
@@ -17253,9 +16506,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_enquiryformisland",
-      "target": "src_components_islands_enquiryformisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_enquiryformisland_props"
     },
     {
       "relation": "imports_from",
@@ -17265,9 +16518,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_enquiryformisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17277,9 +16530,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_enquiryformisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17300,9 +16553,9 @@
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_lazymapisland",
-      "target": "src_components_islands_lazymapisland_lazymapisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_lazymapisland_lazymapisland"
     },
     {
       "relation": "contains",
@@ -17311,9 +16564,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_lazymapisland",
-      "target": "src_components_islands_lazymapisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_lazymapisland_props"
     },
     {
       "relation": "imports_from",
@@ -17323,9 +16576,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_lazymapisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17335,9 +16588,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_lazymapisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17358,9 +16611,9 @@
       "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_packstockselectorisland",
-      "target": "src_components_islands_packstockselectorisland_badge_classes",
-      "confidence_score": 1.0
+      "target": "src_components_islands_packstockselectorisland_badge_classes"
     },
     {
       "relation": "contains",
@@ -17369,9 +16622,9 @@
       "source_location": "L28",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_packstockselectorisland",
-      "target": "src_components_islands_packstockselectorisland_packstockselectorisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_packstockselectorisland_packstockselectorisland"
     },
     {
       "relation": "contains",
@@ -17380,9 +16633,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_packstockselectorisland",
-      "target": "src_components_islands_packstockselectorisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_packstockselectorisland_props"
     },
     {
       "relation": "contains",
@@ -17391,9 +16644,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_packstockselectorisland",
-      "target": "src_components_islands_packstockselectorisland_status_text",
-      "confidence_score": 1.0
+      "target": "src_components_islands_packstockselectorisland_status_text"
     },
     {
       "relation": "imports_from",
@@ -17403,9 +16656,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_packstockselectorisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17415,9 +16668,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_packstockselectorisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17438,9 +16691,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_searchbarisland",
-      "target": "src_components_islands_searchbarisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_searchbarisland_props"
     },
     {
       "relation": "contains",
@@ -17449,9 +16702,9 @@
       "source_location": "L25",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_searchbarisland",
-      "target": "src_components_islands_searchbarisland_searchbarisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_searchbarisland_searchbarisland"
     },
     {
       "relation": "contains",
@@ -17460,9 +16713,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_searchbarisland",
-      "target": "src_components_islands_searchbarisland_speechrecognitionlike",
-      "confidence_score": 1.0
+      "target": "src_components_islands_searchbarisland_speechrecognitionlike"
     },
     {
       "relation": "imports_from",
@@ -17472,9 +16725,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_searchbarisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17484,9 +16737,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_searchbarisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17507,9 +16760,9 @@
       "source_location": "L50",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_components_islands_soilcropfinderisland_crop_soil_extra_products",
-      "confidence_score": 1.0
+      "target": "src_components_islands_soilcropfinderisland_crop_soil_extra_products"
     },
     {
       "relation": "contains",
@@ -17518,9 +16771,9 @@
       "source_location": "L35",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_components_islands_soilcropfinderisland_finder_crops",
-      "confidence_score": 1.0
+      "target": "src_components_islands_soilcropfinderisland_finder_crops"
     },
     {
       "relation": "contains",
@@ -17529,9 +16782,9 @@
       "source_location": "L30",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_components_islands_soilcropfinderisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_soilcropfinderisland_props"
     },
     {
       "relation": "contains",
@@ -17540,9 +16793,9 @@
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_components_islands_soilcropfinderisland_slimfindercrop",
-      "confidence_score": 1.0
+      "target": "src_components_islands_soilcropfinderisland_slimfindercrop"
     },
     {
       "relation": "contains",
@@ -17551,9 +16804,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_components_islands_soilcropfinderisland_slimfinderproduct",
-      "confidence_score": 1.0
+      "target": "src_components_islands_soilcropfinderisland_slimfinderproduct"
     },
     {
       "relation": "contains",
@@ -17562,9 +16815,9 @@
       "source_location": "L65",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_components_islands_soilcropfinderisland_soil_styles",
-      "confidence_score": 1.0
+      "target": "src_components_islands_soilcropfinderisland_soil_styles"
     },
     {
       "relation": "contains",
@@ -17573,9 +16826,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_components_islands_soilcropfinderisland_soilcropfinderisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_soilcropfinderisland_soilcropfinderisland"
     },
     {
       "relation": "imports_from",
@@ -17585,9 +16838,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17597,9 +16850,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_soilcropfinderisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "references",
@@ -17632,9 +16885,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_stockcheckerisland",
-      "target": "src_components_islands_stockcheckerisland_badge_class",
-      "confidence_score": 1.0
+      "target": "src_components_islands_stockcheckerisland_badge_class"
     },
     {
       "relation": "contains",
@@ -17643,9 +16896,9 @@
       "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_stockcheckerisland",
-      "target": "src_components_islands_stockcheckerisland_badge_label",
-      "confidence_score": 1.0
+      "target": "src_components_islands_stockcheckerisland_badge_label"
     },
     {
       "relation": "contains",
@@ -17654,9 +16907,9 @@
       "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_stockcheckerisland",
-      "target": "src_components_islands_stockcheckerisland_props",
-      "confidence_score": 1.0
+      "target": "src_components_islands_stockcheckerisland_props"
     },
     {
       "relation": "contains",
@@ -17665,9 +16918,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_stockcheckerisland",
-      "target": "src_components_islands_stockcheckerisland_quick_chips",
-      "confidence_score": 1.0
+      "target": "src_components_islands_stockcheckerisland_quick_chips"
     },
     {
       "relation": "contains",
@@ -17676,9 +16929,9 @@
       "source_location": "L41",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_stockcheckerisland",
-      "target": "src_components_islands_stockcheckerisland_stockcheckerisland",
-      "confidence_score": 1.0
+      "target": "src_components_islands_stockcheckerisland_stockcheckerisland"
     },
     {
       "relation": "imports_from",
@@ -17688,9 +16941,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_stockcheckerisland",
-      "target": "src_core_basepath",
-      "confidence_score": 1.0
+      "target": "src_core_basepath"
     },
     {
       "relation": "imports",
@@ -17700,9 +16953,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_components_islands_stockcheckerisland",
-      "target": "src_core_basepath_withbase",
-      "confidence_score": 1.0
+      "target": "src_core_basepath_withbase"
     },
     {
       "relation": "calls",
@@ -17719,8 +16972,30 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "astro.config.mjs",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "astro_config",
+      "target": "astro_config_prefixstatichtmlwithbase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "src/core/basePath.ts",
-      "source_location": "L9",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_core_basepath",
+      "target": "src_core_basepath_static_asset_prefixes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/core/basePath.ts",
+      "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_core_basepath",
@@ -17740,6 +17015,18 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/core/basePath.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_core_basepath_withbase",
+      "target": "src_core_basepath_static_asset_prefixes"
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -17749,6 +17036,75 @@
       "_origin": "ast",
       "source": "src_layouts_baselayout",
       "target": "src_core_basepath_withbase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/core/i18n.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_core_i18n",
+      "target": "src_core_i18n_getlocalefromcookieorurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/core/i18n.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_core_i18n",
+      "target": "src_core_i18n_t",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/core/i18n.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_core_i18n",
+      "target": "src_core_i18n_ui_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/layouts/BaseLayout.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_layouts_baselayout",
+      "target": "src_core_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/layouts/BaseLayout.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_layouts_baselayout",
+      "target": "src_core_i18n_t",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/layouts/BaseLayout.astro",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_layouts_baselayout",
+      "target": "src_core_i18n_ui_labels",
       "confidence_score": 1.0
     },
     {
@@ -17812,14 +17168,161 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/layouts/BaseLayout.astro",
-      "source_location": "L183",
+      "source_location": "L216",
       "weight": 1.0,
       "_origin": "ast",
       "source": "src_layouts_baselayout",
       "target": "src_layouts_baselayout_t",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/about.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_about",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_about_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/admin/stock.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_admin_stock",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_admin_stock_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "re-export",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/calculators/[tool].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_pages_en_calculators_tool",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_tool_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/calculators/compatibility.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_calculators_compatibility",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_compatibility_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/calculators/results.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_calculators_results",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_results_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "re-export",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/crops/[crop].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_pages_en_crops_crop",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_crops_crop_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/crops/index.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_crops_index",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_crops_index_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/index.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_index",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_index_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/problems/index.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_problems_index",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_problems_index_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "re-export",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/products/[category]/[slug].astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_pages_en_products_category_slug",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_products_category_slug_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "re-export",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/products/[category]/index.astro",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_pages_en_products_category_index",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_products_category_index_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/products/index.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_products_index",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_products_index_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/soil-finder.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_soil_finder",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_soil_finder_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/stock-check.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_stock_check",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_stock_check_astro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/en/visit-contact.astro",
+      "_origin": "ast",
+      "source": "src_pages_en_visit_contact",
+      "target": "c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_visit_contact_astro",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "9ce07a967be3bb5de428e68c6c7f927a05ff8650"
+  "built_at_commit": "5a62132403c1b8c000e2a30f74215ffaff33492f"
 }

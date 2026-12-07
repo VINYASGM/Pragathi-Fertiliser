@@ -10,10 +10,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[compliantProducts]] - code - src/pages/admin/stock.astro
-- [[locale_1]] - code - src/pages/admin/stock.astro
-- [[stock.astro]] - code - src/pages/admin/stock.astro
-- [[stockMap]] - code - src/pages/admin/stock.astro
+- [[fs]] - code - .antigravity/scripts/knowledge-injector.js
+- [[knowledge-injector.js]] - code - .antigravity/scripts/knowledge-injector.js
+- [[main()_1]] - code - .antigravity/scripts/knowledge-injector.js
+- [[path_1]] - code - .antigravity/scripts/knowledge-injector.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +21,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_25
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[stock.astro]] - degree 4, connects to 1 community

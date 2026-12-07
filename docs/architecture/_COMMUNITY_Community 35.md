@@ -1,16 +1,17 @@
 ---
 type: community
 cohesion: 1.00
-members: 1
+members: 2
 ---
 
 # Community 35
 
 **Cohesion:** 1.00 - tightly connected
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[extractAnchorLinks]] - code - tests/e2e/harness.ts
+- [[..index.astro]] - code - src/pages/index.astro
+- [[enindex.astro]] - code - src/pages/en/index.astro
 
 ## Live Query (requires Dataview plugin)
 

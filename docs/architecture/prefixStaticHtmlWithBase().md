@@ -1,12 +1,12 @@
 ---
 source_file: "astro.config.mjs"
 type: "code"
-community: "Community 29"
+community: "Community 27"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_27
 ---
 
 # prefixStaticHtmlWithBase()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[astro.config.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_27

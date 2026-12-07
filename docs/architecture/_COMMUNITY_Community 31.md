@@ -10,8 +10,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET()]] - code - src/pages/api/health.ts
-- [[health.ts]] - code - src/pages/api/health.ts
+- [[....calculatorsresults.astro]] - code - src/pages/calculators/results.astro
+- [[results.astro]] - code - src/pages/en/calculators/results.astro
 
 ## Live Query (requires Dataview plugin)
 

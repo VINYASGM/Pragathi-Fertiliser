@@ -10,31 +10,31 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[$schema]] - code - .agents/settings.json
-- [[.agentssettings.json]] - code - .agents/settings.json
-- [[autoRemediation]] - code - .agents/settings.json
-- [[automatedReviewEngine]] - code - .agents/settings.json
-- [[automatedReviewer]] - code - .agents/settings.json
-- [[baseBranch]] - code - .agents/settings.json
-- [[configPath]] - code - .agents/settings.json
-- [[disallowHallucinatedDependencies]] - code - .agents/settings.json
-- [[enabled]] - code - .agents/settings.json
-- [[enforceSurgicalEdits]] - code - .agents/settings.json
-- [[enforceTdd]] - code - .agents/settings.json
-- [[goalPolicy]] - code - .agents/settings.json
-- [[instructions_1]] - code - .agents/settings.json
-- [[instructions]] - code - .agents/settings.json
-- [[knowledgeSources]] - code - .agents/settings.json
-- [[name]] - code - .agents/settings.json
-- [[openPrOnExhaustion]] - code - .agents/settings.json
-- [[parserScript]] - code - .agents/settings.json
-- [[planningPolicy]] - code - .agents/settings.json
-- [[primaryContextSource]] - code - .agents/settings.json
-- [[requireGraphTopologyQuery]] - code - .agents/settings.json
-- [[reviewGate]] - code - .agents/settings.json
-- [[secondaryContextSource]] - code - .agents/settings.json
-- [[taskPrefix]] - code - .agents/settings.json
-- [[version]] - code - .agents/settings.json
+- [[$schema_1]] - code - .antigravity/settings.json
+- [[.antigravitysettings.json]] - code - .antigravity/settings.json
+- [[autoRemediation_1]] - code - .antigravity/settings.json
+- [[automatedReviewEngine_1]] - code - .antigravity/settings.json
+- [[automatedReviewer_1]] - code - .antigravity/settings.json
+- [[baseBranch_1]] - code - .antigravity/settings.json
+- [[configPath_1]] - code - .antigravity/settings.json
+- [[disallowHallucinatedDependencies_1]] - code - .antigravity/settings.json
+- [[enabled_1]] - code - .antigravity/settings.json
+- [[enforceSurgicalEdits_1]] - code - .antigravity/settings.json
+- [[enforceTdd_1]] - code - .antigravity/settings.json
+- [[goalPolicy_1]] - code - .antigravity/settings.json
+- [[instructions_3]] - code - .antigravity/settings.json
+- [[instructions_2]] - code - .antigravity/settings.json
+- [[knowledgeSources_1]] - code - .antigravity/settings.json
+- [[name_1]] - code - .antigravity/settings.json
+- [[openPrOnExhaustion_1]] - code - .antigravity/settings.json
+- [[parserScript_1]] - code - .antigravity/settings.json
+- [[planningPolicy_1]] - code - .antigravity/settings.json
+- [[primaryContextSource_1]] - code - .antigravity/settings.json
+- [[requireGraphTopologyQuery_1]] - code - .antigravity/settings.json
+- [[reviewGate_1]] - code - .antigravity/settings.json
+- [[secondaryContextSource_1]] - code - .antigravity/settings.json
+- [[taskPrefix_1]] - code - .antigravity/settings.json
+- [[version_1]] - code - .antigravity/settings.json
 
 ## Live Query (requires Dataview plugin)
 

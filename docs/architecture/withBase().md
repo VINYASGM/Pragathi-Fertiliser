@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/basePath.ts"
 type: "code"
-community: "Community 4"
-location: "L9"
+community: "Community 14"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_14
 ---
 
 # withBase()
@@ -25,6 +25,7 @@ tags:
 - [[LazyMapIsland.tsx]] - `imports` [EXTRACTED]
 - [[PackStockSelectorIsland()]] - `calls` [EXTRACTED]
 - [[PackStockSelectorIsland.tsx]] - `imports` [EXTRACTED]
+- [[STATIC_ASSET_PREFIXES]] - `references` [EXTRACTED]
 - [[SearchBarIsland()]] - `calls` [EXTRACTED]
 - [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
 - [[SoilCropFinderIsland()]] - `calls` [EXTRACTED]
@@ -33,4 +34,4 @@ tags:
 - [[StockCheckerIsland.tsx]] - `imports` [EXTRACTED]
 - [[basePath.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_14

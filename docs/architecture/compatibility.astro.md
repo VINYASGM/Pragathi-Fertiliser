@@ -1,20 +1,17 @@
 ---
-source_file: "src/pages/calculators/compatibility.astro"
+source_file: "src/pages/en/calculators/compatibility.astro"
 type: "code"
-community: "Community 26"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_30
 ---
 
 # compatibility.astro
 
 ## Connections
-- [[..corei18n]] - `imports_from` [EXTRACTED]
-- [[compatOptions]] - `contains` [EXTRACTED]
-- [[compliantProducts_2]] - `contains` [EXTRACTED]
-- [[locale_3]] - `contains` [EXTRACTED]
+- [[....calculatorscompatibility.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_30

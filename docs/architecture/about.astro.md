@@ -1,18 +1,17 @@
 ---
-source_file: "src/pages/about.astro"
+source_file: "src/pages/en/about.astro"
 type: "code"
-community: "Community 15"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_28
 ---
 
 # about.astro
 
 ## Connections
-- [[..corei18n]] - `imports_from` [EXTRACTED]
-- [[..datastoreProfile]] - `imports_from` [EXTRACTED]
+- [[..about.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/CompatibilityCheckerIsland.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_9
 ---
 
 # CompatibilityCheckerIsland.tsx
@@ -17,4 +17,4 @@ tags:
 - [[buildWhatsappUrl()]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_9

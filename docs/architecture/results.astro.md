@@ -1,18 +1,17 @@
 ---
-source_file: "src/pages/calculators/results.astro"
+source_file: "src/pages/en/calculators/results.astro"
 type: "code"
-community: "Community 16"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_31
 ---
 
 # results.astro
 
 ## Connections
-- [[..corei18n]] - `imports_from` [EXTRACTED]
-- [[locale_4]] - `contains` [EXTRACTED]
+- [[....calculatorsresults.astro]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_31

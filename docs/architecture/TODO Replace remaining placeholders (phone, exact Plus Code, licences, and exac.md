@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/storeProfile.ts"
 type: "rationale"
-community: "Community 10"
+community: "Community 9"
 location: "L70"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_9
 ---
 
 # TODO: Replace remaining placeholders (phone, exact Plus Code, licences, and exac
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[storeProfile.ts]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/Community_9
