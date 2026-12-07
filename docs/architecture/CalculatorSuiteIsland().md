@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/islands/CalculatorSuiteIsland.tsx"
 type: "code"
-community: "Community 10"
-location: "L110"
+community: "Community 2"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_2
 ---
 
 # CalculatorSuiteIsland()
@@ -15,12 +15,6 @@ tags:
 - [[CalculatorSuiteIsland.tsx]] - `contains` [EXTRACTED]
 - [[buildDirectionsUrl()]] - `calls` [EXTRACTED]
 - [[buildWhatsappUrl()]] - `calls` [EXTRACTED]
-- [[calculateFertilizerCost()]] - `calls` [EXTRACTED]
 - [[calculateFertilizerRequirement()]] - `calls` [EXTRACTED]
-- [[calculatePesticideDosage()]] - `calls` [EXTRACTED]
-- [[calculateSeedRequirement()]] - `calls` [EXTRACTED]
-- [[calculateShcNutrients()]] - `calls` [EXTRACTED]
-- [[calculateSpraySolution()]] - `calls` [EXTRACTED]
-- [[convertLandArea()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_2

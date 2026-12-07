@@ -1,18 +1,22 @@
 ---
-source_file: "src/core/calculators/pesticide.ts"
+source_file: "src/core/calculators/pure.ts"
 type: "code"
-community: "Community 5"
-location: "L12"
+community: "Community 1"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_1
 ---
 
 # ROUND2()
 
 ## Connections
-- [[calculatePesticideDosage()]] - `calls` [EXTRACTED]
-- [[pesticide.ts]] - `contains` [EXTRACTED]
+- [[buildFieldCropSplitTimetable()]] - `calls` [EXTRACTED]
+- [[buildLine()]] - `calls` [EXTRACTED]
+- [[buildPalmSplitTimetable()]] - `calls` [EXTRACTED]
+- [[calculateFertilizerWithCrops()]] - `calls` [EXTRACTED]
+- [[calculatePesticideWithOptions()]] - `calls` [EXTRACTED]
+- [[pure.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_1

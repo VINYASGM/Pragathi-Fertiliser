@@ -1,18 +1,18 @@
 ---
-source_file: "src/core/calculators/cost.ts"
+source_file: "src/core/calculators/spray.ts"
 type: "code"
-community: "Community 10"
-location: "L19"
+community: "Community 21"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_21
 ---
 
 # ROUND2()
 
 ## Connections
-- [[calculateFertilizerCost()]] - `calls` [EXTRACTED]
-- [[cost.ts]] - `contains` [EXTRACTED]
+- [[calculateSpraySolution()]] - `calls` [EXTRACTED]
+- [[spray.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_21

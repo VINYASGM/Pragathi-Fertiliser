@@ -1,22 +1,18 @@
 ---
 source_file: "src/core/calculators/cost.ts"
 type: "code"
-community: "Community 10"
+community: "Community 1"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_1
 ---
 
 # calculateFertilizerCost()
 
 ## Connections
-- [[CalculatorSuiteIsland()]] - `calls` [EXTRACTED]
-- [[CalculatorSuiteIsland.tsx]] - `imports` [EXTRACTED]
-- [[ROUND2()_1]] - `calls` [EXTRACTED]
-- [[calculators.test.ts]] - `imports` [EXTRACTED]
-- [[calculatorsindex.ts]] - `re_exports` [EXTRACTED]
+- [[ROUND2()_2]] - `calls` [EXTRACTED]
 - [[cost.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_1

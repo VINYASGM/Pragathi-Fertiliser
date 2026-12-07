@@ -112,7 +112,7 @@ export default function EnquiryFormIsland({ locale }: Props) {
               value={message}
               onInput={(e) => setMessage((e.target as HTMLTextAreaElement).value)}
               class="w-full p-3 rounded-lg border-[1.5px] border-[#7A7366] bg-white text-base"
-              placeholder={locale === 'kn' ? 'ಉದಾ: 50 ಕೆ.ಜಿ ಡಿಎಪಿ ದಾಸ್ತಾನು ಇದೆಯೇ?' : 'e.g., Need 4 bags DAP and paddy stem borer advice'}
+              placeholder={locale === 'kn' ? 'ಉದಾ: 50 ಕೆ.ಜಿ 20:20:0:13 ಮತ್ತು ಈರುಳ್ಳಿ ಗಂಧಕ ದಾಸ್ತಾನು ಇದೆಯೇ?' : 'e.g., Need 4 bags 20:20:0:13 and Onion Sulphur advice'}
             />
           </div>
 

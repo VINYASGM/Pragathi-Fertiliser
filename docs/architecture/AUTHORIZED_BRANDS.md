@@ -2,7 +2,7 @@
 source_file: "src/data/storeProfile.ts"
 type: "code"
 community: "Community 0"
-location: "L74"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[categoryindex.astro]] - `imports` [EXTRACTED]
 - [[about.astro]] - `imports` [EXTRACTED]
+- [[m1-catalog-integrity.test.ts]] - `imports` [EXTRACTED]
 - [[pagesindex.astro]] - `imports` [EXTRACTED]
 - [[productsindex.astro]] - `imports` [EXTRACTED]
 - [[storeProfile.ts]] - `contains` [EXTRACTED]

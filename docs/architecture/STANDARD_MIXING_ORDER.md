@@ -1,17 +1,17 @@
 ---
-source_file: "src/core/calculators/pesticide.ts"
+source_file: "src/core/calculators/pure.ts"
 type: "code"
-community: "Community 5"
-location: "L14"
+community: "Community 1"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_1
 ---
 
 # STANDARD_MIXING_ORDER
 
 ## Connections
-- [[pesticide.ts]] - `contains` [EXTRACTED]
+- [[pure.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_1

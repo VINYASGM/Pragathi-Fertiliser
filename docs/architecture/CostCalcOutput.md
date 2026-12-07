@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/calculator.ts"
 type: "code"
-community: "Community 11"
-location: "L200"
+community: "Community 15"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_15
 ---
 
 # CostCalcOutput
@@ -14,6 +14,5 @@ tags:
 ## Connections
 - [[LocalizedText]] - `references` [EXTRACTED]
 - [[calculator.ts]] - `contains` [EXTRACTED]
-- [[cost.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_15

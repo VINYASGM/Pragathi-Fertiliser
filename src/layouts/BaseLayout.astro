@@ -3,6 +3,7 @@ import '../styles/global.css';
 import type { Locale } from '../contracts';
 import { STORE_PROFILE, buildDirectionsUrl, buildWhatsappUrl } from '../data/storeProfile';
 import { UI_LABELS, t } from '../core/i18n';
+import TokenSlipWidget from '../components/TokenSlipWidget.astro';
 
 interface Props {
   title: string;
@@ -79,6 +80,9 @@ const bottomActive =
           <a href={`/crops?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'crops' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
             {t(UI_LABELS.nav.crops, locale)}
           </a>
+          <a href={`/soil-finder?lang=${locale}`} class="hover:text-[#1F5137] py-1 border-b-2 border-transparent">
+            {locale === 'kn' ? 'ಮಣ್ಣು-ಬೆಳೆ' : 'Soil Finder'}
+          </a>
           <a href={`/problems?lang=${locale}`} class:list={['hover:text-[#1F5137] py-1 border-b-2', activeTab === 'problems' ? 'border-[#1F5137] text-[#1F5137] font-semibold' : 'border-transparent']}>
             {t(UI_LABELS.nav.problems, locale)}
           </a>
@@ -146,25 +150,39 @@ const bottomActive =
     </main>
 
     <!-- Store Footer -->
-    <footer class="bg-[#FFFFFF] border-t border-[#D8D2C5] mt-12 py-8 px-4">
+    <footer class="bg-[#FFFFFF] border-t border-[#D8D2C5] mt-12 py-8 px-4 pb-28 lg:pb-12">
       <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
         <div>
           <h2 class="font-semibold text-base text-[#1C231F] mb-2">{t(STORE_PROFILE.name, locale)}</h2>
           <p class="text-[#434B46] mb-2">{t(STORE_PROFILE.fullAddress, locale)}</p>
-          <p class="text-xs text-[#434B46]">Plus Code: <strong class="tabular-nums text-[#1C231F]">{STORE_PROFILE.plusCode}</strong></p>
+          <p class="text-xs text-[#434B46]">
+            {locale === 'kn' ? 'ರಸಗೊಬ್ಬರ ಪರವಾನಗಿ (Form O-1):' : 'Fertilizer Dealer Licence (Form O-1):'}{' '}
+            <strong class="tabular-nums text-[#1F5137]">{STORE_PROFILE.licences[0].number}</strong>
+          </p>
+          <p class="text-xs text-[#434B46] mt-0.5">
+            {locale === 'kn' ? 'ಕೀಟನಾಶಕ ಪರವಾನಗಿ:' : 'Insecticide Licence:'}{' '}
+            <strong class="tabular-nums text-[#1C231F]">{STORE_PROFILE.licences[1].number}</strong> · GSTIN:{' '}
+            <strong class="tabular-nums text-[#1C231F]">{STORE_PROFILE.gstin}</strong>
+          </p>
+          <p class="text-xs text-[#434B46] mt-0.5">Plus Code: <strong class="tabular-nums text-[#1C231F]">{STORE_PROFILE.plusCode}</strong></p>
         </div>
         <div>
-          <h2 class="font-semibold text-base text-[#1C231F] mb-2">{locale === 'kn' ? 'ಸಮಯ ಮತ್ತು ಪರವಾನಗಿ' : 'Hours & Licences'}</h2>
+          <h2 class="font-semibold text-base text-[#1C231F] mb-2">{locale === 'kn' ? 'ಸಮಯ ಮತ್ತು ಕೃಷಿ ಮಾರ್ಗದರ್ಶನ' : 'Hours & Agronomic Standard'}</h2>
           <p class="text-[#434B46]">{t(STORE_PROFILE.openHoursText, locale)}</p>
           <p class="text-[#434B46] text-xs mt-1">{t(STORE_PROFILE.weeklyHoliday, locale)}</p>
           <p class="text-xs text-[#1F5137] font-medium mt-2">{t(STORE_PROFILE.daesiCredential, locale)}</p>
+          <p class="text-[11px] text-[#434B46] mt-2">
+            {locale === 'kn'
+              ? 'ಸಲಹೆ: ಪ್ರಮಾಣಗಳು UAHS ಶಿವಮೊಗ್ಗ / UAS ಬೆಂಗಳೂರು ಶಿಫಾರಸು ಆಧಾರಿತ. ಭಾರೀ ಮಣ್ಣು ಸುಧಾರಣೆಗೆ ಮುನ್ನ RSK ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ (SHC) ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ.'
+              : 'Dosages anchored to UAHS Shivamogga / UAS Bengaluru Package of Practices. Get a Soil Health Card (SHC) test before heavy corrective applications.'}
+          </p>
         </div>
         <div class="flex flex-col gap-2">
           <a href={`tel:${STORE_PROFILE.phoneE164}`} class="btn-fluid bg-[#1F5137] text-white text-sm">
             {t(UI_LABELS.actions.callStore, locale)} ({STORE_PROFILE.phoneDisplay})
           </a>
           <a
-            href={buildWhatsappUrl(locale === 'kn' ? 'ನಮಸ್ಕಾರ, ಪ್ರಗತಿ ಫರ್ಟಿಲೈಸರ್ ದಾಸ್ತಾನು ಮತ್ತು ಕೃಷಿ ಸಲಹೆ ಬೇಕಾಗಿದೆ.' : 'Namaskara Pragathi Fertiliser, I need product stock & crop advice.')}
+            href={buildWhatsappUrl(locale === 'kn' ? 'ನಮಸ್ಕಾರ, ಪ್ರಗತಿ ಫರ್ಟಿಲೈಜರ್ಸ್ ದಾಸ್ತಾನು ಮತ್ತು ಕೃಷಿ ಸಲಹೆ ಬೇಕಾಗಿದೆ.' : 'Namaskara Pragati Fertilizers, I need product stock & crop advice.')}
             target="_blank"
             rel="noopener noreferrer"
             class="btn-fluid bg-[#126E3C] text-white text-sm"
@@ -173,11 +191,14 @@ const bottomActive =
           </a>
           <div class="flex gap-4 text-xs text-[#434B46] mt-1">
             <a href={`/about?lang=${locale}`} class="underline">{t(UI_LABELS.nav.about, locale)}</a>
+            <a href={`/soil-finder?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಮಣ್ಣು-ಬೆಳೆ ಹುಡುಕಿ' : 'Soil & Crop Finder'}</a>
             <a href={`/admin/stock?lang=${locale}`} class="underline">{locale === 'kn' ? 'ಸಿಬ್ಬಂದಿ ದಾಸ್ತಾನು ನವೀಕರಣ' : 'Staff Stock Update'}</a>
           </div>
         </div>
       </div>
     </footer>
+
+    {!hideBottomNav && <TokenSlipWidget locale={locale} />}
 
     <!-- Mobile 4-Tab Persistent Bottom Thumb-Zone Bar -->
     {!hideBottomNav && (

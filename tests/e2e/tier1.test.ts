@@ -213,7 +213,7 @@ describe('Tier 1 — Area 1: Bilingual KN/EN Rendering & Typography', () => {
 // Area 2: Catalog, Search & Discovery (6 tests)
 // ============================================================================
 describe('Tier 1 — Area 2: Catalog, Search & Discovery', () => {
-  it('T1-B1: 3 Divisions and all 18 Subcategories directory on /products?lang=en', async () => {
+  it('T1-B1: 3 Divisions and all 17 Subcategories directory on /products?lang=en', async () => {
     const res = await server.fetchHtml('/products?lang=en');
     assert.equal(res.status, 200);
     const text = stripHtmlTags(res.html);
@@ -292,7 +292,7 @@ describe('Tier 1 — Area 2: Catalog, Search & Discovery', () => {
         .map((a) => a.href.split('?')[0])
         .filter((h) => /^\/products\/[^/]+\/[^/]+$/.test(h))
     );
-    assert.ok(pdpLinks.size >= 60, `Expected >= 60 distinct product cards on /products/all, got ${pdpLinks.size}`);
+    assert.ok(pdpLinks.size >= 55, `Expected >= 55 distinct product cards on /products/all, got ${pdpLinks.size}`);
   });
 
   it('T1-B6: [M2] SSR query search (/products?q=urea) + Crop/Problem facets + ?problem= filter', async () => {
@@ -316,9 +316,9 @@ describe('Tier 1 — Area 2: Catalog, Search & Discovery', () => {
     const probMain = stripHtmlTags(extractMainHtml(probRes.html));
     assert.ok(probMain.includes('Copper Oxychloride'), 'Expected Copper Oxychloride for ?problem=koleroga-fruit-rot');
     assert.equal(
-      probMain.includes('Bt Cotton'),
+      probMain.includes('Neem-Coated Urea'),
       false,
-      'Unrelated seed should be filtered out by ?problem=koleroga-fruit-rot'
+      'Unrelated fertilizer should be filtered out by ?problem=koleroga-fruit-rot'
     );
   });
 });
@@ -355,18 +355,6 @@ describe('Tier 1 — Area 3: PDP Statutory Attributes', () => {
     assert.ok(text.includes('₹266.5'), 'Missing statutory ₹266.50 price');
     assert.ok(text.includes('Aadhaar-biometric iPOS'), 'Missing Aadhaar-biometric iPOS notice');
     assert.ok(text.includes('S.O. 2106(E)'), 'Missing S.O. 2106(E) anti-bundling notice');
-  });
-
-  it('T1-C3: Seeds Act 1966 tag colour & germination/purity panel', async () => {
-    const res = await server.fetchHtml('/products/seeds/uas-ragi-gpu-28-certified-seed?lang=en');
-    assert.equal(res.status, 200);
-    const text = stripHtmlTags(extractMainHtml(res.html));
-    assert.ok(
-      text.includes('Azure Blue SSCA Certified Seed Tag'),
-      'Missing Azure Blue Seeds Act tag'
-    );
-    assert.ok(text.includes('Min. Germination:'), 'Missing Min. Germination %');
-    assert.ok(text.includes('Physical Purity:'), 'Missing Physical Purity %');
   });
 
   it('T1-C4: Interactive PackStockSelectorIsland props & SSR matrix (variants, prices, WhatsApp, alternatives)', async () => {
@@ -450,12 +438,12 @@ describe('Tier 1 — Area 3: PDP Statutory Attributes', () => {
 // Area 4: Crop & Problem-Diagnostic Guides (6 tests)
 // ============================================================================
 describe('Tier 1 — Area 4: Crop & Problem-Diagnostic Guides', () => {
-  it('T1-D1: Crop directory & seasonal/group filters + 10 Karnataka Zones guardrails', async () => {
+  it('T1-D1: Crop directory & seasonal/group filters + Ajjampura Zone 4 & 7 guardrails', async () => {
     const allRes = await server.fetchHtml('/crops?lang=en');
     assert.equal(allRes.status, 200);
     const allText = stripHtmlTags(extractMainHtml(allRes.html));
-    assert.ok(allText.includes('Karnataka 10 Agro-Climatic Zones Guardrails'));
-    assert.ok(allText.includes('Zone 1:') && allText.includes('Zone 10:'));
+    assert.ok(allText.includes('Ajjampura Belt Soil & Climate Reality'));
+    assert.ok(allText.includes('Zone 4:') && allText.includes('Zone 7:'));
 
     const perRes = await server.fetchHtml('/crops?season=PERENNIAL&lang=en');
     assert.equal(perRes.status, 200);
@@ -478,7 +466,7 @@ describe('Tier 1 — Area 4: Crop & Problem-Diagnostic Guides', () => {
         .filter((h) => /^\/crops\/[^/]+$/.test(h))
     );
     assert.ok(cropLinks.size >= 15, `Expected >= 15 crop pages linked on /crops, got ${cropLinks.size}`);
-    for (const slug of ['coconut', 'black_pepper', 'bt_cotton', 'coffee', 'onion', 'banana']) {
+    for (const slug of ['coconut', 'pomegranate', 'mango', 'jowar', 'bengal_gram', 'onion', 'banana']) {
       assert.ok(
         [...cropLinks].some((h) => h.includes(slug.replace('_', '-')) || h.includes(slug)),
         `Expected new M1 crop "${slug}" on /crops`
@@ -510,7 +498,7 @@ describe('Tier 1 — Area 4: Crop & Problem-Diagnostic Guides', () => {
     assert.notEqual(nursText, tillText, 'Switching ?stage= must change stage guidance and inputs');
     assert.ok(nursText.includes('Paddy Blast') || nursText.includes('Pseudomonas'));
     assert.ok(tillText.includes('Stem Borer') || tillText.includes('Coragen'));
-    assert.ok(tillText.includes('Fertilizer Calculator') && tillText.includes('Seed Calculator'));
+    assert.ok(tillText.includes('Fertilizer Calculator') && tillText.includes('Pesticide Calculator'));
   });
 
   it('T1-D4: Problem-diagnostic 2-step filter (?crop=chilli&cat=INSECT_PEST)', async () => {
@@ -546,7 +534,9 @@ describe('Tier 1 — Area 4: Crop & Problem-Diagnostic Guides', () => {
     assert.ok(props);
     for (const excluded of props.products.filter((p) => (p.excludedCropIds?.length ?? 0) > 0)) {
       for (const cropId of excluded.excludedCropIds ?? []) {
-        const cMatch = props.crops.find((c) => c.id === cropId);
+        const cMatch: { id: string; slug: string } | undefined = props.crops.find(
+          (c: { id: string; slug: string }) => c.id === cropId
+        );
         if (!cMatch) continue;
         const cRes = await server.fetchHtml(`/crops/${cMatch.slug}?lang=en`);
         if (cRes.status === 200) {
@@ -596,7 +586,7 @@ describe('Tier 1 — Area 5: Calculators, Compatibility & Unified Results', () =
     );
   });
 
-  it('T1-E3: Calc 2 (Pesticide Mode A/B + Toxicity/PHI), Calc 3 (Seed), Calc 5 (Spray)', async () => {
+  it('T1-E3: Calc 2 (Pesticide Mode A/B + Toxicity/PHI) & Calc 4 (Spray)', async () => {
     const pestRes = await server.fetchHtml('/calculators/pesticide?lang=en');
     assert.equal(pestRes.status, 200);
     const pestText = stripHtmlTags(extractMainHtml(pestRes.html));
@@ -615,18 +605,13 @@ describe('Tier 1 — Area 5: Calculators, Compatibility & Unified Results', () =
       'Mode A Crop should be a constrained <select> dropdown, not free-text input'
     );
 
-    const seedRes = await server.fetchHtml('/calculators/seed?lang=en');
-    assert.equal(seedRes.status, 200);
-    const seedText = stripHtmlTags(extractMainHtml(seedRes.html));
-    assert.ok(seedText.includes('8 kg/ac') || seedText.includes('24 kg'), 'Expected Ragi drill 8 kg/ac output');
-
     const sprayRes = await server.fetchHtml('/calculators/spray?lang=en');
     assert.equal(sprayRes.status, 200);
     const sprayText = stripHtmlTags(extractMainHtml(sprayRes.html));
     assert.ok(sprayText.includes('200 L/ac') && sprayText.includes('600 L'), 'Expected Spray water & tank summary');
   });
 
-  it('T1-E4: Calc 6 (Cost Estimation) & Calc 7 (SHC Lab Numeric + labN)', async () => {
+  it('T1-E4: Calc 5 (Cost Estimation)', async () => {
     const costRes = await server.fetchHtml('/calculators/cost?lang=en');
     assert.equal(costRes.status, 200);
     const costText = stripHtmlTags(extractMainHtml(costRes.html));
@@ -634,18 +619,6 @@ describe('Tier 1 — Area 5: Calculators, Compatibility & Unified Results', () =
     assert.ok(costText.includes('Exact Pro-Rata') && costText.includes('Whole-Bag Cash'));
     assert.ok(costText.includes('20:20:0:13') && costText.includes('Bonus'));
     assert.ok(costText.includes('Aadhaar iPOS') || costText.includes('Indicative MRP'));
-
-    const shcRes = await server.fetchHtml('/calculators/shc?lang=en');
-    assert.equal(shcRes.status, 200);
-    const shcText = stripHtmlTags(extractMainHtml(shcRes.html));
-    assert.ok(shcText.includes('Karnataka') && shcText.includes('National'));
-    assert.ok(
-      shcRes.html.includes('labN') ||
-        shcRes.html.includes('shc-lab-n') ||
-        shcText.includes('Nitrogen (kg/ha)') ||
-        shcText.includes('Available N'),
-      'Expected SHC Lab Numeric Nitrogen (labN) support'
-    );
   });
 
   it('T1-E5: [M2] Tank-Mix Compatibility & WALES Mixing Order (/calculators/compatibility)', async () => {
@@ -674,11 +647,9 @@ describe('Tier 1 — Area 5: Calculators, Compatibility & Unified Results', () =
     );
     const bundleCode = fs.readFileSync(bundlePath, 'utf8');
     assert.ok(
-      bundleCode.includes('seedResult') &&
-        bundleCode.includes('sprayResult') &&
-        bundleCode.includes('costResult') &&
-        bundleCode.includes('shcResult'),
-      'CalculatorResultsIsland must render all saved calculator tool results (seed, spray, cost, shc), not only fertResult'
+      bundleCode.includes('sprayResult') &&
+        bundleCode.includes('costResult'),
+      'CalculatorResultsIsland must render saved calculator tool results'
     );
   });
 });
@@ -992,7 +963,7 @@ describe('Tier 1 — Area 8: Offline PWA, Placeholder Assets & Bundle Budget', (
     assert.equal(swRes.status, 200);
     const swCode = await swRes.text();
     const urls = extractSwPrecacheUrls(swCode);
-    assert.ok(urls.length >= 21, `Expected >= 21 precache URLs, got ${urls.length}`);
+    assert.ok(urls.length >= 18, `Expected >= 18 precache URLs, got ${urls.length}`);
     assert.ok(
       urls.includes('/calculators/compatibility'),
       'Expected /calculators/compatibility in PRECACHE_URLS'
@@ -1163,7 +1134,7 @@ describe('Tier 1 — Area 9: Zero-E-Commerce & Health Invariant', () => {
     }
   });
 
-  it('T1-I4: Open/Closed Store Status & Mandya APMC landmark strip on farmer routes', async () => {
+  it('T1-I4: Open/Closed Store Status & Ajjampur Bus Stand landmark strip on farmer routes', async () => {
     for (const route of ['/', '/products', '/crops', '/problems', '/stock-check', '/visit-contact']) {
       const res = await server.fetchHtml(`${route}?lang=en`);
       assert.equal(res.status, 200);
@@ -1172,7 +1143,7 @@ describe('Tier 1 — Area 9: Zero-E-Commerce & Health Invariant', () => {
         text.includes('Open Now') || text.includes('Closed Now'),
         `Missing Open/Closed status strip on ${route}`
       );
-      assert.ok(text.includes('APMC Main Gate'), `Missing APMC Main Gate landmark on ${route}`);
+      assert.ok(text.includes('Near Bus Stand'), `Missing Near Bus Stand landmark on ${route}`);
       assert.ok(text.includes('Directions →'), `Missing Directions link on ${route}`);
     }
   });

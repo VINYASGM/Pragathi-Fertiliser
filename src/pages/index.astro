@@ -2,14 +2,16 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBarIsland from '../components/islands/SearchBarIsland';
 import StockCheckerIsland from '../components/islands/StockCheckerIsland';
+import SoilCropFinderIsland from '../components/islands/SoilCropFinderIsland';
 import LazyMapIsland from '../components/islands/LazyMapIsland';
+import SeasonalBanner from '../components/SeasonalBanner.astro';
 import ProductCard from '../components/ProductCard.astro';
 import { getLocaleFromCookieOrUrl, t } from '../core/i18n';
 import { filterCompliantProducts } from '../core/compliance';
 import { PRODUCTS } from '../data/products';
 import { CROPS } from '../data/crops';
 import { PROBLEMS } from '../data/problems';
-import { SUBCATEGORIES } from '../data/taxonomy';
+import { AJJAMPURA_GAP_COLLECTIONS } from '../data/ajjampuraAgronomy';
 import { AUTHORIZED_BRANDS, buildWhatsappUrl, STORE_PROFILE } from '../data/storeProfile';
 import { getEffectiveStockMap } from '../server/stockRepository';
 
@@ -17,7 +19,17 @@ const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('co
 const compliantProducts = filterCompliantProducts(PRODUCTS);
 const stockMap = getEffectiveStockMap();
 const popularProducts = compliantProducts.filter((p) => p.isPopular).slice(0, 4);
-const featuredCategories = SUBCATEGORIES.slice(0, 6);
+const finderProducts = compliantProducts.map((p) => ({
+  id: p.id,
+  slug: p.slug,
+  subcategory: p.subcategory,
+  name: p.name,
+  packVariants: p.packVariants.slice(0, 1).map((v) => ({
+    skuId: v.skuId,
+    packLabel: v.packLabel,
+    indicativePriceInr: v.indicativePriceInr,
+  })),
+}));
 ---
 <BaseLayout
   title={locale === 'kn' ? 'ಮುಖಪುಟ' : 'Home'}
@@ -39,8 +51,8 @@ const featuredCategories = SUBCATEGORIES.slice(0, 6);
           </h1>
           <p class="text-[#434B46] mt-1.5 text-base">
             {locale === 'kn'
-              ? 'ಆನ್‌ಲೈನ್ ಕಾರ್ಟ್ ಇಲ್ಲ — ಹೊರಡುವ ಮುನ್ನ ದಾಸ್ತಾನು, ಲೇಬಲ್ ಪ್ರಮಾಣ ಮತ್ತು ಬೆಲೆ ಪರಿಶೀಲಿಸಿ ನೇರವಾಗಿ ಅಂಗಡಿಗೆ ಬನ್ನಿ.'
-              : 'Zero online checkout — verify pack availability, CIB&RC label doses, and Aadhaar iPOS billing details before travelling.'}
+              ? 'ಬುಕ್ಕಾಂಬುದಿ, ಶಿವನಿ, ಸೊಲ್ಲಾಪುರ, ಬೇಗೂರು, ಸೊಕ್ಕೆ ಭಾಗದ ರೈತರೇ — ಅಜ್ಜಂಪುರ ಬಸ್ ನಿಲ್ದಾಣಕ್ಕೆ ಬರುವ ಮುನ್ನ ದಾಸ್ತಾನು, ಮಣ್ಣಿನ ಸಲಹೆ ಮತ್ತು ದರ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.'
+              : 'For farmers around Ajjampura, Bukkambudi, Shivani, Sollapura & Beguru — check local soil-gap inputs, stock status & send your WhatsApp Token Slip before travelling.'}
           </p>
         </div>
 
@@ -54,20 +66,20 @@ const featuredCategories = SUBCATEGORIES.slice(0, 6);
 
         <!-- 2x2 Quick-Action Bento -->
         <div class="grid grid-cols-2 gap-3">
-          <a href={`/products?lang=${locale}`} class="p-4 rounded-xl bg-white border border-[#D8D2C5] hover:border-[#1F5137] flex flex-col gap-1 min-h-[84px]">
-            <span class="text-xs font-semibold text-[#1F5137] uppercase">{locale === 'kn' ? 'ವಿಭಾಗಗಳು' : 'Catalogue'}</span>
-            <span class="font-semibold text-base text-[#1C231F]">{locale === 'kn' ? 'ಉತ್ಪನ್ನಗಳನ್ನು ನೋಡಿ' : 'Browse Products'}</span>
+          <a href={`#soil-crop-finder`} class="p-4 rounded-xl bg-[#DCFCE7]/50 border border-[#15803D] hover:border-[#1F5137] flex flex-col gap-1 min-h-[84px]">
+            <span class="text-xs font-semibold text-[#14532D] uppercase">{locale === 'kn' ? '3 ಹಂತ' : '3-Step Finder'}</span>
+            <span class="font-semibold text-base text-[#1C231F]">{locale === 'kn' ? 'ಮಣ್ಣು ಮತ್ತು ಬೆಳೆ ಹುಡುಕಿ' : 'Soil, Crop & SHC Finder'}</span>
           </a>
-          <a href={`/crops?lang=${locale}`} class="p-4 rounded-xl bg-white border border-[#D8D2C5] hover:border-[#B5471E] flex flex-col gap-1 min-h-[84px]">
-            <span class="text-xs font-semibold text-[#B5471E] uppercase">{locale === 'kn' ? 'ಬೆಳೆ ಪ್ರಕಾರ' : 'Agronomy'}</span>
-            <span class="font-semibold text-base text-[#1C231F]">{locale === 'kn' ? 'ಬೆಳೆ ಮತ್ತು ಸಮಸ್ಯೆ' : 'Shop by Crop'}</span>
+          <a href={`/products?lang=${locale}`} class="p-4 rounded-xl bg-white border border-[#D8D2C5] hover:border-[#1F5137] flex flex-col gap-1 min-h-[84px]">
+            <span class="text-xs font-semibold text-[#1F5137] uppercase">{locale === 'kn' ? 'ಮಣ್ಣಿನ ಕೊರತೆ ಪಟ್ಟಿ' : 'Local Gaps'}</span>
+            <span class="font-semibold text-base text-[#1C231F]">{locale === 'kn' ? 'ಉತ್ಪನ್ನಗಳನ್ನು ನೋಡಿ' : 'Browse Products'}</span>
           </a>
           <a href={`/stock-check?lang=${locale}`} class="p-4 rounded-xl bg-white border border-[#D8D2C5] hover:border-[#1F5137] flex flex-col gap-1 min-h-[84px]">
             <span class="text-xs font-semibold text-[#1E3A8A] uppercase">{locale === 'kn' ? '9AM & 3PM ಅಪ್‌ಡೇಟ್' : 'Pre-Visit'}</span>
             <span class="font-semibold text-base text-[#1C231F]">{locale === 'kn' ? 'ದಾಸ್ತಾನು ಪರಿಶೀಲಿಸಿ' : 'Check Stock'}</span>
           </a>
           <a href={`/calculators/fertilizer?lang=${locale}`} class="p-4 rounded-xl bg-[#FDF3E3] border border-[#C47D12] hover:border-[#B5471E] flex flex-col gap-1 min-h-[84px]">
-            <span class="text-xs font-semibold text-[#B5471E] uppercase">{locale === 'kn' ? 'ಆಫ್‌ಲೈನ್ ಲೆಕ್ಕ' : '7 Tools'}</span>
+            <span class="text-xs font-semibold text-[#B5471E] uppercase">{locale === 'kn' ? 'ಆಫ್‌ಲೈನ್ ಲೆಕ್ಕ' : '5 Tools'}</span>
             <span class="font-semibold text-base text-[#1C231F]">{locale === 'kn' ? 'ಕೃಷಿ ಗಣಕಯಂತ್ರ' : 'Agri Calculators'}</span>
           </a>
         </div>
@@ -95,34 +107,43 @@ const featuredCategories = SUBCATEGORIES.slice(0, 6);
       </div>
     </section>
 
-    <!-- 6-Tile Illustrated Category Grid -->
+    <!-- Local Seasonal Banner System (May-Aug / Sep-Dec / Jan-Apr) -->
+    <SeasonalBanner locale={locale} products={compliantProducts} />
+
+    <!-- Interactive 3-Step Ajjampura Soil & Crop Finder + SHC Matcher -->
+    <SoilCropFinderIsland client:load locale={locale} products={finderProducts} />
+
+    <!-- 5 Ajjampura Proven Soil-Gap Product Sections -->
     <section class="space-y-3">
       <div class="flex items-center justify-between gap-2">
         <h2 class="text-xl lg:text-2xl font-semibold text-[#1C231F]">
-          {locale === 'kn' ? 'ಪ್ರಮುಖ ಕೃಷಿ ವಿಭಾಗಗಳು' : 'Browse Store Categories'}
+          {locale === 'kn' ? 'ಅಜ್ಜಂಪುರ ಮಣ್ಣಿನ ಕೊರತೆಗೆ ತಕ್ಕ ವಿಭಾಗಗಳು' : 'Shop by Ajjampura Soil Gap'}
         </h2>
         <a href={`/products?lang=${locale}`} class="text-sm font-semibold text-[#1F5137] underline">
-          {locale === 'kn' ? 'ಎಲ್ಲಾ 18 ವಿಭಾಗಗಳು →' : 'View All 18 Categories →'}
+          {locale === 'kn' ? 'ಎಲ್ಲಾ 17 ವಿಭಾಗಗಳು →' : 'View All 17 Categories →'}
         </a>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-        {featuredCategories.map((cat) => (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        {AJJAMPURA_GAP_COLLECTIONS.map((gap) => (
           <a
-            href={`/products/${cat.id}?lang=${locale}`}
-            class="bg-white border border-[#D8D2C5] rounded-xl p-4 min-h-[108px] flex flex-col justify-between hover:border-[#1F5137]"
+            href={`/products/${gap.id}?lang=${locale}`}
+            class="bg-white border border-[#D8D2C5] rounded-xl p-4 min-h-[124px] flex flex-col justify-between hover:border-[#1F5137]"
           >
-            <div class="font-semibold text-[15px] text-[#1C231F] leading-snug">{t(cat.name, locale)}</div>
-            <div class="text-xs text-[#434B46] mt-1">{t(cat.shortDesc, locale)}</div>
+            <div>
+              <span class="text-[10px] font-bold uppercase text-[#B5471E] block">{t(gap.badge, locale)}</span>
+              <div class="font-semibold text-[15px] text-[#1C231F] leading-snug mt-1">{t(gap.name, locale)}</div>
+            </div>
+            <div class="text-xs text-[#434B46] mt-1.5 line-clamp-2">{t(gap.cropMapping, locale)}</div>
           </a>
         ))}
       </div>
     </section>
 
-    <!-- Karnataka Crop Strip -->
+    <!-- Ajjampura Dominant Crop Strip -->
     <section class="space-y-3">
       <div class="flex items-center justify-between gap-2">
         <h2 class="text-xl lg:text-2xl font-semibold text-[#1C231F]">
-          {locale === 'kn' ? 'ಕರ್ನಾಟಕದ ಪ್ರಮುಖ ಬೆಳೆಗಳು' : 'Shop by Karnataka Crop'}
+          {locale === 'kn' ? 'ಅಜ್ಜಂಪುರ ಭಾಗದ ಪ್ರಮುಖ ಬೆಳೆಗಳು' : 'Ajjampura Belt Priority Crops'}
         </h2>
         <a href={`/crops?lang=${locale}`} class="text-sm font-semibold text-[#B5471E] underline">
           {locale === 'kn' ? 'ಎಲ್ಲಾ ಬೆಳೆಗಳು →' : 'View All Crops →'}
@@ -141,7 +162,7 @@ const featuredCategories = SUBCATEGORIES.slice(0, 6);
       </div>
     </section>
 
-    <!-- 4-Card Symptom-First Problem Explorer + Seasonal Advisory -->
+    <!-- 4-Card Symptom-First Problem Explorer + Ajjampura Soil Warning -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <div class="lg:col-span-8 space-y-3">
         <div class="flex items-center justify-between">
@@ -163,16 +184,16 @@ const featuredCategories = SUBCATEGORIES.slice(0, 6);
         </div>
       </div>
 
-      <!-- Warm Ochre Mungaru / Hingaru Advisory + Terracotta Calculator Spotlight -->
+      <!-- Critical Ajjampura Soil Advisory + Terracotta Calculator Spotlight -->
       <div class="lg:col-span-4 space-y-3">
         <div class="p-4 rounded-xl bg-[#FDF3E3] border border-[#C47D12] space-y-2">
           <div class="text-xs font-bold uppercase text-[#78350F]">
-            {locale === 'kn' ? 'ಮುಂಗಾರು / ಹಿಂಗಾರು ಸಲಹೆ' : 'Mungaru / Hingaru Seasonal Advisory'}
+            {locale === 'kn' ? 'ಅಜ್ಜಂಪುರ ಮಣ್ಣು ಎಚ್ಚರಿಕೆ (ಕಪ್ಪು vs ಕೆಂಪು)' : 'Ajjampura Soil Warning (Black vs Red)'}
           </div>
           <p class="text-sm text-[#1C231F]">
             {locale === 'kn'
-              ? 'ಮೆಣಸಿನಕಾಯಿ ಕಪ್ಪು ನುಸಿಗೆ ನೀಲಿ ಅಂಟು ಬಲೆ ಬಳಸಿ. ಅಡಿಕೆ ಕೊಳೆರೋಗಕ್ಕೆ ಮಳೆ ಪೂರ್ವ 1% ಬೋರ್ಡೋ ಸಿಂಪಡಿಸಿ. ಭತ್ತದ ಹಳದಿ ಎಲೆಗೆ ತಪ್ಪಾಗಿ ಯೂರಿಯಾ ಹಾಕಬೇಡಿ.'
-              : 'Use Blue Sticky Traps for Chilli Black Thrips, pre-monsoon Copper for Arecanut Koleroga, and verify Leaf Yellowing before adding Urea.'}
+              ? 'ಕಪ್ಪು ಮಣ್ಣಿಗೆ (pH > 7.5) ಸುಣ್ಣ ಹಾಕಬೇಡಿ! ಬದಲಾಗಿ ಜಿಪ್ಸಂ / ಬೆಂಟೋನೈಟ್ ಗಂಧಕ + PSB + ಕಿಲೇಟೆಡ್ Zn-EDTA / Fe-EDTA ಬಳಸಿ. ಕೆಂಪು ಮಣ್ಣಿನಲ್ಲಿ pH < 6.5 ಇದ್ದರೆ ಮಾತ್ರ ಸುಣ್ಣ ಹಾಕಿ.'
+              : 'Do NOT apply blanket lime on Kappu Mannu black soils (pH > 7.5)! Use Gypsum or Bentonite Sulphur + PSB + Zn-EDTA / Fe-EDTA. Only acidic red plots (pH < 6.5) need lime.'}
           </p>
         </div>
 
@@ -184,7 +205,7 @@ const featuredCategories = SUBCATEGORIES.slice(0, 6);
             {locale === 'kn' ? 'ನಿಮ್ಮ ಜಮೀನಿಗೆ ನಿಖರ ಗೊಬ್ಬರ ಮತ್ತು ಸಿಂಪಡಣೆ ಲೆಕ್ಕ' : 'Calculate Exact Bags & Tank Mixes Offline'}
           </div>
           <a href={`/calculators/fertilizer?lang=${locale}`} class="btn-fluid bg-white text-[#B5471E] text-sm w-full">
-            {locale === 'kn' ? 'ಗಣಕಯಂತ್ರ ತೆರೆಯಿರಿ →' : 'Open 7 Calculators →'}
+            {locale === 'kn' ? 'ಗಣಕಯಂತ್ರ ತೆರೆಯಿರಿ →' : 'Open 5 Calculators →'}
           </a>
         </div>
       </div>

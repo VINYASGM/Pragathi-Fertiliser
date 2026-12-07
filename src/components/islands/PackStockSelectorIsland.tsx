@@ -131,7 +131,21 @@ export default function PackStockSelectorIsland({
       )}
 
       {/* Contextual Offline Conversion Actions */}
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+        <button
+          type="button"
+          data-slip-add={JSON.stringify({
+            skuId: selectedVariant.skuId,
+            productId: product.id,
+            nameEn: product.name.en,
+            nameKn: product.name.kn,
+            packLabel: selectedVariant.packLabel,
+            priceInr: selectedVariant.indicativePriceInr,
+          })}
+          class="btn-fluid border-2 border-[#126E3C] text-[#126E3C] bg-[#DCFCE7]/40 text-sm hover:bg-[#DCFCE7]"
+        >
+          {locale === 'kn' ? '+ ಟೋಕನ್ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ' : '+ Add to Token Slip'}
+        </button>
         <a
           href={buildWhatsappUrl(waMessage)}
           target="_blank"

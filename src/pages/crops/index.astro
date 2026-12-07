@@ -4,12 +4,14 @@ import { getLocaleFromCookieOrUrl, t } from '../../core/i18n';
 import { CROPS } from '../../data/crops';
 import { PRODUCTS } from '../../data/products';
 import { KARNATAKA_ZONES } from '../../data/zones';
+import { AJJAMPURA_SOIL_PROFILES } from '../../data/ajjampuraAgronomy';
 import { filterCompliantProducts } from '../../core/compliance';
 
 const locale = getLocaleFromCookieOrUrl(Astro.url, Astro.request.headers.get('cookie'));
 const seasonFilter = Astro.url.searchParams.get('season') ?? 'ALL';
 const groupFilter = Astro.url.searchParams.get('group') ?? 'ALL';
 const compliantProducts = filterCompliantProducts(PRODUCTS);
+const ajjampuraZones = KARNATAKA_ZONES.filter((z) => z.zoneNumber === 4 || z.zoneNumber === 7);
 
 const filteredCrops = CROPS.filter((c) => {
   if (seasonFilter !== 'ALL' && !c.seasons.includes(seasonFilter as typeof c.seasons[number])) return false;
@@ -84,15 +86,33 @@ const filteredCrops = CROPS.filter((c) => {
       })}
     </div>
 
-    <!-- 10 Karnataka Agro-Climatic Zones Quick Reference -->
-    <section class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-3">
-      <h2 class="text-lg font-semibold text-[#1C231F]">
-        {locale === 'kn' ? 'ಕರ್ನಾಟಕದ 10 ಕೃಷಿ-ಹವಾಮಾನ ವಲಯಗಳ ಮಾರ್ಗದರ್ಶಿ' : 'Karnataka 10 Agro-Climatic Zones Guardrails'}
-      </h2>
+    <!-- Ajjampura Belt Watershed Soil, Rainfall & Borewell Drivers -->
+    <section class="bg-white border border-[#D8D2C5] rounded-xl p-5 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-lg font-semibold text-[#1C231F]">
+          {locale === 'kn'
+            ? 'ಅಜ್ಜಂಪುರ–ತರೀಕೆರೆ–ಕಡೂರು ಜಲಾನಯನ ಮಣ್ಣು ಮತ್ತು ಹವಾಮಾನ ವಾಸ್ತವ (UAHS ಶಿವಮೊಗ್ಗ ದತ್ತಾಂಶ)'
+            : 'Ajjampura Belt Soil & Climate Reality (UAHS Shivamogga Watershed Data)'}
+        </h2>
+        <a href={`/soil-finder?lang=${locale}`} class="text-sm font-semibold text-[#1F5137] underline">
+          {locale === 'kn' ? '3-ಹಂತದ ಮಣ್ಣು ಹುಡುಕಿ →' : 'Open Soil & Crop Finder →'}
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm">
+        {AJJAMPURA_SOIL_PROFILES.map((soil) => (
+          <div class="p-3.5 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4] space-y-1">
+            <div class="font-semibold text-[#1F5137]">{t(soil.name, locale)}</div>
+            <div class="text-[#434B46] text-xs">{t(soil.beltLocation, locale)}</div>
+            <div class="font-medium text-[#9A3412] text-xs">{t(soil.criticalWarning, locale)}</div>
+          </div>
+        ))}
+      </div>
+
       <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
-        {KARNATAKA_ZONES.map((z) => (
-          <div class="p-3 rounded-lg bg-[#FAF8F4] border border-[#E6E0D4] space-y-1">
-            <div class="font-semibold text-[#1F5137]">Zone {z.zoneNumber}: {t(z.name, locale)} ({z.rainfallMm})</div>
+        {ajjampuraZones.map((z) => (
+          <div class="p-3 rounded-lg bg-[#FDF3E3] border border-[#C47D12] space-y-1">
+            <div class="font-semibold text-[#78350F]">Zone {z.zoneNumber}: {t(z.name, locale)} ({z.rainfallMm})</div>
             <div class="text-[#434B46]">{z.districts.join(', ')}</div>
             <div class="text-[#1C231F]">{t(z.guardrails[0], locale)}</div>
           </div>

@@ -14,6 +14,5 @@ tags:
 ## Connections
 - [[PackStockSelectorIsland.tsx]] - `contains` [EXTRACTED]
 - [[buildWhatsappUrl()]] - `calls` [EXTRACTED]
-- [[formatFreshnessTimestamp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

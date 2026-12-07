@@ -2,7 +2,7 @@
 source_file: "src/core/search.ts"
 type: "code"
 community: "Community 2"
-location: "L43"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # normalizeQuery()
 
 ## Connections
+- [[aliasMatches()]] - `calls` [EXTRACTED]
 - [[search.ts]] - `contains` [EXTRACTED]
 - [[searchCatalog()]] - `calls` [EXTRACTED]
 

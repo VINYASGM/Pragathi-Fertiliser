@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/calculators/cost.ts"
 type: "code"
-community: "Community 11"
+community: "Community 1"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_1
 ---
 
 # STATUTORY_BENCHMARKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cost.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_1

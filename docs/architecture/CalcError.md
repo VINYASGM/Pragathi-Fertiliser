@@ -1,12 +1,12 @@
 ---
 source_file: "src/contracts/calculator.ts"
 type: "code"
-community: "Community 11"
-location: "L38"
+community: "Community 21"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_21
 ---
 
 # CalcError
@@ -15,11 +15,6 @@ tags:
 - [[LocalizedText]] - `references` [EXTRACTED]
 - [[area.ts]] - `imports` [EXTRACTED]
 - [[calculator.ts]] - `contains` [EXTRACTED]
-- [[cost.ts]] - `imports` [EXTRACTED]
-- [[fertilizer.ts]] - `imports` [EXTRACTED]
-- [[pesticide.ts]] - `imports` [EXTRACTED]
-- [[seed.ts]] - `imports` [EXTRACTED]
-- [[shc.ts]] - `imports` [EXTRACTED]
 - [[spray.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_21

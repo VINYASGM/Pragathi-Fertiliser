@@ -1,18 +1,17 @@
 ---
 source_file: "src/contracts/calculator.ts"
 type: "code"
-community: "Community 12"
-location: "L105"
+community: "Community 11"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_11
 ---
 
 # PesticideCalcInput
 
 ## Connections
 - [[calculator.ts]] - `contains` [EXTRACTED]
-- [[pesticide.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_11

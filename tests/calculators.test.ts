@@ -3,10 +3,8 @@ import assert from 'node:assert/strict';
 import { convertLandArea } from '../src/core/calculators/area.ts';
 import { calculateFertilizerRequirement } from '../src/core/calculators/fertilizer.ts';
 import { calculatePesticideDosage } from '../src/core/calculators/pesticide.ts';
-import { calculateSeedRequirement, getSeedCropOptions } from '../src/core/calculators/seed.ts';
 import { calculateSpraySolution } from '../src/core/calculators/spray.ts';
 import { calculateFertilizerCost } from '../src/core/calculators/cost.ts';
-import { calculateShcNutrients } from '../src/core/calculators/shc.ts';
 import { checkTankMixCompatibility } from '../src/core/calculators/compatibility.ts';
 import {
   buildCalculatorCompatibilityOptions,
@@ -14,12 +12,11 @@ import {
   buildCalculatorPesticideOptions,
   calculateFertilizerWithCrops,
   calculatePesticideWithOptions,
-  calculateShcWithCrops,
 } from '../src/core/calculators/pure.ts';
 import { CROPS } from '../src/data/crops.ts';
 import { PRODUCTS } from '../src/data/products.ts';
 
-describe('All 7 Offline Agronomic Calculators', () => {
+describe('All Offline Agronomic Calculators', () => {
   it('Calc 4 (Land Area): converts 2 Acres + 15 Guntas to exactly 2.375 Acres (preventing 2.15 decimal trap)', () => {
     const res = convertLandArea({ mode: 'RTC_COMPOUND', acres: 2, guntas: 15 });
     assert.equal(res.ok, true);
@@ -178,41 +175,6 @@ describe('All 7 Offline Agronomic Calculators', () => {
     if (!mancozebGuava.ok) assert.equal(mancozebGuava.code, 'CROP_RESTRICTED');
   });
 
-  it('Calc 3 (Seed): Applies Real Value adjustment, supports Chilli/Tomato/Onion, and rejects vegetative crops cleanly', () => {
-    const res = calculateSeedRequirement({
-      cropId: 'ragi',
-      sowingMethod: 'drill',
-      areaAcres: 2,
-      purityPct: 90,
-      germinationPct: 75, // RV = 67.5% (<75%)
-    });
-    assert.equal(res.ok, true);
-    if (res.ok) {
-      assert.equal(res.baseRateKgPerAcre, 8);
-      assert.equal(res.realValuePct, 67.5);
-      assert.ok(res.adjustedRateKgPerAcre > 11.8);
-      assert.ok(res.alerts.some((a) => a.en.includes('75%')));
-    }
-
-    const onionRes = calculateSeedRequirement({ cropId: 'onion', sowingMethod: 'nursery', areaAcres: 1 });
-    assert.equal(onionRes.ok, true);
-    if (onionRes.ok) assert.equal(onionRes.baseRateKgPerAcre, 3);
-
-    const tomatoRes = calculateSeedRequirement({ cropId: 'tomato', sowingMethod: 'nursery', areaAcres: 1 });
-    assert.equal(tomatoRes.ok, true);
-    if (tomatoRes.ok) assert.equal(tomatoRes.packetsNeeded, 6);
-
-    const bananaErr = calculateSeedRequirement({ cropId: 'banana', sowingMethod: 'nursery', areaAcres: 1 });
-    assert.equal(bananaErr.ok, false);
-    if (!bananaErr.ok) assert.equal(bananaErr.code, 'VEGETATIVE_PROPAGATION');
-
-    const unknownErr = calculateSeedRequirement({ cropId: 'nonexistent', sowingMethod: 'drill', areaAcres: 1 });
-    assert.equal(unknownErr.ok, false);
-    if (!unknownErr.ok) assert.equal(unknownErr.code, 'UNKNOWN_CROP');
-
-    assert.ok(getSeedCropOptions().length >= 9);
-  });
-
   it('Calc 5 (Spray): Computes 10m x 10m field calibration and exact partial tank', () => {
     const res = calculateSpraySolution({
       mode: 'CALIBRATION_10X10',
@@ -252,69 +214,6 @@ describe('All 7 Offline Agronomic Calculators', () => {
       assert.ok(res.exactProRataTotalInr < res.wholeBagCashTotalInr);
       assert.equal(res.carrierComparison.length, 3);
       assert.ok(res.statutoryFootnote.en.includes('Indicative MRP'));
-    }
-  });
-
-  it('Calc 7 (SHC): Converts elemental P/K, handles S & B deficiencies, and matches slim crop options', () => {
-    const acidRes = calculateShcNutrients({
-      cropId: 'arecanut',
-      areaAcres: 1,
-      mode: 'LAB_NUMERIC',
-      standard: 'KARNATAKA_25',
-      nKgHa: 200,
-      pValueKgHa: 12,
-      pUnit: 'P',
-      kValueKgHa: 150,
-      kUnit: 'K',
-      ph: 5.0,
-      ecDsM: 0.8,
-      sPpm: 6,
-      bPpm: 0.2,
-    });
-    assert.equal(acidRes.ok, true);
-    if (acidRes.ok) {
-      assert.ok(Math.abs((acidRes.p2o5KgHaConverted ?? 0) - 27.48) < 0.1);
-      assert.ok(Math.abs((acidRes.k2oKgHaConverted ?? 0) - 180) < 0.1);
-      assert.ok(acidRes.amendmentRecommendations.some((r) => r.title.en.toLowerCase().includes('lime')));
-      assert.ok(acidRes.amendmentRecommendations.some((r) => r.title.en.toLowerCase().includes('sulphur')));
-      assert.ok(acidRes.amendmentRecommendations.some((r) => r.title.en.toLowerCase().includes('boron')));
-    }
-
-    const sodicRes = calculateShcNutrients({
-      cropId: 'paddy',
-      areaAcres: 2,
-      mode: 'QUICK_LMH',
-      standard: 'NATIONAL_30',
-      nRating: 'LOW',
-      pRating: 'MEDIUM',
-      kRating: 'HIGH',
-      ph: 8.8,
-      ecDsM: 4.5,
-    });
-    assert.equal(sodicRes.ok, true);
-    if (sodicRes.ok) {
-      assert.ok(sodicRes.amendmentRecommendations.some((r) => r.title.en.toLowerCase().includes('gypsum')));
-      assert.ok(sodicRes.alerts.some((a) => a.en.includes('EC')));
-    }
-
-    const slimCrops = buildCalculatorCropOptions(CROPS);
-    const slimSodic = calculateShcWithCrops(
-      {
-        cropId: 'paddy',
-        areaAcres: 2,
-        mode: 'QUICK_LMH',
-        standard: 'NATIONAL_30',
-        nRating: 'LOW',
-        pRating: 'MEDIUM',
-        kRating: 'HIGH',
-        ph: 8.8,
-        ecDsM: 4.5,
-      },
-      slimCrops
-    );
-    assert.equal(slimSodic.ok, true);
-    if (sodicRes.ok && slimSodic.ok) {
-      assert.deepEqual(slimSodic.totalForArea, sodicRes.totalForArea);
     }
   });
 

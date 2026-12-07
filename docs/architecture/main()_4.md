@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/parse-coderabbit-review.js"
 type: "code"
-community: "Community 4"
+community: "Community 7"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_7
 ---
 
 # main()
@@ -17,4 +17,4 @@ tags:
 - [[parseReviewComments()]] - `calls` [EXTRACTED]
 - [[updatePrdWithRemediations()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_7

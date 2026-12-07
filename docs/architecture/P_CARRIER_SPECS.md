@@ -1,19 +1,19 @@
 ---
-source_file: "src/core/calculators/fertilizer.ts"
+source_file: "src/core/calculators/pure.ts"
 type: "code"
-community: "Community 14"
-location: "L22"
+community: "Community 1"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # P_CARRIER_SPECS
 
 ## Connections
-- [[calculatorsindex.ts]] - `re_exports` [EXTRACTED]
 - [[cost.ts]] - `imports` [EXTRACTED]
-- [[fertilizer.ts]] - `contains` [EXTRACTED]
+- [[fertilizer.ts]] - `imports` [EXTRACTED]
+- [[pure.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

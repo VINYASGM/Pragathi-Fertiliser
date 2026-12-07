@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/islands/CalculatorSuiteIsland.tsx"
+source_file: "src/components/islands/LazyMapIsland.tsx"
 type: "code"
 community: "Community 2"
-location: "L31"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,7 @@ tags:
 # Props
 
 ## Connections
-- [[CalculatorSuiteIsland.tsx]] - `contains` [EXTRACTED]
-- [[CropProfile]] - `references` [EXTRACTED]
-- [[EffectiveStockView]] - `references` [EXTRACTED]
-- [[Locale]] - `references` [EXTRACTED]
-- [[ProductRecord]] - `references` [EXTRACTED]
+- [[LazyMapIsland.tsx]] - `contains` [EXTRACTED]
+- [[Locale_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

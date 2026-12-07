@@ -1,0 +1,120 @@
+---
+import type { Locale, ProductRecord } from '../contracts';
+import { t } from '../core/i18n';
+import {
+  AJJAMPURA_SEASONAL_BANNERS,
+  getActiveAjjampuraSeason,
+} from '../data/ajjampuraAgronomy';
+
+interface Props {
+  locale: Locale;
+  products: readonly ProductRecord[];
+}
+
+const { locale, products } = Astro.props;
+const activeSeason = getActiveAjjampuraSeason();
+const productMap = new Map(products.map((p) => [p.id, p]));
+---
+<section
+  id="ajjampura-seasonal-banner"
+  class="rounded-2xl border-2 border-[#C47D12] bg-[#FDF3E3] p-4 sm:p-5 space-y-4"
+  aria-label={locale === 'kn' ? 'ಅಜ್ಜಂಪುರ ಹಂಗಾಮು ಸಲಹೆ' : 'Ajjampura Seasonal Advisory'}
+>
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <div class="text-xs font-bold uppercase tracking-wide text-[#78350F]">
+      {locale === 'kn'
+        ? 'ಅಜ್ಜಂಪುರ ಮಳೆ ಮತ್ತು ಹಂಗಾಮು ಕ್ಯಾಲೆಂಡರ್ (60% ಮುಂಗಾರು · 33% ಹಿಂಗಾರು · 6% ಬೇಸಿಗೆ)'
+        : 'Ajjampura Rainfall Calendar (60% Kharif · 33% Rabi · 6% Summer)'}
+    </div>
+    <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="Season switcher">
+      {AJJAMPURA_SEASONAL_BANNERS.map((season) => {
+        const isCurrent = season.id === activeSeason;
+        return (
+          <button
+            type="button"
+            data-season-tab={season.id}
+            aria-selected={isCurrent ? 'true' : 'false'}
+            class:list={[
+              'min-h-[36px] px-3 py-1 rounded-full text-xs font-semibold border transition',
+              isCurrent
+                ? 'bg-[#B5471E] text-white border-[#B5471E]'
+                : 'bg-white text-[#1C231F] border-[#D8D2C5] hover:border-[#B5471E]',
+            ]}
+          >
+            {season.id === 'kharif'
+              ? (locale === 'kn' ? 'ಮೇ–ಆಗಸ್ಟ್ (ಮುಂಗಾರು)' : 'May–Aug (Kharif)')
+              : season.id === 'rabi'
+                ? (locale === 'kn' ? 'ಸೆಪ್ಟೆಂ–ಡಿಸೆಂ (ಹಿಂಗಾರು)' : 'Sep–Dec (Rabi)')
+                : (locale === 'kn' ? 'ಜನ–ಏಪ್ರಿಲ್ (ಬೇಸಿಗೆ)' : 'Jan–Apr (Summer)')}
+          </button>
+        );
+      })}
+    </div>
+  </div>
+
+  {AJJAMPURA_SEASONAL_BANNERS.map((season) => {
+    const isCurrent = season.id === activeSeason;
+    return (
+      <div data-season-panel={season.id} hidden={!isCurrent} class="space-y-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full bg-[#1F5137] text-white text-xs font-semibold">
+            {t(season.monthsLabel, locale)}
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-white border border-[#C47D12] text-xs font-semibold text-[#78350F]">
+            {t(season.rainfallShare, locale)}
+          </span>
+        </div>
+
+        <h2 class="text-lg sm:text-xl font-semibold text-[#1C231F]">
+          {t(season.headline, locale)}
+        </h2>
+        <p class="text-sm text-[#1C231F] leading-relaxed">
+          {t(season.actionSummary, locale)}
+        </p>
+
+        <div class="flex flex-wrap gap-2">
+          {season.priorityInputs.map((item) => {
+            const prod = productMap.get(item.productId);
+            const href = prod ? `/products/${prod.subcategory}/${prod.slug}?lang=${locale}` : `/products?lang=${locale}`;
+            return (
+              <a
+                href={href}
+                class="min-h-[40px] px-3 py-1.5 rounded-lg bg-white border border-[#C47D12] text-xs sm:text-sm font-semibold text-[#1F5137] hover:border-[#1F5137] inline-flex items-center"
+              >
+                {t(item.label, locale)} →
+              </a>
+            );
+          })}
+        </div>
+
+        <p class="text-xs font-medium text-[#78350F]">
+          {t(season.advisoryTip, locale)}
+        </p>
+      </div>
+    );
+  })}
+</section>
+
+<script is:inline>
+  (() => {
+    const root = document.getElementById('ajjampura-seasonal-banner');
+    if (!root) return;
+    const tabs = root.querySelectorAll('[data-season-tab]');
+    const panels = root.querySelectorAll('[data-season-panel]');
+    tabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-season-tab');
+        tabs.forEach((t) => {
+          const active = t.getAttribute('data-season-tab') === target;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          t.className = active
+            ? 'min-h-[36px] px-3 py-1 rounded-full text-xs font-semibold border transition bg-[#B5471E] text-white border-[#B5471E]'
+            : 'min-h-[36px] px-3 py-1 rounded-full text-xs font-semibold border transition bg-white text-[#1C231F] border-[#D8D2C5] hover:border-[#B5471E]';
+        });
+        panels.forEach((p) => {
+          p.hidden = p.getAttribute('data-season-panel') !== target;
+        });
+      });
+    });
+  })();
+</script>

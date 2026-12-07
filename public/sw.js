@@ -1,16 +1,15 @@
-const CACHE_NAME = 'pragathi-agri-v3';
+const CACHE_NAME = 'pragathi-agri-v5';
 const PRECACHE_URLS = [
   '/',
   '/products',
   '/crops',
+  '/soil-finder',
   '/problems',
   '/calculators/fertilizer',
   '/calculators/pesticide',
-  '/calculators/seed',
   '/calculators/area',
   '/calculators/spray',
   '/calculators/cost',
-  '/calculators/shc',
   '/calculators/results',
   '/visit-contact',
   '/about',
@@ -19,7 +18,6 @@ const PRECACHE_URLS = [
   '/images/products/fertilizer-bag.svg',
   '/images/products/bottle.svg',
   '/images/products/pouch.svg',
-  '/images/products/seed-pack.svg',
   '/images/products/accessory.svg',
 ];
 

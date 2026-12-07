@@ -12,9 +12,8 @@ tags:
 # storeProfile.ts
 
 ## Connections
+- [[AJJAMPURA_CATCHMENT_VILLAGES]] - `contains` [EXTRACTED]
 - [[AUTHORIZED_BRANDS]] - `contains` [EXTRACTED]
-- [[BaseLayout.astro]] - `imports_from` [EXTRACTED]
-- [[BrandRecord]] - `imports` [EXTRACTED]
 - [[CalculatorResultsIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[CalculatorSuiteIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[EnquiryFormIsland.tsx]] - `imports_from` [EXTRACTED]
@@ -23,13 +22,15 @@ tags:
 - [[STORE_PROFILE]] - `contains` [EXTRACTED]
 - [[SearchBarIsland.tsx]] - `imports_from` [EXTRACTED]
 - [[StockCheckerIsland.tsx]] - `imports_from` [EXTRACTED]
-- [[StoreProfile]] - `imports` [EXTRACTED]
+- [[TODO Replace remaining placeholders (phone, exact Plus Code, licences, and exac]] - `rationale_for` [EXTRACTED]
+- [[TokenSlipWidget.astro]] - `imports_from` [EXTRACTED]
 - [[categoryindex.astro]] - `imports_from` [EXTRACTED]
 - [[slug.astro]] - `imports_from` [EXTRACTED]
 - [[about.astro]] - `imports_from` [EXTRACTED]
+- [[ajjampura-agronomy.test.ts]] - `imports_from` [EXTRACTED]
 - [[buildDirectionsUrl()]] - `contains` [EXTRACTED]
 - [[buildWhatsappUrl()]] - `contains` [EXTRACTED]
-- [[contractsindex.ts]] - `imports_from` [EXTRACTED]
+- [[m1-catalog-integrity.test.ts]] - `imports_from` [EXTRACTED]
 - [[pagesindex.astro]] - `imports_from` [EXTRACTED]
 - [[problemsindex.astro]] - `imports_from` [EXTRACTED]
 - [[productsindex.astro]] - `imports_from` [EXTRACTED]

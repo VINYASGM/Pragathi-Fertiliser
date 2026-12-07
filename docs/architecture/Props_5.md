@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/islands/PackStockSelectorIsland.tsx"
+source_file: "src/components/islands/EnquiryFormIsland.tsx"
 type: "code"
 community: "Community 2"
-location: "L6"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,6 @@ tags:
 # Props
 
 ## Connections
-- [[EffectiveStockView]] - `references` [EXTRACTED]
-- [[Locale]] - `references` [EXTRACTED]
-- [[PackStockSelectorIsland.tsx]] - `contains` [EXTRACTED]
-- [[ProductRecord]] - `references` [EXTRACTED]
+- [[EnquiryFormIsland.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

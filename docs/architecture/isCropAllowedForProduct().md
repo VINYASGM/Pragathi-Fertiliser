@@ -1,20 +1,22 @@
 ---
 source_file: "src/core/compliance.ts"
 type: "code"
-community: "Community 5"
-location: "L82"
+community: "Community 1"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_1
 ---
 
 # isCropAllowedForProduct()
 
 ## Connections
-- [[calculatePesticideDosage()]] - `calls` [EXTRACTED]
 - [[compliance-stock.test.ts]] - `imports` [EXTRACTED]
 - [[compliance.ts]] - `contains` [EXTRACTED]
-- [[pesticide.ts]] - `imports` [EXTRACTED]
+- [[isRegisteredProductAllowedForCrop()]] - `calls` [EXTRACTED]
+- [[m1-catalog-integrity.test.ts]] - `imports` [EXTRACTED]
+- [[matchesBuiltinRestriction()]] - `calls` [EXTRACTED]
+- [[pure.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_1

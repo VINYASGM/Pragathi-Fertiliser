@@ -1,17 +1,26 @@
 ---
-source_file: "src/pages/stock-check.astro"
+source_file: "src/contracts/product.ts"
 type: "code"
-community: "Community 0"
-location: "L9"
+community: "Community 12"
+location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_12
 ---
 
-# locale
+# Locale
 
 ## Connections
-- [[stock-check.astro]] - `contains` [EXTRACTED]
+- [[AdminStockIsland.tsx]] - `imports` [EXTRACTED]
+- [[CalculatorResultsIsland.tsx]] - `imports` [EXTRACTED]
+- [[LazyMapIsland.tsx]] - `imports` [EXTRACTED]
+- [[Props]] - `references` [EXTRACTED]
+- [[Props_1]] - `references` [EXTRACTED]
+- [[Props_2]] - `references` [EXTRACTED]
+- [[Props_3]] - `references` [EXTRACTED]
+- [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
+- [[i18n.ts]] - `imports` [EXTRACTED]
+- [[product.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_12

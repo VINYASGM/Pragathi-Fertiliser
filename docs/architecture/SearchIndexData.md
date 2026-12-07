@@ -12,9 +12,6 @@ tags:
 # SearchIndexData
 
 ## Connections
-- [[CropProfile]] - `references` [EXTRACTED]
-- [[ProblemCard]] - `references` [EXTRACTED]
-- [[ProductRecord]] - `references` [EXTRACTED]
 - [[search.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

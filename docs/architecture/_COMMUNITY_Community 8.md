@@ -1,37 +1,40 @@
 ---
 type: community
-cohesion: 0.09
-members: 22
+cohesion: 0.08
+members: 25
 ---
 
 # Community 8
 
-**Cohesion:** 0.09 - loosely connected
-**Members:** 22 nodes
+**Cohesion:** 0.08 - loosely connected
+**Members:** 25 nodes
 
 ## Members
-- [[.astro]] - concept - tsconfig.json
-- [[astrotsconfigsstrict]] - concept - tsconfig.json
-- [[compilerOptions]] - code - tsconfig.json
-- [[dist]] - concept - tsconfig.json
-- [[exclude]] - code - tsconfig.json
-- [[extends]] - code - tsconfig.json
-- [[include]] - code - tsconfig.json
-- [[jsx]] - code - tsconfig.json
-- [[jsxImportSource]] - code - tsconfig.json
-- [[module]] - code - tsconfig.json
-- [[moduleResolution]] - code - tsconfig.json
-- [[noImplicitAny]] - code - tsconfig.json
-- [[node_modules]] - concept - tsconfig.json
-- [[paths]] - code - tsconfig.json
-- [[skipLibCheck]] - code - tsconfig.json
-- [[src.astro]] - concept - tsconfig.json
-- [[src.ts]] - concept - tsconfig.json
-- [[src.tsx]] - concept - tsconfig.json
-- [[strict]] - code - tsconfig.json
-- [[target]] - code - tsconfig.json
-- [[tests.ts]] - concept - tsconfig.json
-- [[tsconfig.json]] - code - tsconfig.json
+- [[$schema]] - code - .agents/settings.json
+- [[.agentssettings.json]] - code - .agents/settings.json
+- [[autoRemediation]] - code - .agents/settings.json
+- [[automatedReviewEngine]] - code - .agents/settings.json
+- [[automatedReviewer]] - code - .agents/settings.json
+- [[baseBranch]] - code - .agents/settings.json
+- [[configPath]] - code - .agents/settings.json
+- [[disallowHallucinatedDependencies]] - code - .agents/settings.json
+- [[enabled]] - code - .agents/settings.json
+- [[enforceSurgicalEdits]] - code - .agents/settings.json
+- [[enforceTdd]] - code - .agents/settings.json
+- [[goalPolicy]] - code - .agents/settings.json
+- [[instructions_1]] - code - .agents/settings.json
+- [[instructions]] - code - .agents/settings.json
+- [[knowledgeSources]] - code - .agents/settings.json
+- [[name]] - code - .agents/settings.json
+- [[openPrOnExhaustion]] - code - .agents/settings.json
+- [[parserScript]] - code - .agents/settings.json
+- [[planningPolicy]] - code - .agents/settings.json
+- [[primaryContextSource]] - code - .agents/settings.json
+- [[requireGraphTopologyQuery]] - code - .agents/settings.json
+- [[reviewGate]] - code - .agents/settings.json
+- [[secondaryContextSource]] - code - .agents/settings.json
+- [[taskPrefix]] - code - .agents/settings.json
+- [[version]] - code - .agents/settings.json
 
 ## Live Query (requires Dataview plugin)
 

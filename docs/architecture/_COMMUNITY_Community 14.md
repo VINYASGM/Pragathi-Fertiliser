@@ -1,24 +1,30 @@
 ---
 type: community
-cohesion: 0.33
-members: 9
+cohesion: 0.21
+members: 15
 ---
 
 # Community 14
 
-**Cohesion:** 0.33 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.21 - loosely connected
+**Members:** 15 nodes
 
 ## Members
-- [[CarrierSpec]] - code - src/core/calculators/fertilizer.ts
-- [[FertilizerCalcInput]] - code - src/contracts/calculator.ts
-- [[FertilizerLineResult]] - code - src/contracts/calculator.ts
-- [[P_CARRIER_SPECS]] - code - src/core/calculators/fertilizer.ts
-- [[ROUND2()_2]] - code - src/core/calculators/fertilizer.ts
-- [[buildLine()]] - code - src/core/calculators/fertilizer.ts
-- [[calculateFertilizerRequirement()]] - code - src/core/calculators/fertilizer.ts
-- [[fertilizer.ts]] - code - src/core/calculators/fertilizer.ts
-- [[getStageShares()]] - code - src/core/calculators/fertilizer.ts
+- [[BIO_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
+- [[CHEM_CLASS_LABELS]] - code - src/core/calculators/compatibilityPure.ts
+- [[COMPATIBILITY_RULES]] - code - src/core/calculators/compatibilityPure.ts
+- [[CompatibilityRule]] - code - src/core/calculators/compatibilityPure.ts
+- [[PHOSPHATE_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
+- [[STANDARD_WALES_MIXING_ORDER]] - code - src/core/calculators/compatibilityPure.ts
+- [[SULPHATE_TOKENS]] - code - src/core/calculators/compatibilityPure.ts
+- [[checkTankMixCompatibility()]] - code - src/core/calculators/compatibility.ts
+- [[checkTankMixCompatibilityWithCatalog()]] - code - src/core/calculators/compatibilityPure.ts
+- [[classifyFertilizerOrConditioner()]] - code - src/core/calculators/compatibilityPure.ts
+- [[classifyProduct()]] - code - src/core/calculators/compatibilityPure.ts
+- [[compatibility.ts]] - code - src/core/calculators/compatibility.ts
+- [[compatibilityPure.ts]] - code - src/core/calculators/compatibilityPure.ts
+- [[evaluateEnvironmentCautions()]] - code - src/core/calculators/compatibilityPure.ts
+- [[getWalesBucket()]] - code - src/core/calculators/compatibilityPure.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +34,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[fertilizer.ts]] - degree 18, connects to 6 communities
-- [[calculateFertilizerRequirement()]] - degree 9, connects to 3 communities
-- [[FertilizerLineResult]] - degree 3, connects to 2 communities
-- [[P_CARRIER_SPECS]] - degree 3, connects to 2 communities
-- [[FertilizerCalcInput]] - degree 2, connects to 1 community
+- [[compatibility.ts]] - degree 6, connects to 2 communities

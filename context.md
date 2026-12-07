@@ -13,23 +13,20 @@
 
 ## 2. Active Application Context: Pragathi Fertiliser (Offline Store Platform)
 
-- **Core Mission**: Strictly offline-first retail discovery, agronomic education, and store-visit platform for Karnataka & South Indian farmers. **Zero e-commerce** (no cart, checkout, payment gateway, online orders, or shipping).
-- **Target Stack**: Astro 5 (SSR/SSG) + TypeScript + Preact Islands + Tailwind CSS + SQLite (`better-sqlite3`) + Service Worker PWA (`<80 KB` gzipped initial JS).
-- **Languages**: Kannada (`KN`) & English (`EN`) first-class bilingual data + phonetic Kanglish aliases + Web Speech API (`kn-IN` / `en-IN`).
-- **3 Product Divisions / 18 Subcategories**: Fertilizers (8), Crop Protection (6), Other Products (4).
-- **7 Offline-Capable Calculators**:
-  1. Fertilizer Requirement (UASB/ICAR/CPCRI RDF + Arecanut palm mode + whole-bag carryover)
+- **Core Mission**: Strictly offline-first retail discovery, agronomic education, and store-visit platform for **Ajjampura–Tarikere–Kadur** belt farmers (`"Pragati Nilaya", T.M.C. Road, Near Bus Stand, Ajjampur – 577547`). **Zero e-commerce** (pre-visit coordination via **WhatsApp Inquiry / Token Slip** and sticky yellow-leaf photo WhatsApp CTA).
+- **Target Stack**: Astro 5 (SSR/SSG) + TypeScript + Preact Islands + Tailwind CSS + SQLite (`better-sqlite3`) + Service Worker PWA (`pragathi-agri-v5`, `<80 KB` gzipped initial JS).
+- **Languages**: Kannada (`KN` Default) & English (`EN`) first-class bilingual data (`ಪ್ರತಿ ಎಕರೆಗೆ` / `ಪ್ರತಿ ಮರಕ್ಕೆ`) + phonetic Kanglish aliases + Web Speech API (`kn-IN` / `en-IN`).
+- **5 Ajjampura Soil-Gap Collections + 17 Statutory Subcategories**: Zinc & Sulphur Boosters, Alkaline Soil Correctors (`Kappu Mannu` pH > 7.5 no-lime rule), Drip / WSF, Orchard & Micronutrient Mixes, Bulk / Subsidized Basal Fertilizers (67 products / 86 SKUs across 16 Ajjampura-belt crops; `coffee` and `cardamom` removed).
+- **5 Offline-Capable Calculators**:
+  1. Fertilizer Requirement (UASB/ICAR/CPCRI RDF + Arecanut/Coconut palm mode + whole-bag carryover)
   2. Label-Locked Pesticide Dosage (Verified SKU label OR physical bottle rate; zero guessing)
-  3. Seed Requirement (UASB/APSSCA norms + Real Value `(Purity × Germ)/100`)
-  4. Karnataka Land Area Converter (Compound `Acre + Gunta/40` default preventing `2A 15G = 2.15` trap)
-  5. Spray Solution & Calibration (`15L/16L/20L/200L` + `10m × 10m` field calibration)
-  6. Fertilizer Cost Estimation (GoI MRPs + DAP vs SSP vs 20:20:0:13 + Pro-Rata vs Whole-Bag)
-  7. Nutrient Requirement & SHC (`P₂O₅ = P×2.29`, `K₂O = K×1.20`, `pH/EC` alerts, `±25%`/`±30%` toggle)
+  3. Karnataka Land Area Converter (Compound `Acre + Gunta/40` default preventing `2A 15G = 2.15` trap)
+  4. Spray Solution & Calibration (`15L/16L/20L/200L` + `10m × 10m` field calibration)
+  5. Fertilizer Cost Estimation (GoI MRPs + DAP vs SSP vs 20:20:0:13 + Pro-Rata vs Whole-Bag)
 - **4-State Manual Stock Model**: `IN_STOCK`, `LIMITED_STOCK`, `OUT_OF_STOCK`, `CONFIRMATION_REQUIRED` (auto-degraded after `>24h`), updated twice daily (9 AM & 3 PM) via protected `/admin/stock`.
 - **Non-Negotiable Statutory Invariants**:
   - **Insecticides Act 1968**: Toxicity Diamond (Rules 19(3)–(5)), zero `"safe"/"non-poisonous"/"harmless"` claims (Rule 19(8)), hard-block Paraquat (S.O. 5234(E)) + Dicofol/Dinocap/Methomyl (S.O. 4294(E)) + Monocrotophos 36% SL, watch Carbosulfan (S.O. 4649(E)), crop/state exclusions, Zone 5 silkworm warnings.
   - **FCO 1985**: Urea `45 kg @ ₹266.50`, DAP `50 kg @ ₹1,350`, Aadhaar-biometric iPOS billing reminder, S.O. 2106(E) anti-bundling, DAP+Zn / Ca(NO₃)₂+P/S incompatibility alerts.
-  - **Seeds Act 1966**: Azure Blue Certified (9-mo validity) / Opal Green TL tags, min germination/purity %, Bt Cotton price caps (`₹635`/`₹901`).
 
 ---
 

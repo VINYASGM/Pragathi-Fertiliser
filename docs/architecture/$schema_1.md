@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/settings.json"
 type: "code"
-community: "Community 7"
+community: "Community 9"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_9
 ---
 
 # $schema
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.antigravitysettings.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_9

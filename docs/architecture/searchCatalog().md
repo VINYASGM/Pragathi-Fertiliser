@@ -2,7 +2,7 @@
 source_file: "src/core/search.ts"
 type: "code"
 community: "Community 2"
-location: "L64"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,7 +16,7 @@ tags:
 - [[SearchBarIsland.tsx]] - `imports` [EXTRACTED]
 - [[StockCheckerIsland()]] - `calls` [EXTRACTED]
 - [[StockCheckerIsland.tsx]] - `imports` [EXTRACTED]
-- [[filterCompliantProducts()]] - `calls` [EXTRACTED]
+- [[ajjampura-agronomy.test.ts]] - `imports` [EXTRACTED]
 - [[matchesAnyToken()]] - `calls` [EXTRACTED]
 - [[normalizeQuery()]] - `calls` [EXTRACTED]
 - [[search.test.ts]] - `imports` [EXTRACTED]

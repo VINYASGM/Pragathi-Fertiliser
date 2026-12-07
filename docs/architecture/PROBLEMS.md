@@ -16,7 +16,6 @@ tags:
 - [[pagesindex.astro]] - `imports` [EXTRACTED]
 - [[problems.ts]] - `contains` [EXTRACTED]
 - [[problemsindex.astro]] - `imports` [EXTRACTED]
-- [[productsindex.astro]] - `imports` [EXTRACTED]
 - [[search.test.ts]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

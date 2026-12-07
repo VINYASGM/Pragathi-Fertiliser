@@ -110,7 +110,7 @@ describe('Compliance Gate & Stock Freshness', () => {
     assert.ok(resKn.violations.some((v) => v.includes('Rule 19(8)')));
   });
 
-  it('enforces FCO (nutrientGrade, Urea 45 kg ceiling), Seeds Act (seedMeta, Bt Cotton caps), and CIB&RC fields', () => {
+  it('enforces FCO (nutrientGrade, Urea 45 kg ceiling) and CIB&RC fields', () => {
     const overpricedUrea: ProductRecord = {
       ...baseProduct,
       id: 'prod-urea',
@@ -147,21 +147,6 @@ describe('Compliance Gate & Stock Freshness', () => {
       nutrientGrade: undefined,
     };
     assert.equal(validateProductCompliance(missingGradeComplex).valid, false);
-
-    const overpricedBtCotton: ProductRecord = {
-      ...baseProduct,
-      id: 'prod-bad-bt',
-      subcategory: 'seeds',
-      framework: 'SEEDS_ACT',
-      toxicityCategory: 'NONE',
-      cibrcRegNo: undefined,
-      activeKey: 'bt-cotton-bg2',
-      seedMeta: { tagColor: 'OPAL_GREEN', minGerminationPct: 75, physicalPurityPct: 98, validityMonths: 9, isBtCotton: true },
-      packVariants: [
-        { skuId: 'sku-bad-bt', productId: 'prod-bad-bt', packLabel: '450 g', netQty: 450, netUnit: 'g', printedMrpInr: 950, indicativePriceInr: 950 },
-      ],
-    };
-    assert.equal(validateProductCompliance(overpricedBtCotton).valid, false);
 
     const missingAntidoteCibrc: ProductRecord = {
       ...baseProduct,

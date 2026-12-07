@@ -27,7 +27,7 @@ export const PROBLEMS: readonly ProblemCard[] = [
     id: 'zn-khaira-deficiency',
     category: 'NUTRIENT_DEFICIENCY',
     title: { en: 'Zinc Deficiency / Khaira (Upper Leaf Rust Spots)', kn: 'ಜಿಂಕ್ ಕೊರತೆ / ಖೈರಾ ರೋಗ (ಹೊಸ ಎಲೆಗಳಲ್ಲಿ ತುಕ್ಕು ಚುಕ್ಕೆ)' },
-    cropIds: ['paddy', 'maize', 'sugarcane', 'tomato', 'onion'],
+    cropIds: ['paddy', 'maize', 'sugarcane', 'tomato', 'onion', 'ragi', 'jowar'],
     stageIds: ['active_tillering', 'vegetative'],
     symptomCue: {
       en: 'Rusty-brown spots and bleached bands on young middle/upper leaves; stunted tillering in submerged paddy.',
@@ -115,7 +115,7 @@ export const PROBLEMS: readonly ProblemCard[] = [
     id: 'koleroga-fruit-rot',
     category: 'DISEASE',
     title: { en: 'Arecanut / Pepper / Coconut Koleroga & Fruit Rot', kn: 'ಅಡಿಕೆ / ಕಾಳುಮೆಣಸು / ತೆಂಗು ಕೊಳೆರೋಗ (ಮಹಾಳಿ)' },
-    cropIds: ['arecanut', 'coconut', 'black_pepper'],
+    cropIds: ['arecanut', 'coconut'],
     stageIds: ['pre_monsoon', 'monsoon'],
     symptomCue: {
       en: 'Water-soaked dark green patches near nut calyx during monsoon, followed by premature dropping of rotting green nuts.',
@@ -159,7 +159,7 @@ export const PROBLEMS: readonly ProblemCard[] = [
     id: 'early-weed-competition',
     category: 'WEED',
     title: { en: 'Early Grassy & Broadleaf Weeds (0–30 DAS)', kn: 'ಆರಂಭಿಕ ಹುಲ್ಲು ಮತ್ತು ಅಗಲ ಎಲೆ ಕಳೆಗಳು (0–30 ದಿನ)' },
-    cropIds: ['paddy', 'maize', 'ragi', 'groundnut', 'tur', 'bt_cotton', 'onion'],
+    cropIds: ['paddy', 'maize', 'ragi', 'groundnut', 'tur', 'onion', 'jowar', 'bengal_gram'],
     stageIds: ['basal_sowing', 'active_tillering'],
     symptomCue: {
       en: 'Echinochloa, sedges, and broadleaf weeds competing with young crop seedlings during critical first 30 days.',
@@ -181,12 +181,12 @@ export const PROBLEMS: readonly ProblemCard[] = [
   {
     id: 'boron-ca-deficiency',
     category: 'NUTRIENT_DEFICIENCY',
-    title: { en: 'Boron & Calcium Deficiency (Blossom-End Rot / Hollow Heart / Button Shedding)', kn: 'ಬೋರಾನ್ ಮತ್ತು ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆ (ಕಾಯಿ ತುದಿ ಕೊಳೆ / ಎಳೆಯ ಕಾಯಿ ಉದುರುವಿಕೆ)' },
-    cropIds: ['coconut', 'arecanut', 'groundnut', 'tomato', 'banana'],
+    title: { en: 'Boron & Calcium Deficiency (Nut Splitting / Fruit Cracking / Button Shedding)', kn: 'ಬೋರಾನ್ ಮತ್ತು ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆ (ಅಡಿಕೆ ಸೀಳುವುದು / ದಾಳಿಂಬೆ ಒಡೆಯುವುದು / ಎಳೆಯ ಕಾಯಿ ಉದುರುವಿಕೆ)' },
+    cropIds: ['coconut', 'arecanut', 'pomegranate', 'mango', 'groundnut', 'tomato', 'banana'],
     stageIds: ['pegging', 'flowering', 'monsoon', 'pre_monsoon'],
     symptomCue: {
-      en: 'Water-soaked sunken black patch at tomato blossom end, hollow/darkened kernel in groundnut, or deformed coconut buttons & split areca nuts.',
-      kn: 'ಟೊಮೆಟೊ ಹಣ್ಣಿನ ತುದಿಯಲ್ಲಿ ಕಪ್ಪು ಕೊಳೆ, ನೆಲಗಡಲೆ ಬೀಜ ಕಪ್ಪಾಗುವುದು, ತೆಂಗಿನ ಎಳೆಯ ಕಾಯಿ ಉದುರುವಿಕೆ ಮತ್ತು ಅಡಿಕೆ ಸೀಳುವಿಕೆ.',
+      en: 'Areca nut splitting, coconut button shedding, pomegranate fruit cracking, tomato blossom-end rot, or hollow groundnut kernel.',
+      kn: 'ಅಡಿಕೆ ಕಾಯಿ ಸೀಳುವುದು, ತೆಂಗಿನ ಎಳೆಯ ಕಾಯಿ ಉದುರುವಿಕೆ, ದಾಳಿಂಬೆ ಹಣ್ಣು ಒಡೆಯುವುದು, ಟೊಮೆಟೊ ತುದಿ ಕೊಳೆ ಅಥವಾ ನೆಲಗಡಲೆ ಟೊಳ್ಳಾಗುವುದು.',
     },
     differentiatingRule: {
       en: 'Calcium shortage affects fruit tip and growing points cleanly without fungal mycelium; Boron deficiency causes hollow nuts and cracked stems. Never tank-mix Boron with Calcium Nitrate.',
@@ -203,30 +203,30 @@ export const PROBLEMS: readonly ProblemCard[] = [
   {
     id: 'mg-fe-interveinal-chlorosis',
     category: 'NUTRIENT_DEFICIENCY',
-    title: { en: 'Magnesium & Iron Interveinal Chlorosis (Green Veins, Yellow Blade)', kn: 'ಮೆಗ್ನೀಸಿಯಂ ಮತ್ತು ಕಬ್ಬಿಣದ ಕೊರತೆ (ನರಗಳು ಹಸಿರು, ಎಲೆ ಹಳದಿ / ಕೆಂಪು)' },
-    cropIds: ['banana', 'coffee', 'sugarcane', 'groundnut', 'chilli', 'bt_cotton'],
+    title: { en: 'Iron & Magnesium Chlorosis (Alkaline Black-Soil Leaf Yellowing)', kn: 'ಕಬ್ಬಿಣ ಮತ್ತು ಮೆಗ್ನೀಸಿಯಂ ಕೊರತೆ (ಕಪ್ಪು ಮಣ್ಣಿನ ಎಲೆ ಹಳದಿಯಾಗುವಿಕೆ)' },
+    cropIds: ['arecanut', 'pomegranate', 'banana', 'sugarcane', 'groundnut', 'chilli'],
     stageIds: ['vegetative', 'flowering', 'monsoon', 'pegging', 'pre_monsoon'],
     symptomCue: {
-      en: 'Leaf veins stay green while tissue between veins turns yellow (or reddish-purple on older leaves in Bt cotton/banana).',
-      kn: 'ಎಲೆಯ ನರಗಳು ಹಸಿರಾಗಿದ್ದು ನರಗಳ ನಡುವಿನ ಭಾಗ ಹಳದಿ ಅಥವಾ ಹತ್ತಿಯಲ್ಲಿ ಕೆಂಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು.',
+      en: 'Leaf veins stay green while blade turns yellow—common in alkaline black-soil (Kappu Mannu, pH > 7.5) Arecanut, Pomegranate & Banana.',
+      kn: 'ಎಲೆಯ ನರಗಳು ಹಸಿರಾಗಿದ್ದು ನರಗಳ ನಡುವಿನ ಭಾಗ ಹಳದಿಯಾಗುವುದು — ಕಪ್ಪು ಮಣ್ಣಿನ ಅಡಿಕೆ, ದಾಳಿಂಬೆ ಮತ್ತು ಬಾಳೆಯಲ್ಲಿ ಸಾಮಾನ್ಯ.',
     },
     differentiatingRule: {
-      en: 'Green-vein herringbone pattern = Mg (older leaves) or Fe (youngest leaves); uniform entire-leaf yellowing = Nitrogen.',
-      kn: 'ಹಸಿರು ನರಗಳ ನಡುವೆ ಹಳದಿ = ಮೆಗ್ನೀಸಿಯಂ (ಹಳೆಯ ಎಲೆ) ಅಥವಾ ಕಬ್ಬಿಣ (ಹೊಸ ಎಲೆ); ಇಡೀ ಎಲೆ ಹಳದಿ = ಸಾರಜನಕ.',
+      en: 'Green-vein pattern on young leaves = Iron lockup in alkaline black soil (needs Fe-EDTA); older leaves = Mg; uniform lower-leaf yellowing = Nitrogen.',
+      kn: 'ಹೊಸ ಎಲೆ ಹಸಿರು ನರದ ನಡುವೆ ಹಳದಿ = ಕ್ಷಾರ ಮಣ್ಣಿನಲ್ಲಿ ಕಬ್ಬಿಣದ ಕೊರತೆ (Fe-EDTA ಬೇಕು); ಹಳೆಯ ಎಲೆ = Mg; ಇಡೀ ಎಲೆ ಹಳದಿ = ಸಾರಜನಕ.',
     },
     culturalIpmSteps: [
-      { en: 'Test soil pH (>8.0 calcareous soils lock Iron/Zinc; <5.5 Malnad soils leach Magnesium).', kn: 'ಮಣ್ಣಿನ pH ಪರೀಕ್ಷಿಸಿ (pH > 8.0 ಕಬ್ಬಿಣ ತಡೆಯುತ್ತದೆ; pH < 5.5 ಮೆಗ್ನೀಸಿಯಂ ಕೊರತೆ).' },
+      { en: 'Do NOT apply Lime on alkaline black soil (pH > 7.5); use Gypsum / Bentonite Sulphur + PSB.', kn: 'ಕ್ಷಾರ ಕಪ್ಪು ಮಣ್ಣಿಗೆ ಸುಣ್ಣ ಹಾಕಬೇಡಿ; ಜಿಪ್ಸಂ / ಬೆಂಟೋನೈಟ್ ಗಂಧಕ + PSB ಬಳಸಿ.' },
       { en: 'Never tank-mix Magnesium Sulphate with Calcium Nitrate or concentrated Phosphate WSF.', kn: 'ಮೆಗ್ನೀಸಿಯಂ ಸಲ್ಫೇಟ್ ಅನ್ನು ಕ್ಯಾಲ್ಸಿಯಂ ನೈಟ್ರೇಟ್ ಜೊತೆ ಬೆರೆಸಬೇಡಿ.' },
     ],
     bioOrganicProductIds: ['prod-vermicompost', 'prod-seaweed-extract'],
-    chemicalProductIds: ['prod-mgso4', 'prod-zinc-edta'],
+    chemicalProductIds: ['prod-iron-edta', 'prod-mgso4', 'prod-zinc-edta'],
     kanglishKeywords: ['magnesium', 'mgso4', 'chlorosis', 'reddening', 'iron deficiency'],
   },
   {
     id: 'fall-armyworm',
     category: 'INSECT_PEST',
     title: { en: 'Fall Armyworm / FAW (Whorl Windowing & Sawdust Frass)', kn: 'ಸೈನಿಕ ಹುಳು / FAW (ಸುಳಿಯಲ್ಲಿ ರಂಧ್ರ ಮತ್ತು ಮರದ ಪುಡಿ ಹಿಕ್ಕೆ)' },
-    cropIds: ['maize', 'ragi'],
+    cropIds: ['maize', 'ragi', 'jowar'],
     stageIds: ['vegetative', 'active_tillering'],
     symptomCue: {
       en: 'Ragged shot-holes across unfurling maize/ragi leaves, moist sawdust-like larval frass inside the central whorl, and inverted-Y head capsule on caterpillar.',
@@ -248,7 +248,7 @@ export const PROBLEMS: readonly ProblemCard[] = [
     id: 'pod-bollworm-borer',
     category: 'INSECT_PEST',
     title: { en: 'Pod Borer / Fruit Borer / Pink Bollworm (Helicoverpa & Pectinophora)', kn: 'ಕಾಯಿ ಕೊರಕ / ಹಸಿರು ಹುಳು / ಗುಲಾಬಿ ಕಾಯಿ ಕೊರಕ' },
-    cropIds: ['tur', 'bt_cotton', 'tomato', 'chilli'],
+    cropIds: ['tur', 'bengal_gram', 'tomato', 'chilli'],
     stageIds: ['flowering'],
     symptomCue: {
       en: 'Clean circular bore holes on tur pods, tomato fruits, or cotton bolls; larvae feeding with head inside and body outside (Helicoverpa) or rosette flowers (Pink Bollworm).',
@@ -270,7 +270,7 @@ export const PROBLEMS: readonly ProblemCard[] = [
     id: 'sucking-pests-aphid-jassid',
     category: 'INSECT_PEST',
     title: { en: 'Sucking Pests: Aphids, Jassids, Whitefly & Onion Thrips', kn: 'ರಸ ಹೀರುವ ಕೀಟಗಳು: ಹೇನು, ಜಿಗಿ, ಬಿಳಿನೊಣ ಮತ್ತು ಈರುಳ್ಳಿ ನುಸಿ' },
-    cropIds: ['bt_cotton', 'chilli', 'onion', 'groundnut'],
+    cropIds: ['chilli', 'onion', 'groundnut', 'pomegranate', 'mango'],
     stageIds: ['vegetative', 'flowering'],
     symptomCue: {
       en: 'Sticky honeydew + black sooty mould (aphids/whitefly), marginal leaf yellowing/cupping (jassids), or silvery-white leaf streaks on onion (thrips).',
@@ -313,12 +313,12 @@ export const PROBLEMS: readonly ProblemCard[] = [
   {
     id: 'blight-sigatoka-purple-blotch',
     category: 'DISEASE',
-    title: { en: 'Blight, Sigatoka, Purple Blotch & Coffee Leaf Rust', kn: 'ಅಂಗಮಾರಿ, ಸಿಗಟೋಕಾ, ನೇರಳೆ ಮಚ್ಚೆ ಮತ್ತು ಕಾಫಿ ಎಲೆ ತುಕ್ಕು ರೋಗ' },
-    cropIds: ['tomato', 'onion', 'banana', 'black_pepper', 'coffee'],
+    title: { en: 'Blight, Sigatoka, Purple Blotch & Fruit Rot', kn: 'ಅಂಗಮಾರಿ, ಸಿಗಟೋಕಾ ಮತ್ತು ನೇರಳೆ ಮಚ್ಚೆ ರೋಗ' },
+    cropIds: ['tomato', 'onion', 'banana', 'pomegranate'],
     stageIds: ['vegetative', 'flowering', 'pre_monsoon', 'monsoon'],
     symptomCue: {
-      en: 'Concentric target-board blight rings (tomato), purple-zoned leaf lesions (onion), yellow-streaked necrotic bands (banana Sigatoka), or orange rust pustules (coffee).',
-      kn: 'ಟೊಮೆಟೊ ಎಲೆಯಲ್ಲಿ ಉಂಗುರದ ಕಲೆಗಳು, ಈರುಳ್ಳಿಯಲ್ಲಿ ನೇರಳೆ ಮಚ್ಚೆ, ಬಾಳೆಯಲ್ಲಿ ಉದ್ದನೆಯ ಒಣ ಪಟ್ಟಿ (ಸಿಗಟೋಕಾ) ಅಥವಾ ಕಾಫಿಯಲ್ಲಿ ಕಿತ್ತಳೆ ತುಕ್ಕು ಪುಡಿ.',
+      en: 'Concentric target-board blight rings (tomato), purple-zoned leaf lesions (onion), yellow-streaked necrotic bands (banana Sigatoka), or pomegranate fruit spot.',
+      kn: 'ಟೊಮೆಟೊ ಎಲೆಯಲ್ಲಿ ಉಂಗುರದ ಕಲೆಗಳು, ಈರುಳ್ಳಿಯಲ್ಲಿ ನೇರಳೆ ಮಚ್ಚೆ, ಬಾಳೆಯಲ್ಲಿ ಉದ್ದನೆಯ ಒಣ ಪಟ್ಟಿ (ಸಿಗಟೋಕಾ) ಅಥವಾ ದಾಳಿಂಬೆ ಕಲೆ.',
     },
     differentiatingRule: {
       en: 'Spreading leaf spots with yellow halos or powdery orange spores underneath; distinct from sap-sucking insect damage.',
@@ -336,7 +336,7 @@ export const PROBLEMS: readonly ProblemCard[] = [
     id: 'broadleaf-sedge-weeds',
     category: 'WEED',
     title: { en: 'Broadleaf & Sedge Weeds (Post-Emergence / Maize / Sugarcane)', kn: 'ಅಗಲ ಎಲೆ ಮತ್ತು ಜೊಂಡು ಕಳೆಗಳು (ಮೆಕ್ಕೆಜೋಳ / ಕಬ್ಬು / ಭತ್ತ)' },
-    cropIds: ['maize', 'sugarcane', 'paddy', 'coffee', 'banana'],
+    cropIds: ['maize', 'sugarcane', 'paddy', 'banana'],
     stageIds: ['basal_sowing', 'vegetative', 'active_tillering', 'pre_monsoon'],
     symptomCue: {
       en: 'Parthenium, Amaranthus, Commelina, and Cyperus sedges emerging after sowing or between plantation/sugarcane rows.',

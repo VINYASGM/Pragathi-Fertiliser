@@ -105,28 +105,15 @@ const waQuick = buildWhatsappUrl(
         {product.framework === 'FCO' && (
           <div class="p-4 rounded-xl bg-[#FDF3E3] border border-[#C47D12] space-y-1.5 text-xs sm:text-sm">
             <div class="font-semibold text-[#78350F]">
-              {locale === 'kn' ? 'FCO 1985 ರಸಗೊಬ್ಬರ ನಿಯಮ ಮತ್ತು ಆಧಾರ್ ಬಿಲ್ಲಿಂಗ್' : 'FCO 1985 Statutory Notice & Store Billing'}
+              {locale === 'kn' ? 'FCO 1985 ರಸಗೊಬ್ಬರ ನಿಯಮ ಮತ್ತು ಆಧಾರ್ DBT ಬಿಲ್ಲಿಂಗ್' : 'FCO 1985 Statutory Notice & In-Store DBT Pickup'}
             </div>
-            {product.fcoAadhaarIposRequired && (
-              <p class="text-[#1C231F]">
+            {(product.fcoAadhaarIposRequired || product.fcoNbsSubsidized) && (
+              <p class="text-[#1C231F] font-medium">
                 {locale === 'kn'
-                  ? 'ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಗೊಬ್ಬರಕ್ಕೆ ಅಂಗಡಿಯಲ್ಲಿ ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ iPOS ಬಿಲ್ಲಿಂಗ್ ಕಡ್ಡಾಯ. ಯಾವುದೇ ಬಲವಂತದ ಬಂಡಲಿಂಗ್ ಇಲ್ಲ.'
-                  : 'Requires physical Aadhaar-biometric iPOS billing at store counter. Standalone purchase allowed with zero forced bundling (S.O. 2106(E)).'}
+                  ? 'ಅಂಗಡಿಯಲ್ಲಿ ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ (Govt. of India DBT e-POS) ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಅಂಗಡಿ ಪಿಕಪ್ ಮಾತ್ರ. ಯಾವುದೇ ಕಡ್ಡಾಯ ಬಂಡಲಿಂಗ್ ಇಲ್ಲ (S.O. 2106(E)).'
+                  : 'In-store pickup only with Aadhaar biometric verification (Govt. of India DBT / iPOS). Zero forced bundling (S.O. 2106(E)).'}
               </p>
             )}
-          </div>
-        )}
-
-        {product.framework === 'SEEDS_ACT' && product.seedMeta && (
-          <div class="p-4 rounded-xl bg-[#DBEAFE]/50 border border-[#1D4ED8] space-y-1 text-xs sm:text-sm">
-            <div class="font-semibold text-[#1E3A8A]">
-              {product.seedMeta.tagColor === 'AZURE_BLUE'
-                ? 'Seeds Act: Azure Blue SSCA Certified Seed Tag (9-Month Validity)'
-                : 'Seeds Act: Opal Green Truthfully Labelled (TL) Seed Tag'}
-            </div>
-            <div class="tabular-nums text-[#1C231F]">
-              Min. Germination: <strong>{product.seedMeta.minGerminationPct}%</strong> · Physical Purity: <strong>{product.seedMeta.physicalPurityPct}%</strong>
-            </div>
           </div>
         )}
 
@@ -175,6 +162,11 @@ const waQuick = buildWhatsappUrl(
               </a>
             </div>
             <p class="text-sm text-[#1C231F]">{t(product.dosageInstructions, locale)}</p>
+            <p class="text-xs text-[#434B46] bg-[#FAF8F4] px-3 py-2 rounded-lg border border-[#E6E0D4]">
+              {locale === 'kn'
+                ? 'ಸೂಚನೆ: ಶಿಫಾರಸುಗಳು UAHS ಶಿವಮೊಗ್ಗ / UAS ಬೆಂಗಳೂರು ಪ್ಯಾಕೇಜ್ ಆಫ್ ಪ್ರಾಕ್ಟೀಸಸ್ ಆಧಾರಿತವಾಗಿವೆ. ಹೆಚ್ಚು ಪ್ರಮಾಣದ ಮಣ್ಣು ಸುಧಾರಕಗಳನ್ನು ಹಾಕುವ ಮೊದಲು RSK ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ (SHC) ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ.'
+                : 'Anchored to UAHS Shivamogga / UAS Bengaluru Package of Practices. Get a Soil Health Card (SHC) test at your RSK before heavy corrective applications.'}
+            </p>
 
             {(product.labelDosages?.length ?? 0) > 0 && (
               <div class="overflow-x-auto">

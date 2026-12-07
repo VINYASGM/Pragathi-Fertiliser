@@ -1,20 +1,17 @@
 ---
-source_file: "src/components/islands/StockCheckerIsland.tsx"
+source_file: "src/components/islands/SoilCropFinderIsland.tsx"
 type: "code"
-community: "Community 2"
-location: "L7"
+community: "Community 0"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # Props
 
 ## Connections
-- [[EffectiveStockView]] - `references` [EXTRACTED]
-- [[Locale]] - `references` [EXTRACTED]
-- [[ProductRecord]] - `references` [EXTRACTED]
-- [[StockCheckerIsland.tsx]] - `contains` [EXTRACTED]
+- [[SoilCropFinderIsland.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,0 +1,20 @@
+---
+source_file: "src/server/stockRepository.ts"
+type: "code"
+community: "Community 6"
+location: "L179"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_6
+---
+
+# findProductIdForSku()
+
+## Connections
+- [[PRODUCTS]] - `references` [EXTRACTED]
+- [[bulkUpdatePackStock()]] - `calls` [EXTRACTED]
+- [[stockRepository.ts]] - `contains` [EXTRACTED]
+- [[updatePackStock()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_6

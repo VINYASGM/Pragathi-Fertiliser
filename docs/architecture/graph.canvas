@@ -11,64 +11,19 @@
       "color": "1"
     },
     {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_packstockselectorisland",
+      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_toxicitydiamond_astro",
       "type": "file",
-      "file": "......componentsislandsPackStockSelectorIsland.md",
+      "file": "......componentsToxicityDiamond.astro.md",
       "x": 20,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_adminstockisland",
+      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_productcard_astro",
       "type": "file",
-      "file": "....componentsislandsAdminStockIsland.md",
+      "file": "....componentsProductCard.astro.md",
       "x": 220,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_calculatorresultsisland",
-      "type": "file",
-      "file": "....componentsislandsCalculatorResultsIsland.md",
-      "x": 420,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_calculatorsuiteisland",
-      "type": "file",
-      "file": "....componentsislandsCalculatorSuiteIsland.md",
-      "x": 620,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_zones",
-      "type": "file",
-      "file": "....datazones.md",
-      "x": 820,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_enquiryformisland",
-      "type": "file",
-      "file": "..componentsislandsEnquiryFormIsland.md",
-      "x": 1020,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_lazymapisland",
-      "type": "file",
-      "file": "..componentsislandsLazyMapIsland.md",
-      "x": 1220,
       "y": 80,
       "width": 180,
       "height": 60
@@ -76,89 +31,71 @@
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_searchbarisland",
       "type": "file",
-      "file": "..componentsislandsSearchBarIsland.md",
-      "x": 1420,
+      "file": "....componentsislandsSearchBarIsland.md",
+      "x": 420,
       "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_islands_stockcheckerisland",
-      "type": "file",
-      "file": "..componentsislandsStockCheckerIsland.md",
-      "x": 1620,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_contracts",
-      "type": "file",
-      "file": "..contracts.md",
-      "x": 20,
-      "y": 160,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_compliance",
       "type": "file",
-      "file": "..corecompliance.md",
-      "x": 220,
-      "y": 160,
+      "file": "....corecompliance.md",
+      "x": 620,
+      "y": 80,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_i18n",
       "type": "file",
-      "file": "..corei18n.md",
-      "x": 420,
-      "y": 160,
+      "file": "....corei18n.md",
+      "x": 820,
+      "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_core_stockfreshness",
+      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_ajjampuraagronomy",
       "type": "file",
-      "file": "..corestockFreshness.md",
-      "x": 620,
-      "y": 160,
+      "file": "....dataajjampuraAgronomy.md",
+      "x": 1020,
+      "y": 80,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_crops",
       "type": "file",
-      "file": "..datacrops.md",
-      "x": 820,
-      "y": 160,
+      "file": "....datacrops.md",
+      "x": 1220,
+      "y": 80,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_problems",
       "type": "file",
-      "file": "..dataproblems.md",
-      "x": 1020,
-      "y": 160,
+      "file": "....dataproblems.md",
+      "x": 1420,
+      "y": 80,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_products",
       "type": "file",
-      "file": "..dataproducts.md",
-      "x": 1220,
-      "y": 160,
+      "file": "....dataproducts.md",
+      "x": 1620,
+      "y": 80,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_storeprofile",
       "type": "file",
-      "file": "..datastoreProfile.md",
-      "x": 1420,
+      "file": "....datastoreProfile.md",
+      "x": 20,
       "y": 160,
       "width": 180,
       "height": 60
@@ -166,8 +103,17 @@
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_data_taxonomy",
       "type": "file",
-      "file": "..datataxonomy.md",
-      "x": 1620,
+      "file": "....datataxonomy.md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_layouts_baselayout_astro",
+      "type": "file",
+      "file": "....layoutsBaseLayout.astro.md",
+      "x": 420,
       "y": 160,
       "width": 180,
       "height": 60
@@ -175,18 +121,45 @@
     {
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_server_stockrepository",
       "type": "file",
-      "file": "..serverstockRepository.md",
-      "x": 20,
-      "y": 240,
+      "file": "....serverstockRepository.md",
+      "x": 620,
+      "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_styles_global_css",
+      "id": "n_src_data_storeprofile_ajjampura_catchment_villages",
       "type": "file",
-      "file": "..stylesglobal.css.md",
-      "x": 220,
-      "y": 240,
+      "file": "AJJAMPURA_CATCHMENT_VILLAGES.md",
+      "x": 820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampura_gap_collections",
+      "type": "file",
+      "file": "AJJAMPURA_GAP_COLLECTIONS.md",
+      "x": 1020,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampura_seasonal_banners",
+      "type": "file",
+      "file": "AJJAMPURA_SEASONAL_BANNERS.md",
+      "x": 1220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampura_soil_profiles",
+      "type": "file",
+      "file": "AJJAMPURA_SOIL_PROFILES.md",
+      "x": 1420,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -194,16 +167,70 @@
       "id": "n_src_data_storeprofile_authorized_brands",
       "type": "file",
       "file": "AUTHORIZED_BRANDS.md",
+      "x": 1620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampuragapcollection",
+      "type": "file",
+      "file": "AjjampuraGapCollection.md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampuragapid",
+      "type": "file",
+      "file": "AjjampuraGapId.md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampuraseasonkey",
+      "type": "file",
+      "file": "AjjampuraSeasonKey.md",
       "x": 420,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_layouts_baselayout",
+      "id": "n_src_data_ajjampuraagronomy_ajjampuraseasonalbanner",
       "type": "file",
-      "file": "BaseLayout.astro.md",
+      "file": "AjjampuraSeasonalBanner.md",
       "x": 620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampurasoilid",
+      "type": "file",
+      "file": "AjjampuraSoilId.md",
+      "x": 820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_ajjampurasoilprofile",
+      "type": "file",
+      "file": "AjjampuraSoilProfile.md",
+      "x": 1020,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_products_core_products",
+      "type": "file",
+      "file": "CORE_PRODUCTS.md",
+      "x": 1220,
       "y": 240,
       "width": 180,
       "height": 60
@@ -212,35 +239,44 @@
       "id": "n_src_data_crops_crops",
       "type": "file",
       "file": "CROPS.md",
-      "x": 820,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_data_taxonomy_divisions",
-      "type": "file",
-      "file": "DIVISIONS.md",
-      "x": 1020,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_lazymapisland_lazymapisland",
-      "type": "file",
-      "file": "LazyMapIsland().md",
-      "x": 1220,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_lazymapisland",
-      "type": "file",
-      "file": "LazyMapIsland.tsx.md",
       "x": 1420,
       "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_soilcropfinderisland_crop_soil_extra_products",
+      "type": "file",
+      "file": "CROP_SOIL_EXTRA_PRODUCTS.md",
+      "x": 1620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_productsextra_extra_products",
+      "type": "file",
+      "file": "EXTRA_PRODUCTS.md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_soilcropfinderisland_finder_crops",
+      "type": "file",
+      "file": "FINDER_CROPS.md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_zones_karnataka_zones",
+      "type": "file",
+      "file": "KARNATAKA_ZONES.md",
+      "x": 420,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -248,8 +284,8 @@
       "id": "n_src_data_problems_problems",
       "type": "file",
       "file": "PROBLEMS.md",
-      "x": 1620,
-      "y": 240,
+      "x": 620,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -257,16 +293,34 @@
       "id": "n_src_data_products_products",
       "type": "file",
       "file": "PRODUCTS.md",
-      "x": 20,
+      "x": 820,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_productcard",
+      "id": "n_src_components_islands_soilcropfinderisland_props",
       "type": "file",
-      "file": "ProductCard.astro.md",
-      "x": 220,
+      "file": "Props_7.md",
+      "x": 1020,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_shc_matcher_rules",
+      "type": "file",
+      "file": "SHC_MATCHER_RULES.md",
+      "x": 1220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_soilcropfinderisland_soil_styles",
+      "type": "file",
+      "file": "SOIL_STYLES.md",
+      "x": 1420,
       "y": 320,
       "width": 180,
       "height": 60
@@ -275,44 +329,80 @@
       "id": "n_src_data_storeprofile_store_profile",
       "type": "file",
       "file": "STORE_PROFILE.md",
+      "x": 1620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_seasonalbanner",
+      "type": "file",
+      "file": "SeasonalBanner.astro.md",
+      "x": 20,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy_shcmatcherrule",
+      "type": "file",
+      "file": "ShcMatcherRule.md",
+      "x": 220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_soilcropfinderisland_slimfindercrop",
+      "type": "file",
+      "file": "SlimFinderCrop.md",
       "x": 420,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_data_taxonomy_subcategories",
+      "id": "n_src_components_islands_soilcropfinderisland_slimfinderproduct",
       "type": "file",
-      "file": "SUBCATEGORIES.md",
+      "file": "SlimFinderProduct.md",
       "x": 620,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_stockbadge",
+      "id": "n_src_components_islands_soilcropfinderisland_soilcropfinderisland",
       "type": "file",
-      "file": "StockBadge.astro.md",
+      "file": "SoilCropFinderIsland().md",
       "x": 820,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_toxicitydiamond",
+      "id": "n_src_components_islands_soilcropfinderisland",
       "type": "file",
-      "file": "ToxicityDiamond.astro.md",
+      "file": "SoilCropFinderIsland.tsx.md",
       "x": 1020,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_i18n_ui_labels",
+      "id": "n_src_data_storeprofile_rationale_70",
       "type": "file",
-      "file": "UI_LABELS.md",
+      "file": "TODO Replace remaining placeholders (phone, exact Plus Code, licences, and exac.md",
       "x": 1220,
-      "y": 320,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_tokenslipwidget",
+      "type": "file",
+      "file": "TokenSlipWidget.astro.md",
+      "x": 1420,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -320,8 +410,8 @@
       "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_pages_calculators_tool",
       "type": "file",
       "file": "unnamed.md",
-      "x": 1420,
-      "y": 320,
+      "x": 1620,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -329,8 +419,8 @@
       "id": "n_src_pages_products_category_index",
       "type": "file",
       "file": "categoryindex.astro.md",
-      "x": 1620,
-      "y": 320,
+      "x": 20,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -338,8 +428,8 @@
       "id": "n_src_pages_crops_crop",
       "type": "file",
       "file": "crop.astro.md",
-      "x": 20,
-      "y": 400,
+      "x": 220,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -347,8 +437,8 @@
       "id": "n_src_pages_products_category_slug",
       "type": "file",
       "file": "slug.astro.md",
-      "x": 220,
-      "y": 400,
+      "x": 420,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -356,8 +446,8 @@
       "id": "n_src_pages_calculators_tool",
       "type": "file",
       "file": "tool.astro.md",
-      "x": 420,
-      "y": 400,
+      "x": 620,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -365,53 +455,62 @@
       "id": "n_src_pages_about",
       "type": "file",
       "file": "about.astro.md",
-      "x": 620,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_data_storeprofile_builddirectionsurl",
-      "type": "file",
-      "file": "buildDirectionsUrl().md",
       "x": 820,
-      "y": 400,
+      "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_pages_admin_stock_compliantproducts",
+      "id": "n_src_components_seasonalbanner_activeseason",
       "type": "file",
-      "file": "compliantProducts.md",
+      "file": "activeSeason.md",
       "x": 1020,
-      "y": 400,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_ajjampura_agronomy_test",
+      "type": "file",
+      "file": "ajjampura-agronomy.test.ts.md",
+      "x": 1220,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_ajjampuraagronomy",
+      "type": "file",
+      "file": "ajjampuraAgronomy.ts.md",
+      "x": 1420,
+      "y": 480,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_pages_calculators_tool_compliantproducts",
       "type": "file",
-      "file": "compliantProducts_1.md",
-      "x": 1220,
-      "y": 400,
+      "file": "compliantProducts_3.md",
+      "x": 1620,
+      "y": 480,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_pages_problems_index_compliantproducts",
       "type": "file",
-      "file": "compliantProducts_2.md",
-      "x": 1420,
-      "y": 400,
+      "file": "compliantProducts_1.md",
+      "x": 20,
+      "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_pages_stock_check_compliantproducts",
+      "id": "n_src_pages_soil_finder_compliantproducts",
       "type": "file",
-      "file": "compliantProducts_3.md",
-      "x": 1620,
-      "y": 400,
+      "file": "compliantProducts_4.md",
+      "x": 220,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -419,8 +518,8 @@
       "id": "n_src_data_crops",
       "type": "file",
       "file": "crops.ts.md",
-      "x": 20,
-      "y": 480,
+      "x": 420,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -428,17 +527,8 @@
       "id": "n_src_pages_crops_index",
       "type": "file",
       "file": "cropsindex.astro.md",
-      "x": 220,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_compliance_filtercompliantproducts",
-      "type": "file",
-      "file": "filterCompliantProducts().md",
-      "x": 420,
-      "y": 480,
+      "x": 620,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -446,61 +536,25 @@
       "id": "n_src_pages_problems_index_filteredproblems",
       "type": "file",
       "file": "filteredProblems.md",
-      "x": 620,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_server_stockrepository_geteffectivestockmap",
-      "type": "file",
-      "file": "getEffectiveStockMap().md",
       "x": 820,
-      "y": 480,
+      "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_i18n_getlocalefromcookieorurl",
+      "id": "n_src_data_ajjampuraagronomy_getactiveajjampuraseason",
       "type": "file",
-      "file": "getLocaleFromCookieOrUrl().md",
+      "file": "getActiveAjjampuraSeason().md",
       "x": 1020,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_i18n",
-      "type": "file",
-      "file": "i18n.ts.md",
-      "x": 1220,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_pages_admin_stock_locale",
-      "type": "file",
-      "file": "locale_1.md",
-      "x": 1420,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_pages_calculators_results_locale",
-      "type": "file",
-      "file": "locale_3.md",
-      "x": 1620,
-      "y": 480,
+      "y": 560,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_pages_calculators_tool_locale",
       "type": "file",
-      "file": "locale_2.md",
-      "x": 20,
+      "file": "locale_6.md",
+      "x": 1220,
       "y": 560,
       "width": 180,
       "height": 60
@@ -508,27 +562,27 @@
     {
       "id": "n_src_pages_problems_index_locale",
       "type": "file",
-      "file": "locale_4.md",
-      "x": 220,
+      "file": "locale_2.md",
+      "x": 1420,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_pages_stock_check_locale",
+      "id": "n_src_pages_soil_finder_locale",
       "type": "file",
-      "file": "locale_5.md",
-      "x": 420,
+      "file": "locale_7.md",
+      "x": 1620,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_pages_visit_contact_locale",
+      "id": "n_tests_m1_catalog_integrity_test",
       "type": "file",
-      "file": "locale_6.md",
-      "x": 620,
-      "y": 560,
+      "file": "m1-catalog-integrity.test.ts.md",
+      "x": 20,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -536,8 +590,8 @@
       "id": "n_src_pages_index",
       "type": "file",
       "file": "pagesindex.astro.md",
-      "x": 820,
-      "y": 560,
+      "x": 220,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -545,8 +599,8 @@
       "id": "n_src_data_problems",
       "type": "file",
       "file": "problems.ts.md",
-      "x": 1020,
-      "y": 560,
+      "x": 420,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -554,8 +608,17 @@
       "id": "n_src_pages_problems_index",
       "type": "file",
       "file": "problemsindex.astro.md",
-      "x": 1220,
-      "y": 560,
+      "x": 620,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_seasonalbanner_productmap",
+      "type": "file",
+      "file": "productMap.md",
+      "x": 820,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -563,8 +626,8 @@
       "id": "n_src_data_products",
       "type": "file",
       "file": "products.ts.md",
-      "x": 1420,
-      "y": 560,
+      "x": 1020,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -572,16 +635,25 @@
       "id": "n_src_pages_products_index",
       "type": "file",
       "file": "productsindex.astro.md",
-      "x": 1620,
-      "y": 560,
+      "x": 1220,
+      "y": 640,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_pages_calculators_results",
+      "id": "n_src_data_productsextra",
       "type": "file",
-      "file": "results.astro.md",
-      "x": 20,
+      "file": "productsExtra.ts.md",
+      "x": 1420,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_products_resolvedefaultlabelimage",
+      "type": "file",
+      "file": "resolveDefaultLabelImage().md",
+      "x": 1620,
       "y": 640,
       "width": 180,
       "height": 60
@@ -590,62 +662,35 @@
       "id": "n_tests_search_test",
       "type": "file",
       "file": "search.test.ts.md",
+      "x": 20,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_soil_finder",
+      "type": "file",
+      "file": "soil-finder.astro.md",
       "x": 220,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_pages_stock_check",
-      "type": "file",
-      "file": "stock-check.astro.md",
-      "x": 420,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_pages_admin_stock",
-      "type": "file",
-      "file": "stock.astro.md",
-      "x": 620,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_pages_admin_stock_stockmap",
-      "type": "file",
-      "file": "stockMap.md",
-      "x": 820,
-      "y": 640,
+      "y": 720,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_pages_calculators_tool_stockmap",
       "type": "file",
-      "file": "stockMap_1.md",
-      "x": 1020,
-      "y": 640,
+      "file": "stockMap_3.md",
+      "x": 420,
+      "y": 720,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_pages_problems_index_stockmap",
       "type": "file",
-      "file": "stockMap_2.md",
-      "x": 1220,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_pages_stock_check_stockmap",
-      "type": "file",
-      "file": "stockMap_3.md",
-      "x": 1420,
-      "y": 640,
+      "file": "stockMap_1.md",
+      "x": 620,
+      "y": 720,
       "width": 180,
       "height": 60
     },
@@ -653,43 +698,7 @@
       "id": "n_src_data_storeprofile",
       "type": "file",
       "file": "storeProfile.ts.md",
-      "x": 1620,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_productcard_string",
-      "type": "file",
-      "file": "string.md",
-      "x": 20,
-      "y": 720,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_stockbadge_string",
-      "type": "file",
-      "file": "string_1.md",
-      "x": 220,
-      "y": 720,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_i18n_t",
-      "type": "file",
-      "file": "t().md",
-      "x": 420,
-      "y": 720,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_layouts_baselayout_t",
-      "type": "file",
-      "file": "t()_1.md",
-      "x": 620,
+      "x": 820,
       "y": 720,
       "width": 180,
       "height": 60
@@ -697,25 +706,16 @@
     {
       "id": "n_src_pages_crops_index_t",
       "type": "file",
-      "file": "t()_2.md",
-      "x": 820,
-      "y": 720,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_data_taxonomy",
-      "type": "file",
-      "file": "taxonomy.ts.md",
+      "file": "t()_1.md",
       "x": 1020,
       "y": 720,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_pages_visit_contact",
+      "id": "n_src_data_zones",
       "type": "file",
-      "file": "visit-contact.astro.md",
+      "file": "zones.ts.md",
       "x": 1220,
       "y": 720,
       "width": 180,
@@ -727,428 +727,482 @@
       "label": "Community 1",
       "x": 2060,
       "y": 0,
-      "width": 1540,
+      "width": 1760,
       "height": 820,
       "color": "2"
     },
     {
-      "id": "n_astrojs_node",
+      "id": "n_src_core_compliance_builtin_active_restrictions",
       "type": "file",
-      "file": "@astrojsnode_1.md",
+      "file": "BUILTIN_ACTIVE_RESTRICTIONS.md",
       "x": 2080,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_astrojs_node",
+      "id": "n_src_core_compliance_builtinrestriction",
       "type": "file",
-      "file": "@astrojsnode.md",
+      "file": "BuiltinRestriction.md",
       "x": 2280,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_astrojs_preact",
+      "id": "n_src_core_calculators_pure_carrierspec",
       "type": "file",
-      "file": "@astrojspreact_1.md",
+      "file": "CarrierSpec.md",
       "x": 2480,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_astrojs_preact",
+      "id": "n_src_core_compliance_compliancecheckresult",
       "type": "file",
-      "file": "@astrojspreact.md",
+      "file": "ComplianceCheckResult.md",
       "x": 2680,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_tailwindcss_vite",
+      "id": "n_src_core_compliance_fco_grade_required_subcategories",
       "type": "file",
-      "file": "@tailwindcssvite.md",
+      "file": "FCO_GRADE_REQUIRED_SUBCATEGORIES.md",
       "x": 2880,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_tailwindcss_vite",
+      "id": "n_src_core_compliance_framework_validators",
       "type": "file",
-      "file": "@tailwindcssvite_1.md",
+      "file": "FRAMEWORK_VALIDATORS.md",
       "x": 3080,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_types_better_sqlite3",
+      "id": "n_src_core_compliance_national_banned_actives",
       "type": "file",
-      "file": "@typesbetter-sqlite3.md",
+      "file": "NATIONAL_BANNED_ACTIVES.md",
       "x": 3280,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_types_better_sqlite3",
+      "id": "n_src_core_calculators_pure_palm_defaults",
       "type": "file",
-      "file": "@typesbetter-sqlite3_1.md",
+      "file": "PALM_DEFAULTS.md",
+      "x": 3480,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_pure_p_carrier_specs",
+      "type": "file",
+      "file": "P_CARRIER_SPECS.md",
       "x": 2080,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_ref_agritech",
+      "id": "n_src_core_calculators_pure_packcandidate",
       "type": "file",
-      "file": "agritech.md",
+      "file": "PackCandidate.md",
       "x": 2280,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_ref_antigravity",
+      "id": "n_src_core_calculators_pure_palmnorm",
       "type": "file",
-      "file": "antigravity.md",
+      "file": "PalmNorm.md",
       "x": 2480,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_astro",
+      "id": "n_src_core_calculators_cost_round2",
       "type": "file",
-      "file": "astro_1.md",
+      "file": "ROUND2()_2.md",
       "x": 2680,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_astro",
+      "id": "n_src_core_calculators_pure_round2",
       "type": "file",
-      "file": "astro.md",
+      "file": "ROUND2()_3.md",
       "x": 2880,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_author",
+      "id": "n_src_core_calculators_pure_standard_mixing_order",
       "type": "file",
-      "file": "author.md",
+      "file": "STANDARD_MIXING_ORDER.md",
       "x": 3080,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_better_sqlite3",
+      "id": "n_src_core_calculators_cost_statutory_benchmarks",
       "type": "file",
-      "file": "better-sqlite3_1.md",
+      "file": "STATUTORY_BENCHMARKS.md",
       "x": 3280,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_better_sqlite3",
+      "id": "n_src_core_calculators_pure_buildcalculatorcompatibilityoptions",
       "type": "file",
-      "file": "better-sqlite3.md",
+      "file": "buildCalculatorCompatibilityOptions().md",
+      "x": 3480,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_pure_buildcalculatorcropoptions",
+      "type": "file",
+      "file": "buildCalculatorCropOptions().md",
       "x": 2080,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_bin",
+      "id": "n_src_core_calculators_pure_buildcalculatorpesticideoptions",
       "type": "file",
-      "file": "bin.md",
+      "file": "buildCalculatorPesticideOptions().md",
       "x": 2280,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_build",
+      "id": "n_src_core_calculators_pure_buildfertilizerlines",
       "type": "file",
-      "file": "build.md",
+      "file": "buildFertilizerLines().md",
       "x": 2480,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies",
+      "id": "n_src_core_calculators_pure_buildfieldcropsplittimetable",
       "type": "file",
-      "file": "dependencies.md",
+      "file": "buildFieldCropSplitTimetable().md",
       "x": 2680,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_description",
+      "id": "n_src_core_calculators_pure_buildline",
       "type": "file",
-      "file": "description.md",
+      "file": "buildLine().md",
       "x": 2880,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_dev",
+      "id": "n_src_core_calculators_pure_buildpalmsplittimetable",
       "type": "file",
-      "file": "dev.md",
+      "file": "buildPalmSplitTimetable().md",
       "x": 3080,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_bin_graphify",
+      "id": "n_src_core_calculators_cost_calculatefertilizercost",
       "type": "file",
-      "file": "graphify.md",
+      "file": "calculateFertilizerCost().md",
       "x": 3280,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_graphify",
+      "id": "n_src_core_calculators_fertilizer_calculatefertilizerrequirement",
       "type": "file",
-      "file": "graphify_1.md",
+      "file": "calculateFertilizerRequirement().md",
+      "x": 3480,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_pure_calculatefertilizerwithcrops",
+      "type": "file",
+      "file": "calculateFertilizerWithCrops().md",
       "x": 2080,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_ref_graphify",
+      "id": "n_src_core_calculators_pesticide_calculatepesticidedosage",
       "type": "file",
-      "file": "graphify_2.md",
+      "file": "calculatePesticideDosage().md",
       "x": 2280,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_ref_guardrails",
+      "id": "n_src_core_calculators_pure_calculatepesticidewithoptions",
       "type": "file",
-      "file": "guardrails.md",
+      "file": "calculatePesticideWithOptions().md",
       "x": 2480,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_ref_karnataka",
+      "id": "n_tests_calculators_test",
       "type": "file",
-      "file": "karnataka.md",
+      "file": "calculators.test.ts.md",
       "x": 2680,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_keywords",
+      "id": "n_src_core_calculators_index",
       "type": "file",
-      "file": "keywords.md",
+      "file": "calculatorsindex.ts.md",
       "x": 2880,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_license",
+      "id": "n_src_core_compliance_collectbilingualtext",
       "type": "file",
-      "file": "license.md",
+      "file": "collectBilingualText().md",
       "x": 3080,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_main",
+      "id": "n_src_core_compliance",
       "type": "file",
-      "file": "main.md",
+      "file": "compliance.ts.md",
       "x": 3280,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_name",
+      "id": "n_src_core_calculators_cost",
       "type": "file",
-      "file": "name_2.md",
+      "file": "cost.ts.md",
+      "x": 3480,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_fertilizer",
+      "type": "file",
+      "file": "fertilizer.ts.md",
       "x": 2080,
       "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_ref_obsidian",
+      "id": "n_src_core_compliance_filtercompliantproducts",
       "type": "file",
-      "file": "obsidian.md",
+      "file": "filterCompliantProducts().md",
       "x": 2280,
       "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package",
+      "id": "n_src_core_calculators_pure_getcroprdf",
       "type": "file",
-      "file": "package.json.md",
+      "file": "getCropRdf().md",
       "x": 2480,
       "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_preact",
+      "id": "n_src_core_calculators_pure_getpalmnormforcrop",
       "type": "file",
-      "file": "preact.md",
+      "file": "getPalmNormForCrop().md",
       "x": 2680,
       "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_preact",
+      "id": "n_src_core_calculators_pure_getstageshares",
       "type": "file",
-      "file": "preact_1.md",
+      "file": "getStageShares().md",
       "x": 2880,
       "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_preview",
+      "id": "n_src_core_compliance_isbannedactive",
       "type": "file",
-      "file": "preview.md",
+      "file": "isBannedActive().md",
       "x": 3080,
       "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_ref_pwa",
+      "id": "n_src_core_compliance_iscropallowedforproduct",
       "type": "file",
-      "file": "pwa.md",
+      "file": "isCropAllowedForProduct().md",
       "x": 3280,
       "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts",
+      "id": "n_src_core_calculators_pure_isregisteredproductallowedforcrop",
       "type": "file",
-      "file": "scripts.md",
+      "file": "isRegisteredProductAllowedForCrop().md",
+      "x": 3480,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_pure_isregisteredproductvalid",
+      "type": "file",
+      "file": "isRegisteredProductValid().md",
       "x": 2080,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_tailwindcss",
+      "id": "n_src_core_calculators_pure_isslimoptionallowedforcrop",
       "type": "file",
-      "file": "tailwindcss.md",
+      "file": "isSlimOptionAllowedForCrop().md",
       "x": 2280,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_tailwindcss",
+      "id": "n_src_core_compliance_matchesbuiltinrestriction",
       "type": "file",
-      "file": "tailwindcss_1.md",
+      "file": "matchesBuiltinRestriction().md",
       "x": 2480,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_test",
+      "id": "n_src_core_calculators_pure_optimizepacksfromcandidates",
       "type": "file",
-      "file": "test.md",
+      "file": "optimizePacksFromCandidates().md",
       "x": 2680,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_test_hooks",
+      "id": "n_src_core_calculators_pesticide",
       "type": "file",
-      "file": "testhooks.md",
+      "file": "pesticide.ts.md",
       "x": 2880,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_test_unit",
+      "id": "n_src_core_calculators_pure",
       "type": "file",
-      "file": "testunit.md",
+      "file": "pure.ts.md",
       "x": 3080,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_tsx",
+      "id": "n_src_core_compliance_scangreenwashviolations",
       "type": "file",
-      "file": "tsx.md",
+      "file": "scanGreenwashViolations().md",
       "x": 3280,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_tsx",
+      "id": "n_src_core_calculators_pure_topackcandidates",
       "type": "file",
-      "file": "tsx_1.md",
+      "file": "toPackCandidates().md",
+      "x": 3480,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_pure_tosizeinmlorg",
+      "type": "file",
+      "file": "toSizeInMlOrG().md",
       "x": 2080,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_scripts_typecheck",
+      "id": "n_src_core_compliance_validatecibrcproduct",
       "type": "file",
-      "file": "typecheck.md",
+      "file": "validateCibrcProduct().md",
       "x": 2280,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_dependencies_typescript",
+      "id": "n_src_core_compliance_validatefcoproduct",
       "type": "file",
-      "file": "typescript.md",
+      "file": "validateFcoProduct().md",
       "x": 2480,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_typescript",
+      "id": "n_src_core_compliance_validatepackvariantpricing",
       "type": "file",
-      "file": "typescript_1.md",
+      "file": "validatePackVariantPricing().md",
       "x": 2680,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_package_version",
+      "id": "n_src_core_compliance_validateproductcompliance",
       "type": "file",
-      "file": "version_2.md",
+      "file": "validateProductCompliance().md",
       "x": 2880,
       "y": 560,
       "width": 180,
@@ -1158,26 +1212,17 @@
       "id": "g2",
       "type": "group",
       "label": "Community 2",
-      "x": 3680,
+      "x": 3900,
       "y": 0,
-      "width": 1540,
+      "width": 1760,
       "height": 820,
       "color": "3"
     },
     {
-      "id": "n_src_components_islands_adminstockisland_adminstockisland",
+      "id": "n_src_components_islands_calculatorsuiteisland_areacompoundfields",
       "type": "file",
-      "file": "AdminStockIsland().md",
-      "x": 3700,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_adminstockisland",
-      "type": "file",
-      "file": "AdminStockIsland.tsx.md",
-      "x": 3900,
+      "file": "AreaCompoundFields().md",
+      "x": 3920,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1186,7 +1231,7 @@
       "id": "n_src_components_islands_stockcheckerisland_badge_class",
       "type": "file",
       "file": "BADGE_CLASS.md",
-      "x": 4100,
+      "x": 4120,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1195,7 +1240,7 @@
       "id": "n_src_components_islands_packstockselectorisland_badge_classes",
       "type": "file",
       "file": "BADGE_CLASSES.md",
-      "x": 4300,
+      "x": 4320,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1204,25 +1249,43 @@
       "id": "n_src_components_islands_stockcheckerisland_badge_label",
       "type": "file",
       "file": "BADGE_LABEL.md",
-      "x": 4500,
+      "x": 4520,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_agronomy_cropprofile",
+      "id": "n_src_components_islands_calculatorresultsisland_calculatorresultsisland",
       "type": "file",
-      "file": "CropProfile.md",
-      "x": 4700,
+      "file": "CalculatorResultsIsland().md",
+      "x": 4720,
       "y": 80,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_stock_effectivestockview",
+      "id": "n_src_components_islands_calculatorsuiteisland_calculatorsuiteisland",
       "type": "file",
-      "file": "EffectiveStockView.md",
-      "x": 4900,
+      "file": "CalculatorSuiteIsland().md",
+      "x": 4920,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_calculatorsuiteisland",
+      "type": "file",
+      "file": "CalculatorSuiteIsland.tsx.md",
+      "x": 5120,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_calculatorsuiteisland_calculatortoolid",
+      "type": "file",
+      "file": "CalculatorToolId.md",
+      "x": 5320,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1231,7 +1294,7 @@
       "id": "n_src_components_islands_enquiryformisland_enquiryformisland",
       "type": "file",
       "file": "EnquiryFormIsland().md",
-      "x": 3700,
+      "x": 3920,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1240,7 +1303,7 @@
       "id": "n_src_components_islands_enquiryformisland",
       "type": "file",
       "file": "EnquiryFormIsland.tsx.md",
-      "x": 3900,
+      "x": 4120,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1249,25 +1312,25 @@
       "id": "n_src_core_search_kanglish_synonyms",
       "type": "file",
       "file": "KANGLISH_SYNONYMS.md",
-      "x": 4100,
+      "x": 4320,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_product_locale",
+      "id": "n_src_components_islands_lazymapisland_lazymapisland",
       "type": "file",
-      "file": "Locale.md",
-      "x": 4300,
+      "file": "LazyMapIsland().md",
+      "x": 4520,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_stockfreshness_manual_cadence_note",
+      "id": "n_src_components_islands_lazymapisland",
       "type": "file",
-      "file": "MANUAL_CADENCE_NOTE.md",
-      "x": 4500,
+      "file": "LazyMapIsland.tsx.md",
+      "x": 4720,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1276,7 +1339,7 @@
       "id": "n_src_components_islands_packstockselectorisland_packstockselectorisland",
       "type": "file",
       "file": "PackStockSelectorIsland().md",
-      "x": 4700,
+      "x": 4920,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1285,70 +1348,25 @@
       "id": "n_src_components_islands_packstockselectorisland",
       "type": "file",
       "file": "PackStockSelectorIsland.tsx.md",
-      "x": 4900,
+      "x": 5120,
       "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_product_packvariant",
-      "type": "file",
-      "file": "PackVariant.md",
-      "x": 3700,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_agronomy_problemcard",
-      "type": "file",
-      "file": "ProblemCard.md",
-      "x": 3900,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_product_productrecord",
-      "type": "file",
-      "file": "ProductRecord.md",
-      "x": 4100,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_adminstockisland_props",
-      "type": "file",
-      "file": "Props.md",
-      "x": 4300,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_calculatorresultsisland_props",
-      "type": "file",
-      "file": "Props_1.md",
-      "x": 4500,
-      "y": 240,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_components_islands_calculatorsuiteisland_props",
       "type": "file",
-      "file": "Props_2.md",
-      "x": 4700,
-      "y": 240,
+      "file": "Props_4.md",
+      "x": 5320,
+      "y": 160,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_components_islands_enquiryformisland_props",
       "type": "file",
-      "file": "Props_3.md",
-      "x": 4900,
+      "file": "Props_5.md",
+      "x": 3920,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1356,36 +1374,27 @@
     {
       "id": "n_src_components_islands_lazymapisland_props",
       "type": "file",
-      "file": "Props_4.md",
-      "x": 3700,
-      "y": 320,
+      "file": "Props_2.md",
+      "x": 4120,
+      "y": 240,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_components_islands_packstockselectorisland_props",
       "type": "file",
-      "file": "Props_5.md",
-      "x": 3900,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_searchbarisland_props",
-      "type": "file",
       "file": "Props_6.md",
-      "x": 4100,
-      "y": 320,
+      "x": 4320,
+      "y": 240,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_src_components_islands_stockcheckerisland_props",
       "type": "file",
-      "file": "Props_7.md",
-      "x": 4300,
-      "y": 320,
+      "file": "Props_8.md",
+      "x": 4520,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -1393,17 +1402,8 @@
       "id": "n_src_components_islands_stockcheckerisland_quick_chips",
       "type": "file",
       "file": "QUICK_CHIPS.md",
-      "x": 4500,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_adminstockisland_statuses",
-      "type": "file",
-      "file": "STATUSES.md",
-      "x": 4700,
-      "y": 320,
+      "x": 4720,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -1411,8 +1411,8 @@
       "id": "n_src_components_islands_packstockselectorisland_status_text",
       "type": "file",
       "file": "STATUS_TEXT.md",
-      "x": 4900,
-      "y": 320,
+      "x": 4920,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -1420,17 +1420,8 @@
       "id": "n_src_components_islands_searchbarisland_searchbarisland",
       "type": "file",
       "file": "SearchBarIsland().md",
-      "x": 3700,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_searchbarisland",
-      "type": "file",
-      "file": "SearchBarIsland.tsx.md",
-      "x": 3900,
-      "y": 400,
+      "x": 5120,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -1438,8 +1429,8 @@
       "id": "n_src_core_search_searchindexdata",
       "type": "file",
       "file": "SearchIndexData.md",
-      "x": 4100,
-      "y": 400,
+      "x": 5320,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -1447,17 +1438,8 @@
       "id": "n_src_core_search_searchresults",
       "type": "file",
       "file": "SearchResults.md",
-      "x": 4300,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_searchbarisland_speechrecognitionlike",
-      "type": "file",
-      "file": "SpeechRecognitionLike.md",
-      "x": 4500,
-      "y": 400,
+      "x": 3920,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -1465,8 +1447,8 @@
       "id": "n_src_components_islands_stockcheckerisland_stockcheckerisland",
       "type": "file",
       "file": "StockCheckerIsland().md",
-      "x": 4700,
-      "y": 400,
+      "x": 4120,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -1474,26 +1456,44 @@
       "id": "n_src_components_islands_stockcheckerisland",
       "type": "file",
       "file": "StockCheckerIsland.tsx.md",
-      "x": 4900,
-      "y": 400,
+      "x": 4320,
+      "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_islands_adminstockisland_stockroweditor",
+      "id": "n_src_components_islands_calculatorsuiteisland_tool_tabs",
       "type": "file",
-      "file": "StockRowEditor().md",
-      "x": 3700,
-      "y": 480,
+      "file": "TOOL_TABS.md",
+      "x": 4520,
+      "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_stock_stockstatus",
+      "id": "n_src_core_i18n_ui_labels",
       "type": "file",
-      "file": "StockStatus.md",
-      "x": 3900,
-      "y": 480,
+      "file": "UI_LABELS.md",
+      "x": 4720,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_search_aliasmatches",
+      "type": "file",
+      "file": "aliasMatches().md",
+      "x": 4920,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_storeprofile_builddirectionsurl",
+      "type": "file",
+      "file": "buildDirectionsUrl().md",
+      "x": 5120,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -1501,16 +1501,88 @@
       "id": "n_src_data_storeprofile_buildwhatsappurl",
       "type": "file",
       "file": "buildWhatsappUrl().md",
-      "x": 4100,
-      "y": 480,
+      "x": 5320,
+      "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_stockfreshness_formatfreshnesstimestamp",
+      "id": "n_src_pages_admin_stock_compliantproducts",
       "type": "file",
-      "file": "formatFreshnessTimestamp().md",
-      "x": 4300,
+      "file": "compliantProducts.md",
+      "x": 3920,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_stock_check_compliantproducts",
+      "type": "file",
+      "file": "compliantProducts_2.md",
+      "x": 4120,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_search_escaperegex",
+      "type": "file",
+      "file": "escapeRegex().md",
+      "x": 4320,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_i18n_getlocalefromcookieorurl",
+      "type": "file",
+      "file": "getLocaleFromCookieOrUrl().md",
+      "x": 4520,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_i18n",
+      "type": "file",
+      "file": "i18n.ts.md",
+      "x": 4720,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_admin_stock_locale",
+      "type": "file",
+      "file": "locale.md",
+      "x": 4920,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_calculators_results_locale",
+      "type": "file",
+      "file": "locale_1.md",
+      "x": 5120,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_stock_check_locale",
+      "type": "file",
+      "file": "locale_3.md",
+      "x": 5320,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_visit_contact_locale",
+      "type": "file",
+      "file": "locale_4.md",
+      "x": 3920,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1519,7 +1591,7 @@
       "id": "n_src_core_search_matchesanytoken",
       "type": "file",
       "file": "matchesAnyToken().md",
-      "x": 4500,
+      "x": 4120,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1528,7 +1600,16 @@
       "id": "n_src_core_search_normalizequery",
       "type": "file",
       "file": "normalizeQuery().md",
-      "x": 4700,
+      "x": 4320,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_calculators_results",
+      "type": "file",
+      "file": "results.astro.md",
+      "x": 4520,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1537,7 +1618,7 @@
       "id": "n_src_core_search",
       "type": "file",
       "file": "search.ts.md",
-      "x": 4900,
+      "x": 4720,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1546,16 +1627,61 @@
       "id": "n_src_core_search_searchcatalog",
       "type": "file",
       "file": "searchCatalog().md",
-      "x": 3700,
+      "x": 4920,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_stock_check",
+      "type": "file",
+      "file": "stock-check.astro.md",
+      "x": 5120,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_admin_stock",
+      "type": "file",
+      "file": "stock.astro.md",
+      "x": 5320,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_admin_stock_stockmap",
+      "type": "file",
+      "file": "stockMap.md",
+      "x": 3920,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_stockfreshness",
+      "id": "n_src_pages_stock_check_stockmap",
       "type": "file",
-      "file": "stockFreshness.ts.md",
-      "x": 3900,
+      "file": "stockMap_2.md",
+      "x": 4120,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_i18n_t",
+      "type": "file",
+      "file": "t().md",
+      "x": 4320,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pages_visit_contact",
+      "type": "file",
+      "file": "visit-contact.astro.md",
+      "x": 4520,
       "y": 560,
       "width": 180,
       "height": 60
@@ -1564,17 +1690,883 @@
       "id": "g3",
       "type": "group",
       "label": "Community 3",
-      "x": 5300,
+      "x": 5740,
+      "y": 0,
+      "width": 1540,
+      "height": 820,
+      "color": "4"
+    },
+    {
+      "id": "n_astrojs_node",
+      "type": "file",
+      "file": "@astrojsnode_1.md",
+      "x": 5760,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_astrojs_node",
+      "type": "file",
+      "file": "@astrojsnode.md",
+      "x": 5960,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_astrojs_preact",
+      "type": "file",
+      "file": "@astrojspreact_1.md",
+      "x": 6160,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_astrojs_preact",
+      "type": "file",
+      "file": "@astrojspreact.md",
+      "x": 6360,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_tailwindcss_vite",
+      "type": "file",
+      "file": "@tailwindcssvite.md",
+      "x": 6560,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tailwindcss_vite",
+      "type": "file",
+      "file": "@tailwindcssvite_1.md",
+      "x": 6760,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_types_better_sqlite3",
+      "type": "file",
+      "file": "@typesbetter-sqlite3.md",
+      "x": 6960,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_types_better_sqlite3",
+      "type": "file",
+      "file": "@typesbetter-sqlite3_1.md",
+      "x": 5760,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_agritech",
+      "type": "file",
+      "file": "agritech.md",
+      "x": 5960,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_antigravity",
+      "type": "file",
+      "file": "antigravity.md",
+      "x": 6160,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_astro",
+      "type": "file",
+      "file": "astro_1.md",
+      "x": 6360,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_astro",
+      "type": "file",
+      "file": "astro.md",
+      "x": 6560,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_author",
+      "type": "file",
+      "file": "author.md",
+      "x": 6760,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_better_sqlite3",
+      "type": "file",
+      "file": "better-sqlite3_1.md",
+      "x": 6960,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_better_sqlite3",
+      "type": "file",
+      "file": "better-sqlite3.md",
+      "x": 5760,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_bin",
+      "type": "file",
+      "file": "bin.md",
+      "x": 5960,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_build",
+      "type": "file",
+      "file": "build.md",
+      "x": 6160,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies",
+      "type": "file",
+      "file": "dependencies.md",
+      "x": 6360,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_description",
+      "type": "file",
+      "file": "description.md",
+      "x": 6560,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_dev",
+      "type": "file",
+      "file": "dev.md",
+      "x": 6760,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_bin_graphify",
+      "type": "file",
+      "file": "graphify.md",
+      "x": 6960,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_graphify",
+      "type": "file",
+      "file": "graphify_1.md",
+      "x": 5760,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_graphify",
+      "type": "file",
+      "file": "graphify_2.md",
+      "x": 5960,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_guardrails",
+      "type": "file",
+      "file": "guardrails.md",
+      "x": 6160,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_karnataka",
+      "type": "file",
+      "file": "karnataka.md",
+      "x": 6360,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_keywords",
+      "type": "file",
+      "file": "keywords.md",
+      "x": 6560,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_license",
+      "type": "file",
+      "file": "license.md",
+      "x": 6760,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_main",
+      "type": "file",
+      "file": "main.md",
+      "x": 6960,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_name",
+      "type": "file",
+      "file": "name_2.md",
+      "x": 5760,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_obsidian",
+      "type": "file",
+      "file": "obsidian.md",
+      "x": 5960,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package",
+      "type": "file",
+      "file": "package.json.md",
+      "x": 6160,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_preact",
+      "type": "file",
+      "file": "preact.md",
+      "x": 6360,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preact",
+      "type": "file",
+      "file": "preact_1.md",
+      "x": 6560,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_preview",
+      "type": "file",
+      "file": "preview.md",
+      "x": 6760,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_pwa",
+      "type": "file",
+      "file": "pwa.md",
+      "x": 6960,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts",
+      "type": "file",
+      "file": "scripts.md",
+      "x": 5760,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_tailwindcss",
+      "type": "file",
+      "file": "tailwindcss.md",
+      "x": 5960,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tailwindcss",
+      "type": "file",
+      "file": "tailwindcss_1.md",
+      "x": 6160,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_test",
+      "type": "file",
+      "file": "test.md",
+      "x": 6360,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_test_hooks",
+      "type": "file",
+      "file": "testhooks.md",
+      "x": 6560,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_test_unit",
+      "type": "file",
+      "file": "testunit.md",
+      "x": 6760,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_tsx",
+      "type": "file",
+      "file": "tsx.md",
+      "x": 6960,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsx",
+      "type": "file",
+      "file": "tsx_1.md",
+      "x": 5760,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_typecheck",
+      "type": "file",
+      "file": "typecheck.md",
+      "x": 5960,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_typescript",
+      "type": "file",
+      "file": "typescript.md",
+      "x": 6160,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_typescript",
+      "type": "file",
+      "file": "typescript_1.md",
+      "x": 6360,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_version",
+      "type": "file",
+      "file": "version_2.md",
+      "x": 6560,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "Community 4",
+      "x": 7360,
+      "y": 0,
+      "width": 1540,
+      "height": 820,
+      "color": "5"
+    },
+    {
+      "id": "n_tests_e2e_harness_anchorinfo",
+      "type": "file",
+      "file": "AnchorInfo.md",
+      "x": 7380,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_htmlfetchresult",
+      "type": "file",
+      "file": "HtmlFetchResult.md",
+      "x": 7580,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_islandinfo",
+      "type": "file",
+      "file": "IslandInfo.md",
+      "x": 7780,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_isolatedserver",
+      "type": "file",
+      "file": "IsolatedServer.md",
+      "x": 7980,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_jsonfetchresult",
+      "type": "file",
+      "file": "JsonFetchResult.md",
+      "x": 8180,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier1_test_packselectorprops",
+      "type": "file",
+      "file": "PackSelectorProps.md",
+      "x": 8380,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_repo_root",
+      "type": "file",
+      "file": "REPO_ROOT.md",
+      "x": 8580,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_store_constants",
+      "type": "file",
+      "file": "STORE_CONSTANTS.md",
+      "x": 7380,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier1_test_searchislandprops",
+      "type": "file",
+      "file": "SearchIslandProps_1.md",
+      "x": 7580,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier2_test_searchislandprops",
+      "type": "file",
+      "file": "SearchIslandProps_2.md",
+      "x": 7780,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier3_test_searchislandprops",
+      "type": "file",
+      "file": "SearchIslandProps.md",
+      "x": 7980,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier1_test_stockapiitem",
+      "type": "file",
+      "file": "StockApiItem_2.md",
+      "x": 8180,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier2_test_stockapiitem",
+      "type": "file",
+      "file": "StockApiItem_3.md",
+      "x": 8380,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier3_test_stockapiitem",
+      "type": "file",
+      "file": "StockApiItem.md",
+      "x": 8580,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier4_test_stockapiitem",
+      "type": "file",
+      "file": "StockApiItem_1.md",
+      "x": 7380,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_stockstatusvalue",
+      "type": "file",
+      "file": "StockStatusValue.md",
+      "x": 7580,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_dirname",
+      "type": "file",
+      "file": "__dirname_1.md",
+      "x": 7780,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_filename",
+      "type": "file",
+      "file": "__filename_1.md",
+      "x": 7980,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_asserthaskannadaunicode",
+      "type": "file",
+      "file": "assertHasKannadaUnicode().md",
+      "x": 8180,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_assertnogreenwash",
+      "type": "file",
+      "file": "assertNoGreenwash().md",
+      "x": 8380,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_assertnothirdpartytrackers",
+      "type": "file",
+      "file": "assertNoThirdPartyTrackers().md",
+      "x": 8580,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_assertsafeexternallinks",
+      "type": "file",
+      "file": "assertSafeExternalLinks().md",
+      "x": 7380,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_assertzeroecommerce",
+      "type": "file",
+      "file": "assertZeroEcommerce().md",
+      "x": 7580,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_decodehtmlentities",
+      "type": "file",
+      "file": "decodeHtmlEntities().md",
+      "x": 7780,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractanchors",
+      "type": "file",
+      "file": "extractAnchors().md",
+      "x": 7980,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extracthtmllang",
+      "type": "file",
+      "file": "extractHtmlLang().md",
+      "x": 8180,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractiframes",
+      "type": "file",
+      "file": "extractIframes().md",
+      "x": 8380,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractimgsrcs",
+      "type": "file",
+      "file": "extractImgSrcs().md",
+      "x": 8580,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractislandprops",
+      "type": "file",
+      "file": "extractIslandProps().md",
+      "x": 7380,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractislands",
+      "type": "file",
+      "file": "extractIslands().md",
+      "x": 7580,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractmainhtml",
+      "type": "file",
+      "file": "extractMainHtml().md",
+      "x": 7780,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractpasswordinputs",
+      "type": "file",
+      "file": "extractPasswordInputs().md",
+      "x": 7980,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractstylesheethrefs",
+      "type": "file",
+      "file": "extractStylesheetHrefs().md",
+      "x": 8180,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extractswprecacheurls",
+      "type": "file",
+      "file": "extractSwPrecacheUrls().md",
+      "x": 8380,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_extracttitle",
+      "type": "file",
+      "file": "extractTitle().md",
+      "x": 8580,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_getattr",
+      "type": "file",
+      "file": "getAttr().md",
+      "x": 7380,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness",
+      "type": "file",
+      "file": "harness.ts.md",
+      "x": 7580,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_measureroutebundlegz",
+      "type": "file",
+      "file": "measureRouteBundleGz().md",
+      "x": 7780,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_revivearray",
+      "type": "file",
+      "file": "reviveArray().md",
+      "x": 7980,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_reviveobject",
+      "type": "file",
+      "file": "reviveObject().md",
+      "x": 8180,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_revivetuple",
+      "type": "file",
+      "file": "reviveTuple().md",
+      "x": 8380,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_startisolatedserver",
+      "type": "file",
+      "file": "startIsolatedServer().md",
+      "x": 8580,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_harness_striphtmltags",
+      "type": "file",
+      "file": "stripHtmlTags().md",
+      "x": 7380,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier1_test",
+      "type": "file",
+      "file": "tier1.test.ts.md",
+      "x": 7580,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier2_test",
+      "type": "file",
+      "file": "tier2.test.ts.md",
+      "x": 7780,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier3_test",
+      "type": "file",
+      "file": "tier3.test.ts.md",
+      "x": 7980,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_tier4_test",
+      "type": "file",
+      "file": "tier4.test.ts.md",
+      "x": 8180,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "Community 5",
+      "x": 8980,
       "y": 0,
       "width": 1540,
       "height": 720,
-      "color": "4"
+      "color": "6"
     },
     {
       "id": "n_antigravity_scripts_branch_guard_action_checkers",
       "type": "file",
       "file": "ACTION_CHECKERS.md",
-      "x": 5320,
+      "x": 9000,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1583,7 +2575,7 @@
       "id": "n_antigravity_scripts_branch_guard_git_global_value_flags",
       "type": "file",
       "file": "GIT_GLOBAL_VALUE_FLAGS.md",
-      "x": 5520,
+      "x": 9200,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1592,7 +2584,7 @@
       "id": "n_antigravity_scripts_branch_guard_protected_branches",
       "type": "file",
       "file": "PROTECTED_BRANCHES.md",
-      "x": 5720,
+      "x": 9400,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1601,7 +2593,7 @@
       "id": "n_antigravity_scripts_branch_guard_safe_env_templates",
       "type": "file",
       "file": "SAFE_ENV_TEMPLATES.md",
-      "x": 5920,
+      "x": 9600,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1610,7 +2602,7 @@
       "id": "n_antigravity_scripts_branch_guard_sensitive_path_patterns",
       "type": "file",
       "file": "SENSITIVE_PATH_PATTERNS.md",
-      "x": 6120,
+      "x": 9800,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1619,7 +2611,7 @@
       "id": "n_antigravity_scripts_branch_guard",
       "type": "file",
       "file": "branch-guard.js.md",
-      "x": 6320,
+      "x": 10000,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1628,7 +2620,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_checkghcli",
       "type": "file",
       "file": "checkGhCli().md",
-      "x": 6520,
+      "x": 10200,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1637,7 +2629,7 @@
       "id": "n_antigravity_scripts_branch_guard_checkgitadd",
       "type": "file",
       "file": "checkGitAdd().md",
-      "x": 5320,
+      "x": 9000,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1646,7 +2638,7 @@
       "id": "n_antigravity_scripts_branch_guard_checkgitbranch",
       "type": "file",
       "file": "checkGitBranch().md",
-      "x": 5520,
+      "x": 9200,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1655,7 +2647,7 @@
       "id": "n_antigravity_scripts_branch_guard_checkgitcommit",
       "type": "file",
       "file": "checkGitCommit().md",
-      "x": 5720,
+      "x": 9400,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1664,7 +2656,7 @@
       "id": "n_antigravity_scripts_branch_guard_checkgitpush",
       "type": "file",
       "file": "checkGitPush().md",
-      "x": 5920,
+      "x": 9600,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1673,7 +2665,7 @@
       "id": "n_antigravity_scripts_branch_guard_checkgitreset",
       "type": "file",
       "file": "checkGitReset().md",
-      "x": 6120,
+      "x": 9800,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1682,7 +2674,7 @@
       "id": "n_antigravity_scripts_branch_guard_checkpushdelete",
       "type": "file",
       "file": "checkPushDelete().md",
-      "x": 6320,
+      "x": 10000,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1691,7 +2683,7 @@
       "id": "n_antigravity_scripts_branch_guard_checkpushrefspec",
       "type": "file",
       "file": "checkPushRefspec().md",
-      "x": 6520,
+      "x": 10200,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1700,7 +2692,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_dispatchpr",
       "type": "file",
       "file": "dispatchPr().md",
-      "x": 5320,
+      "x": 9000,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1709,7 +2701,7 @@
       "id": "n_antigravity_scripts_branch_guard_extractgitinvocation",
       "type": "file",
       "file": "extractGitInvocation().md",
-      "x": 5520,
+      "x": 9200,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1718,7 +2710,7 @@
       "id": "n_antigravity_scripts_branch_guard_findsensitivefiles",
       "type": "file",
       "file": "findSensitiveFiles().md",
-      "x": 5720,
+      "x": 9400,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1727,7 +2719,7 @@
       "id": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
       "type": "file",
       "file": "findTrackedSensitiveFiles().md",
-      "x": 5920,
+      "x": 9600,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1736,7 +2728,7 @@
       "id": "n_antigravity_scripts_branch_guard_getcurrentgitbranch",
       "type": "file",
       "file": "getCurrentGitBranch().md",
-      "x": 6120,
+      "x": 9800,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1745,7 +2737,7 @@
       "id": "n_antigravity_scripts_branch_guard_getdelimiterlength",
       "type": "file",
       "file": "getDelimiterLength().md",
-      "x": 6320,
+      "x": 10000,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1754,7 +2746,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_getgitbranch",
       "type": "file",
       "file": "getGitBranch().md",
-      "x": 6520,
+      "x": 10200,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1763,7 +2755,7 @@
       "id": "n_antigravity_scripts_branch_guard_getgitfilelist",
       "type": "file",
       "file": "getGitFileList().md",
-      "x": 5320,
+      "x": 9000,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1772,7 +2764,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_getlatestcommitmessage",
       "type": "file",
       "file": "getLatestCommitMessage().md",
-      "x": 5520,
+      "x": 9200,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1781,7 +2773,7 @@
       "id": "n_antigravity_scripts_branch_guard_hasanycommits",
       "type": "file",
       "file": "hasAnyCommits().md",
-      "x": 5720,
+      "x": 9400,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1790,7 +2782,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_hasunpushedcommits",
       "type": "file",
       "file": "hasUnpushedCommits().md",
-      "x": 5920,
+      "x": 9600,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1799,7 +2791,7 @@
       "id": "n_antigravity_scripts_branch_guard_inspectcommand",
       "type": "file",
       "file": "inspectCommand().md",
-      "x": 6120,
+      "x": 9800,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1808,7 +2800,7 @@
       "id": "n_antigravity_scripts_branch_guard_isforcepushflag",
       "type": "file",
       "file": "isForcePushFlag().md",
-      "x": 6320,
+      "x": 10000,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1817,7 +2809,7 @@
       "id": "n_antigravity_scripts_branch_guard_isprotectedbranch",
       "type": "file",
       "file": "isProtectedBranch().md",
-      "x": 6520,
+      "x": 10200,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1826,7 +2818,7 @@
       "id": "n_antigravity_scripts_branch_guard_issensitivefile",
       "type": "file",
       "file": "isSensitiveFile().md",
-      "x": 5320,
+      "x": 9000,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1835,7 +2827,7 @@
       "id": "n_antigravity_scripts_branch_guard_main",
       "type": "file",
       "file": "main().md",
-      "x": 5520,
+      "x": 9200,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1844,7 +2836,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_main",
       "type": "file",
       "file": "main()_3.md",
-      "x": 5720,
+      "x": 9400,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1853,7 +2845,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal",
       "type": "file",
       "file": "open-pr-on-goal.js.md",
-      "x": 5920,
+      "x": 9600,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1862,7 +2854,7 @@
       "id": "n_antigravity_scripts_branch_guard_path",
       "type": "file",
       "file": "path.md",
-      "x": 6120,
+      "x": 9800,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1871,7 +2863,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_path",
       "type": "file",
       "file": "path_3.md",
-      "x": 6320,
+      "x": 10000,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1880,7 +2872,7 @@
       "id": "n_antigravity_scripts_branch_guard_splitshellcommands",
       "type": "file",
       "file": "splitShellCommands().md",
-      "x": 6520,
+      "x": 10200,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1889,7 +2881,7 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_execfilesync",
       "type": "file",
       "file": "{ execFileSync }.md",
-      "x": 5320,
+      "x": 9000,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1898,7 +2890,7 @@
       "id": "n_antigravity_scripts_branch_guard_execsync_execfilesync",
       "type": "file",
       "file": "{ execSync, execFileSync }.md",
-      "x": 5520,
+      "x": 9200,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1907,351 +2899,35 @@
       "id": "n_antigravity_scripts_open_pr_on_goal_isprotectedbranch_findtrackedsensitivefiles",
       "type": "file",
       "file": "{ isProtectedBranch, findTrackedSensitiveFiles }.md",
-      "x": 5720,
+      "x": 9400,
       "y": 480,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g4",
+      "id": "g6",
       "type": "group",
-      "label": "Community 4",
-      "x": 6920,
-      "y": 0,
-      "width": 1320,
-      "height": 720,
-      "color": "5"
-    },
-    {
-      "id": "n_docref_adr_0005",
-      "type": "file",
-      "file": "ADR-0005.md",
-      "x": 6940,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_docref_adr_0006",
-      "type": "file",
-      "file": "ADR-0006.md",
-      "x": 7140,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_ask_confirmation_patterns",
-      "type": "file",
-      "file": "ASK_CONFIRMATION_PATTERNS.md",
-      "x": 7340,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_blocked_command_patterns",
-      "type": "file",
-      "file": "BLOCKED_COMMAND_PATTERNS.md",
-      "x": 7540,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_scripts_dir",
-      "type": "file",
-      "file": "SCRIPTS_DIR.md",
-      "x": 7740,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_workspace_dir",
-      "type": "file",
-      "file": "WORKSPACE_DIR.md",
-      "x": 7940,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_assert",
-      "type": "file",
-      "file": "assert().md",
-      "x": 6940,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_evaluatecommand",
-      "type": "file",
-      "file": "evaluateCommand().md",
-      "x": 7140,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_extractcategory",
-      "type": "file",
-      "file": "extractCategory().md",
-      "x": 7340,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_extractseverity",
-      "type": "file",
-      "file": "extractSeverity().md",
-      "x": 7540,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments",
-      "type": "file",
-      "file": "fetchGithubPrComments().md",
-      "x": 7740,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_fs",
-      "type": "file",
-      "file": "fs_2.md",
-      "x": 7940,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_fs",
-      "type": "file",
-      "file": "fs_4.md",
-      "x": 6940,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_getnextremediationindex",
-      "type": "file",
-      "file": "getNextRemediationIndex().md",
-      "x": 7140,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
-      "type": "file",
-      "file": "isAuthorizedScratchDir().md",
-      "x": 7340,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
-      "type": "file",
-      "file": "isPathWithinWorkspace().md",
-      "x": 7540,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_issubpath",
-      "type": "file",
-      "file": "isSubPath().md",
-      "x": 7740,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_iswindowspath",
-      "type": "file",
-      "file": "isWindowsPath().md",
-      "x": 7940,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_main",
-      "type": "file",
-      "file": "main()_4.md",
-      "x": 6940,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_main",
-      "type": "file",
-      "file": "main()_5.md",
-      "x": 7140,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_os",
-      "type": "file",
-      "file": "os.md",
-      "x": 7340,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review",
-      "type": "file",
-      "file": "parse-coderabbit-review.js.md",
-      "x": 7540,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
-      "type": "file",
-      "file": "parseJsonComments().md",
-      "x": 7740,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
-      "type": "file",
-      "file": "parseMarkdownComments().md",
-      "x": 7940,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
-      "type": "file",
-      "file": "parseReviewComments().md",
-      "x": 6940,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_path",
-      "type": "file",
-      "file": "path_4.md",
-      "x": 7140,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox_path",
-      "type": "file",
-      "file": "path_5.md",
-      "x": 7340,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_path",
-      "type": "file",
-      "file": "path_7.md",
-      "x": 7540,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_runhook",
-      "type": "file",
-      "file": "runHook().md",
-      "x": 7740,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_shell_sandbox",
-      "type": "file",
-      "file": "shell-sandbox.js.md",
-      "x": 7940,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks",
-      "type": "file",
-      "file": "test-hooks.js.md",
-      "x": 6940,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_testtempdir",
-      "type": "file",
-      "file": "testTempDir.md",
-      "x": 7140,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
-      "type": "file",
-      "file": "updatePrdWithRemediations().md",
-      "x": 7340,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_scripts_parse_coderabbit_review_execfilesync",
-      "type": "file",
-      "file": "{ execFileSync }_1.md",
-      "x": 7540,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tests_test_hooks_spawnsync",
-      "type": "file",
-      "file": "{ spawnSync }_1.md",
-      "x": 7740,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g5",
-      "type": "group",
-      "label": "Community 5",
+      "label": "Community 6",
       "x": 0,
       "y": 1100,
-      "width": 1320,
+      "width": 1540,
       "height": 720,
-      "color": "6"
+      "color": "1"
     },
     {
-      "id": "n_src_core_compliance_compliancecheckresult",
+      "id": "n_src_data_taxonomy_divisions",
       "type": "file",
-      "file": "ComplianceCheckResult.md",
+      "file": "DIVISIONS.md",
       "x": 20,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_farmerenquiryrow",
+      "type": "file",
+      "file": "FarmerEnquiryRow.md",
+      "x": 220,
       "y": 1180,
       "width": 180,
       "height": 60
@@ -2260,25 +2936,7 @@
       "id": "n_src_pages_api_stock_get",
       "type": "file",
       "file": "GET()_1.md",
-      "x": 220,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_data_zones_karnataka_zones",
-      "type": "file",
-      "file": "KARNATAKA_ZONES.md",
       "x": 420,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_compliance_national_banned_actives",
-      "type": "file",
-      "file": "NATIONAL_BANNED_ACTIVES.md",
-      "x": 620,
       "y": 1180,
       "width": 180,
       "height": 60
@@ -2287,52 +2945,52 @@
       "id": "n_src_pages_api_stock_post",
       "type": "file",
       "file": "POST().md",
+      "x": 620,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_packstockrow",
+      "type": "file",
+      "file": "PackStockRow.md",
       "x": 820,
       "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_stock_packstockrecord",
+      "id": "n_docref_rfc_4180",
       "type": "file",
-      "file": "PackStockRecord.md",
+      "file": "RFC-4180.md",
       "x": 1020,
       "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_pesticide_round2",
+      "id": "n_src_data_taxonomy_subcategories",
       "type": "file",
-      "file": "ROUND2()_3.md",
+      "file": "SUBCATEGORIES.md",
+      "x": 1220,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_stockauditrow",
+      "type": "file",
+      "file": "StockAuditRow.md",
       "x": 20,
       "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_pesticide_standard_mixing_order",
+      "id": "n_src_server_stockrepository_valid_enquiry_statuses",
       "type": "file",
-      "file": "STANDARD_MIXING_ORDER.md",
+      "file": "VALID_ENQUIRY_STATUSES.md",
       "x": 220,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_stock_stockupdateinput",
-      "type": "file",
-      "file": "StockUpdateInput.md",
-      "x": 420,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_stock_stockupdateresult",
-      "type": "file",
-      "file": "StockUpdateResult.md",
-      "x": 620,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2341,7 +2999,7 @@
       "id": "n_src_server_stockrepository_valid_statuses",
       "type": "file",
       "file": "VALID_STATUSES.md",
-      "x": 820,
+      "x": 420,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2350,7 +3008,7 @@
       "id": "n_src_pages_api_stock",
       "type": "file",
       "file": "apistock.ts.md",
-      "x": 1020,
+      "x": 620,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2359,17 +3017,17 @@
       "id": "n_tests_compliance_stock_test_baseproduct",
       "type": "file",
       "file": "baseProduct.md",
-      "x": 20,
-      "y": 1340,
+      "x": 820,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_pesticide_calculatepesticidedosage",
+      "id": "n_src_server_stockrepository_bulkupdatepackstock",
       "type": "file",
-      "file": "calculatePesticideDosage().md",
-      "x": 220,
-      "y": 1340,
+      "file": "bulkUpdatePackStock().md",
+      "x": 1020,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
@@ -2377,8 +3035,8 @@
       "id": "n_tests_routes_and_budget_test_collectfiles",
       "type": "file",
       "file": "collectFiles().md",
-      "x": 420,
-      "y": 1340,
+      "x": 1220,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
@@ -2386,35 +3044,44 @@
       "id": "n_tests_compliance_stock_test",
       "type": "file",
       "file": "compliance-stock.test.ts.md",
+      "x": 20,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_createfarmerenquiry",
+      "type": "file",
+      "file": "createFarmerEnquiry().md",
+      "x": 220,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_escapecsvcell",
+      "type": "file",
+      "file": "escapeCsvCell().md",
+      "x": 420,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_exportstocksnapshot",
+      "type": "file",
+      "file": "exportStockSnapshot().md",
       "x": 620,
       "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_compliance",
+      "id": "n_src_server_stockrepository_findproductidforsku",
       "type": "file",
-      "file": "compliance.ts.md",
+      "file": "findProductIdForSku().md",
       "x": 820,
       "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_index",
-      "type": "file",
-      "file": "contractsindex.ts.md",
-      "x": 1020,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_stock",
-      "type": "file",
-      "file": "contractsstock.ts.md",
-      "x": 20,
-      "y": 1420,
       "width": 180,
       "height": 60
     },
@@ -2422,8 +3089,8 @@
       "id": "n_src_server_stockrepository_getalleffectivestock",
       "type": "file",
       "file": "getAllEffectiveStock().md",
-      "x": 220,
-      "y": 1420,
+      "x": 1020,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
@@ -2431,8 +3098,8 @@
       "id": "n_src_server_stockrepository_getdb",
       "type": "file",
       "file": "getDb().md",
-      "x": 420,
-      "y": 1420,
+      "x": 1220,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
@@ -2440,7 +3107,16 @@
       "id": "n_src_server_stockrepository_getdbpath",
       "type": "file",
       "file": "getDbPath().md",
-      "x": 620,
+      "x": 20,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_geteffectivestockmap",
+      "type": "file",
+      "file": "getEffectiveStockMap().md",
+      "x": 220,
       "y": 1420,
       "width": 180,
       "height": 60
@@ -2449,62 +3125,35 @@
       "id": "n_src_server_stockrepository_getproducteffectivestock",
       "type": "file",
       "file": "getProductEffectiveStock().md",
+      "x": 420,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_getstockauditlog",
+      "type": "file",
+      "file": "getStockAuditLog().md",
+      "x": 620,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_isvalidadminpin",
+      "type": "file",
+      "file": "isValidAdminPin().md",
       "x": 820,
       "y": 1420,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_compliance_isbannedactive",
+      "id": "n_src_server_stockrepository_listfarmerenquiries",
       "type": "file",
-      "file": "isBannedActive().md",
+      "file": "listFarmerEnquiries().md",
       "x": 1020,
       "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_compliance_iscropallowedforproduct",
-      "type": "file",
-      "file": "isCropAllowedForProduct().md",
-      "x": 20,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_pesticide_normalizetodoseunit",
-      "type": "file",
-      "file": "normalizeToDoseUnit().md",
-      "x": 220,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_pesticide_optimizepacks",
-      "type": "file",
-      "file": "optimizePacks().md",
-      "x": 420,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_pesticide",
-      "type": "file",
-      "file": "pesticide.ts.md",
-      "x": 620,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_stockfreshness_resolveeffectivestock",
-      "type": "file",
-      "file": "resolveEffectiveStock().md",
-      "x": 820,
-      "y": 1500,
       "width": 180,
       "height": 60
     },
@@ -2512,7 +3161,25 @@
       "id": "n_tests_routes_and_budget_test",
       "type": "file",
       "file": "routes-and-budget.test.ts.md",
-      "x": 1020,
+      "x": 1220,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_rowtoauditentry",
+      "type": "file",
+      "file": "rowToAuditEntry().md",
+      "x": 20,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_rowtoenquiry",
+      "type": "file",
+      "file": "rowToEnquiry().md",
+      "x": 220,
       "y": 1500,
       "width": 180,
       "height": 60
@@ -2521,8 +3188,8 @@
       "id": "n_src_server_stockrepository_rowtorecord",
       "type": "file",
       "file": "rowToRecord().md",
-      "x": 20,
-      "y": 1580,
+      "x": 420,
+      "y": 1500,
       "width": 180,
       "height": 60
     },
@@ -2530,8 +3197,35 @@
       "id": "n_src_server_stockrepository",
       "type": "file",
       "file": "stockRepository.ts.md",
-      "x": 220,
-      "y": 1580,
+      "x": 620,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_syncseedskus",
+      "type": "file",
+      "file": "syncSeedSkus().md",
+      "x": 820,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_taxonomy",
+      "type": "file",
+      "file": "taxonomy.ts.md",
+      "x": 1020,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_server_stockrepository_updatefarmerenquirystatus",
+      "type": "file",
+      "file": "updateFarmerEnquiryStatus().md",
+      "x": 1220,
+      "y": 1500,
       "width": 180,
       "height": 60
     },
@@ -2539,44 +3233,360 @@
       "id": "n_src_server_stockrepository_updatepackstock",
       "type": "file",
       "file": "updatePackStock().md",
-      "x": 420,
+      "x": 20,
       "y": 1580,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_compliance_validateproductcompliance",
+      "id": "n_src_server_stockrepository_upsertskuandaudit",
       "type": "file",
-      "file": "validateProductCompliance().md",
-      "x": 620,
+      "file": "upsertSkuAndAudit().md",
+      "x": 220,
       "y": 1580,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_data_zones",
-      "type": "file",
-      "file": "zones.ts.md",
-      "x": 820,
-      "y": 1580,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g6",
+      "id": "g7",
       "type": "group",
-      "label": "Community 6",
+      "label": "Community 7",
       "x": 2060,
+      "y": 1100,
+      "width": 1320,
+      "height": 720,
+      "color": "2"
+    },
+    {
+      "id": "n_docref_adr_0005",
+      "type": "file",
+      "file": "ADR-0005.md",
+      "x": 2080,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docref_adr_0006",
+      "type": "file",
+      "file": "ADR-0006.md",
+      "x": 2280,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_ask_confirmation_patterns",
+      "type": "file",
+      "file": "ASK_CONFIRMATION_PATTERNS.md",
+      "x": 2480,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_blocked_command_patterns",
+      "type": "file",
+      "file": "BLOCKED_COMMAND_PATTERNS.md",
+      "x": 2680,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_scripts_dir",
+      "type": "file",
+      "file": "SCRIPTS_DIR.md",
+      "x": 2880,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_workspace_dir",
+      "type": "file",
+      "file": "WORKSPACE_DIR.md",
+      "x": 3080,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_assert",
+      "type": "file",
+      "file": "assert().md",
+      "x": 2080,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "type": "file",
+      "file": "evaluateCommand().md",
+      "x": 2280,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_extractcategory",
+      "type": "file",
+      "file": "extractCategory().md",
+      "x": 2480,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_extractseverity",
+      "type": "file",
+      "file": "extractSeverity().md",
+      "x": 2680,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments",
+      "type": "file",
+      "file": "fetchGithubPrComments().md",
+      "x": 2880,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_fs",
+      "type": "file",
+      "file": "fs_2.md",
+      "x": 3080,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_fs",
+      "type": "file",
+      "file": "fs_4.md",
+      "x": 2080,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_getnextremediationindex",
+      "type": "file",
+      "file": "getNextRemediationIndex().md",
+      "x": 2280,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "type": "file",
+      "file": "isAuthorizedScratchDir().md",
+      "x": 2480,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "type": "file",
+      "file": "isPathWithinWorkspace().md",
+      "x": 2680,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_issubpath",
+      "type": "file",
+      "file": "isSubPath().md",
+      "x": 2880,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_iswindowspath",
+      "type": "file",
+      "file": "isWindowsPath().md",
+      "x": 3080,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_main",
+      "type": "file",
+      "file": "main()_4.md",
+      "x": 2080,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_main",
+      "type": "file",
+      "file": "main()_5.md",
+      "x": 2280,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_os",
+      "type": "file",
+      "file": "os.md",
+      "x": 2480,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review",
+      "type": "file",
+      "file": "parse-coderabbit-review.js.md",
+      "x": 2680,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "type": "file",
+      "file": "parseJsonComments().md",
+      "x": 2880,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "type": "file",
+      "file": "parseMarkdownComments().md",
+      "x": 3080,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "type": "file",
+      "file": "parseReviewComments().md",
+      "x": 2080,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_path",
+      "type": "file",
+      "file": "path_4.md",
+      "x": 2280,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_path",
+      "type": "file",
+      "file": "path_5.md",
+      "x": 2480,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_path",
+      "type": "file",
+      "file": "path_7.md",
+      "x": 2680,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_runhook",
+      "type": "file",
+      "file": "runHook().md",
+      "x": 2880,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox",
+      "type": "file",
+      "file": "shell-sandbox.js.md",
+      "x": 3080,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks",
+      "type": "file",
+      "file": "test-hooks.js.md",
+      "x": 2080,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_testtempdir",
+      "type": "file",
+      "file": "testTempDir.md",
+      "x": 2280,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
+      "type": "file",
+      "file": "updatePrdWithRemediations().md",
+      "x": 2480,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_execfilesync",
+      "type": "file",
+      "file": "{ execFileSync }_1.md",
+      "x": 2680,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_spawnsync",
+      "type": "file",
+      "file": "{ spawnSync }_1.md",
+      "x": 2880,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g8",
+      "type": "group",
+      "label": "Community 8",
+      "x": 3900,
       "y": 1100,
       "width": 1100,
       "height": 620,
-      "color": "1"
+      "color": "3"
     },
     {
       "id": "n_agents_settings_schema",
       "type": "file",
       "file": "$schema.md",
-      "x": 2080,
+      "x": 3920,
       "y": 1180,
       "width": 180,
       "height": 60
@@ -2585,7 +3595,7 @@
       "id": "n_agents_settings",
       "type": "file",
       "file": ".agentssettings.json.md",
-      "x": 2280,
+      "x": 4120,
       "y": 1180,
       "width": 180,
       "height": 60
@@ -2594,7 +3604,7 @@
       "id": "n_agents_settings_reviewgate_autoremediation",
       "type": "file",
       "file": "autoRemediation.md",
-      "x": 2480,
+      "x": 4320,
       "y": 1180,
       "width": 180,
       "height": 60
@@ -2603,7 +3613,7 @@
       "id": "n_agents_settings_reviewgate_automatedreviewengine",
       "type": "file",
       "file": "automatedReviewEngine.md",
-      "x": 2680,
+      "x": 4520,
       "y": 1180,
       "width": 180,
       "height": 60
@@ -2612,7 +3622,7 @@
       "id": "n_agents_settings_goalpolicy_automatedreviewer",
       "type": "file",
       "file": "automatedReviewer.md",
-      "x": 2880,
+      "x": 4720,
       "y": 1180,
       "width": 180,
       "height": 60
@@ -2621,7 +3631,7 @@
       "id": "n_agents_settings_goalpolicy_basebranch",
       "type": "file",
       "file": "baseBranch.md",
-      "x": 2080,
+      "x": 3920,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2630,7 +3640,7 @@
       "id": "n_agents_settings_reviewgate_configpath",
       "type": "file",
       "file": "configPath.md",
-      "x": 2280,
+      "x": 4120,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2639,7 +3649,7 @@
       "id": "n_agents_settings_planningpolicy_disallowhallucinateddependencies",
       "type": "file",
       "file": "disallowHallucinatedDependencies.md",
-      "x": 2480,
+      "x": 4320,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2648,7 +3658,7 @@
       "id": "n_agents_settings_autoremediation_enabled",
       "type": "file",
       "file": "enabled.md",
-      "x": 2680,
+      "x": 4520,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2657,7 +3667,7 @@
       "id": "n_agents_settings_autoremediation_enforcesurgicaledits",
       "type": "file",
       "file": "enforceSurgicalEdits.md",
-      "x": 2880,
+      "x": 4720,
       "y": 1260,
       "width": 180,
       "height": 60
@@ -2666,7 +3676,7 @@
       "id": "n_agents_settings_autoremediation_enforcetdd",
       "type": "file",
       "file": "enforceTdd.md",
-      "x": 2080,
+      "x": 3920,
       "y": 1340,
       "width": 180,
       "height": 60
@@ -2675,7 +3685,7 @@
       "id": "n_agents_settings_goalpolicy",
       "type": "file",
       "file": "goalPolicy.md",
-      "x": 2280,
+      "x": 4120,
       "y": 1340,
       "width": 180,
       "height": 60
@@ -2684,7 +3694,7 @@
       "id": "n_agents_settings_goalpolicy_instructions",
       "type": "file",
       "file": "instructions_1.md",
-      "x": 2480,
+      "x": 4320,
       "y": 1340,
       "width": 180,
       "height": 60
@@ -2693,7 +3703,7 @@
       "id": "n_agents_settings_planningpolicy_instructions",
       "type": "file",
       "file": "instructions.md",
-      "x": 2680,
+      "x": 4520,
       "y": 1340,
       "width": 180,
       "height": 60
@@ -2702,7 +3712,7 @@
       "id": "n_agents_settings_knowledgesources",
       "type": "file",
       "file": "knowledgeSources.md",
-      "x": 2880,
+      "x": 4720,
       "y": 1340,
       "width": 180,
       "height": 60
@@ -2711,7 +3721,7 @@
       "id": "n_agents_settings_name",
       "type": "file",
       "file": "name.md",
-      "x": 2080,
+      "x": 3920,
       "y": 1420,
       "width": 180,
       "height": 60
@@ -2720,7 +3730,7 @@
       "id": "n_agents_settings_goalpolicy_openpronexhaustion",
       "type": "file",
       "file": "openPrOnExhaustion.md",
-      "x": 2280,
+      "x": 4120,
       "y": 1420,
       "width": 180,
       "height": 60
@@ -2729,7 +3739,7 @@
       "id": "n_agents_settings_autoremediation_parserscript",
       "type": "file",
       "file": "parserScript.md",
-      "x": 2480,
+      "x": 4320,
       "y": 1420,
       "width": 180,
       "height": 60
@@ -2738,7 +3748,7 @@
       "id": "n_agents_settings_planningpolicy",
       "type": "file",
       "file": "planningPolicy.md",
-      "x": 2680,
+      "x": 4520,
       "y": 1420,
       "width": 180,
       "height": 60
@@ -2747,7 +3757,7 @@
       "id": "n_agents_settings_planningpolicy_primarycontextsource",
       "type": "file",
       "file": "primaryContextSource.md",
-      "x": 2880,
+      "x": 4720,
       "y": 1420,
       "width": 180,
       "height": 60
@@ -2756,7 +3766,7 @@
       "id": "n_agents_settings_planningpolicy_requiregraphtopologyquery",
       "type": "file",
       "file": "requireGraphTopologyQuery.md",
-      "x": 2080,
+      "x": 3920,
       "y": 1500,
       "width": 180,
       "height": 60
@@ -2765,7 +3775,7 @@
       "id": "n_agents_settings_reviewgate",
       "type": "file",
       "file": "reviewGate.md",
-      "x": 2280,
+      "x": 4120,
       "y": 1500,
       "width": 180,
       "height": 60
@@ -2774,7 +3784,7 @@
       "id": "n_agents_settings_planningpolicy_secondarycontextsource",
       "type": "file",
       "file": "secondaryContextSource.md",
-      "x": 2480,
+      "x": 4320,
       "y": 1500,
       "width": 180,
       "height": 60
@@ -2783,7 +3793,7 @@
       "id": "n_agents_settings_autoremediation_taskprefix",
       "type": "file",
       "file": "taskPrefix.md",
-      "x": 2680,
+      "x": 4520,
       "y": 1500,
       "width": 180,
       "height": 60
@@ -2792,450 +3802,7 @@
       "id": "n_agents_settings_version",
       "type": "file",
       "file": "version.md",
-      "x": 2880,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g7",
-      "type": "group",
-      "label": "Community 7",
-      "x": 3680,
-      "y": 1100,
-      "width": 1100,
-      "height": 620,
-      "color": "2"
-    },
-    {
-      "id": "n_antigravity_settings_schema",
-      "type": "file",
-      "file": "$schema_1.md",
-      "x": 3700,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings",
-      "type": "file",
-      "file": ".antigravitysettings.json.md",
-      "x": 3900,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_reviewgate_autoremediation",
-      "type": "file",
-      "file": "autoRemediation_1.md",
-      "x": 4100,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_reviewgate_automatedreviewengine",
-      "type": "file",
-      "file": "automatedReviewEngine_1.md",
-      "x": 4300,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_goalpolicy_automatedreviewer",
-      "type": "file",
-      "file": "automatedReviewer_1.md",
-      "x": 4500,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_goalpolicy_basebranch",
-      "type": "file",
-      "file": "baseBranch_1.md",
-      "x": 3700,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_reviewgate_configpath",
-      "type": "file",
-      "file": "configPath_1.md",
-      "x": 3900,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_planningpolicy_disallowhallucinateddependencies",
-      "type": "file",
-      "file": "disallowHallucinatedDependencies_1.md",
-      "x": 4100,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_autoremediation_enabled",
-      "type": "file",
-      "file": "enabled_1.md",
-      "x": 4300,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_autoremediation_enforcesurgicaledits",
-      "type": "file",
-      "file": "enforceSurgicalEdits_1.md",
-      "x": 4500,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_autoremediation_enforcetdd",
-      "type": "file",
-      "file": "enforceTdd_1.md",
-      "x": 3700,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_goalpolicy",
-      "type": "file",
-      "file": "goalPolicy_1.md",
-      "x": 3900,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_goalpolicy_instructions",
-      "type": "file",
-      "file": "instructions_3.md",
-      "x": 4100,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_planningpolicy_instructions",
-      "type": "file",
-      "file": "instructions_2.md",
-      "x": 4300,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_knowledgesources",
-      "type": "file",
-      "file": "knowledgeSources_1.md",
-      "x": 4500,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_name",
-      "type": "file",
-      "file": "name_1.md",
-      "x": 3700,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_goalpolicy_openpronexhaustion",
-      "type": "file",
-      "file": "openPrOnExhaustion_1.md",
-      "x": 3900,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_autoremediation_parserscript",
-      "type": "file",
-      "file": "parserScript_1.md",
-      "x": 4100,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_planningpolicy",
-      "type": "file",
-      "file": "planningPolicy_1.md",
-      "x": 4300,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_planningpolicy_primarycontextsource",
-      "type": "file",
-      "file": "primaryContextSource_1.md",
-      "x": 4500,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_planningpolicy_requiregraphtopologyquery",
-      "type": "file",
-      "file": "requireGraphTopologyQuery_1.md",
-      "x": 3700,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_reviewgate",
-      "type": "file",
-      "file": "reviewGate_1.md",
-      "x": 3900,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_planningpolicy_secondarycontextsource",
-      "type": "file",
-      "file": "secondaryContextSource_1.md",
-      "x": 4100,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_autoremediation_taskprefix",
-      "type": "file",
-      "file": "taskPrefix_1.md",
-      "x": 4300,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_antigravity_settings_version",
-      "type": "file",
-      "file": "version_1.md",
-      "x": 4500,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g8",
-      "type": "group",
-      "label": "Community 8",
-      "x": 5300,
-      "y": 1100,
-      "width": 1100,
-      "height": 620,
-      "color": "3"
-    },
-    {
-      "id": "n_tsconfig_json_ref_astro",
-      "type": "file",
-      "file": ".astro.md",
-      "x": 5320,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_astro_tsconfigs_strict",
-      "type": "file",
-      "file": "astrotsconfigsstrict.md",
-      "x": 5520,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions",
-      "type": "file",
-      "file": "compilerOptions.md",
-      "x": 5720,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_dist",
-      "type": "file",
-      "file": "dist.md",
-      "x": 5920,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_exclude",
-      "type": "file",
-      "file": "exclude.md",
-      "x": 6120,
-      "y": 1180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_extends",
-      "type": "file",
-      "file": "extends.md",
-      "x": 5320,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_include",
-      "type": "file",
-      "file": "include.md",
-      "x": 5520,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_jsx",
-      "type": "file",
-      "file": "jsx.md",
-      "x": 5720,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_jsximportsource",
-      "type": "file",
-      "file": "jsxImportSource.md",
-      "x": 5920,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_module",
-      "type": "file",
-      "file": "module.md",
-      "x": 6120,
-      "y": 1260,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_moduleresolution",
-      "type": "file",
-      "file": "moduleResolution.md",
-      "x": 5320,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_noimplicitany",
-      "type": "file",
-      "file": "noImplicitAny.md",
-      "x": 5520,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_node_modules",
-      "type": "file",
-      "file": "node_modules.md",
-      "x": 5720,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_paths",
-      "type": "file",
-      "file": "paths.md",
-      "x": 5920,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_skiplibcheck",
-      "type": "file",
-      "file": "skipLibCheck.md",
-      "x": 6120,
-      "y": 1340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_src_astro",
-      "type": "file",
-      "file": "src.astro.md",
-      "x": 5320,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_src_ts",
-      "type": "file",
-      "file": "src.ts.md",
-      "x": 5520,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_src_tsx",
-      "type": "file",
-      "file": "src.tsx.md",
-      "x": 5720,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_strict",
-      "type": "file",
-      "file": "strict.md",
-      "x": 5920,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig_compileroptions_target",
-      "type": "file",
-      "file": "target.md",
-      "x": 6120,
-      "y": 1420,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_tests_ts",
-      "type": "file",
-      "file": "tests.ts.md",
-      "x": 5320,
-      "y": 1500,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_tsconfig",
-      "type": "file",
-      "file": "tsconfig.json.md",
-      "x": 5520,
+      "x": 4720,
       "y": 1500,
       "width": 180,
       "height": 60
@@ -3244,153 +3811,234 @@
       "id": "g9",
       "type": "group",
       "label": "Community 9",
-      "x": 6920,
+      "x": 5740,
       "y": 1100,
-      "width": 880,
-      "height": 520,
+      "width": 1100,
+      "height": 620,
       "color": "4"
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_cache_dir",
+      "id": "n_antigravity_settings_schema",
       "type": "file",
-      "file": "CACHE_DIR.md",
-      "x": 6940,
+      "file": "$schema_1.md",
+      "x": 5760,
       "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_cache_file",
+      "id": "n_antigravity_settings",
       "type": "file",
-      "file": "CACHE_FILE.md",
-      "x": 7140,
+      "file": ".antigravitysettings.json.md",
+      "x": 5960,
       "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_ensurecachedir",
+      "id": "n_antigravity_settings_reviewgate_autoremediation",
       "type": "file",
-      "file": "ensureCacheDir().md",
-      "x": 7340,
+      "file": "autoRemediation_1.md",
+      "x": 6160,
       "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_fs",
+      "id": "n_antigravity_settings_reviewgate_automatedreviewengine",
       "type": "file",
-      "file": "fs_1.md",
-      "x": 7540,
+      "file": "automatedReviewEngine_1.md",
+      "x": 6360,
       "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_handleposttool",
+      "id": "n_antigravity_settings_goalpolicy_automatedreviewer",
       "type": "file",
-      "file": "handlePostTool().md",
-      "x": 6940,
+      "file": "automatedReviewer_1.md",
+      "x": 6560,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_goalpolicy_basebranch",
+      "type": "file",
+      "file": "baseBranch_1.md",
+      "x": 5760,
       "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_handlepretool",
+      "id": "n_antigravity_settings_reviewgate_configpath",
       "type": "file",
-      "file": "handlePreTool().md",
-      "x": 7140,
+      "file": "configPath_1.md",
+      "x": 5960,
       "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_handlestop",
+      "id": "n_antigravity_settings_planningpolicy_disallowhallucinateddependencies",
       "type": "file",
-      "file": "handleStop().md",
-      "x": 7340,
+      "file": "disallowHallucinatedDependencies_1.md",
+      "x": 6160,
       "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer",
+      "id": "n_antigravity_settings_autoremediation_enabled",
       "type": "file",
-      "file": "lint-enforcer.js.md",
-      "x": 7540,
+      "file": "enabled_1.md",
+      "x": 6360,
       "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_loadcache",
+      "id": "n_antigravity_settings_autoremediation_enforcesurgicaledits",
       "type": "file",
-      "file": "loadCache().md",
-      "x": 6940,
+      "file": "enforceSurgicalEdits_1.md",
+      "x": 6560,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_autoremediation_enforcetdd",
+      "type": "file",
+      "file": "enforceTdd_1.md",
+      "x": 5760,
       "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_main",
+      "id": "n_antigravity_settings_goalpolicy",
       "type": "file",
-      "file": "main()_2.md",
-      "x": 7140,
+      "file": "goalPolicy_1.md",
+      "x": 5960,
       "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_path",
+      "id": "n_antigravity_settings_goalpolicy_instructions",
       "type": "file",
-      "file": "path_2.md",
-      "x": 7340,
+      "file": "instructions_3.md",
+      "x": 6160,
       "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_runprojectlinter",
+      "id": "n_antigravity_settings_planningpolicy_instructions",
       "type": "file",
-      "file": "runProjectLinter().md",
-      "x": 7540,
+      "file": "instructions_2.md",
+      "x": 6360,
       "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_savecache",
+      "id": "n_antigravity_settings_knowledgesources",
       "type": "file",
-      "file": "saveCache().md",
-      "x": 6940,
+      "file": "knowledgeSources_1.md",
+      "x": 6560,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_name",
+      "type": "file",
+      "file": "name_1.md",
+      "x": 5760,
       "y": 1420,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_validatefilesyntax",
+      "id": "n_antigravity_settings_goalpolicy_openpronexhaustion",
       "type": "file",
-      "file": "validateFileSyntax().md",
-      "x": 7140,
+      "file": "openPrOnExhaustion_1.md",
+      "x": 5960,
       "y": 1420,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_validatetrackedfiles",
+      "id": "n_antigravity_settings_autoremediation_parserscript",
       "type": "file",
-      "file": "validateTrackedFiles().md",
-      "x": 7340,
+      "file": "parserScript_1.md",
+      "x": 6160,
       "y": 1420,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_antigravity_scripts_lint_enforcer_execsync_execfilesync",
+      "id": "n_antigravity_settings_planningpolicy",
       "type": "file",
-      "file": "{ execSync, execFileSync }_1.md",
-      "x": 7540,
+      "file": "planningPolicy_1.md",
+      "x": 6360,
       "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_primarycontextsource",
+      "type": "file",
+      "file": "primaryContextSource_1.md",
+      "x": 6560,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_requiregraphtopologyquery",
+      "type": "file",
+      "file": "requireGraphTopologyQuery_1.md",
+      "x": 5760,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_reviewgate",
+      "type": "file",
+      "file": "reviewGate_1.md",
+      "x": 5960,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_secondarycontextsource",
+      "type": "file",
+      "file": "secondaryContextSource_1.md",
+      "x": 6160,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_autoremediation_taskprefix",
+      "type": "file",
+      "file": "taskPrefix_1.md",
+      "x": 6360,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_version",
+      "type": "file",
+      "file": "version_1.md",
+      "x": 6560,
+      "y": 1500,
       "width": 180,
       "height": 60
     },
@@ -3398,153 +4046,207 @@
       "id": "g10",
       "type": "group",
       "label": "Community 10",
-      "x": 0,
-      "y": 1900,
-      "width": 880,
-      "height": 520,
+      "x": 7360,
+      "y": 1100,
+      "width": 1100,
+      "height": 620,
       "color": "5"
     },
     {
-      "id": "n_src_components_islands_calculatorsuiteisland_calculatorsuiteisland",
+      "id": "n_tsconfig_json_ref_astro",
       "type": "file",
-      "file": "CalculatorSuiteIsland().md",
-      "x": 20,
-      "y": 1980,
+      "file": ".astro.md",
+      "x": 7380,
+      "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_cost_round2",
+      "id": "n_ref_astro_tsconfigs_strict",
       "type": "file",
-      "file": "ROUND2()_1.md",
-      "x": 220,
-      "y": 1980,
+      "file": "astrotsconfigsstrict.md",
+      "x": 7580,
+      "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_seed_round2",
+      "id": "n_tsconfig_compileroptions",
       "type": "file",
-      "file": "ROUND2()_4.md",
-      "x": 420,
-      "y": 1980,
+      "file": "compilerOptions.md",
+      "x": 7780,
+      "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_spray_round2",
+      "id": "n_ref_dist",
       "type": "file",
-      "file": "ROUND2()_6.md",
-      "x": 620,
-      "y": 1980,
+      "file": "dist.md",
+      "x": 7980,
+      "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_seed_seed_norms",
+      "id": "n_tsconfig_exclude",
       "type": "file",
-      "file": "SEED_NORMS.md",
-      "x": 20,
-      "y": 2060,
+      "file": "exclude.md",
+      "x": 8180,
+      "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_calculator_seedcalcinput",
+      "id": "n_tsconfig_extends",
       "type": "file",
-      "file": "SeedCalcInput.md",
-      "x": 220,
-      "y": 2060,
+      "file": "extends.md",
+      "x": 7380,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_seed_seedratespec",
+      "id": "n_tsconfig_include",
       "type": "file",
-      "file": "SeedRateSpec.md",
-      "x": 420,
-      "y": 2060,
+      "file": "include.md",
+      "x": 7580,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_calculator_spraycalcinput",
+      "id": "n_tsconfig_compileroptions_jsx",
       "type": "file",
-      "file": "SprayCalcInput.md",
-      "x": 620,
-      "y": 2060,
+      "file": "jsx.md",
+      "x": 7780,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_calculator_spraycalcoutput",
+      "id": "n_tsconfig_compileroptions_jsximportsource",
       "type": "file",
-      "file": "SprayCalcOutput.md",
-      "x": 20,
-      "y": 2140,
+      "file": "jsxImportSource.md",
+      "x": 7980,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_cost_calculatefertilizercost",
+      "id": "n_tsconfig_compileroptions_module",
       "type": "file",
-      "file": "calculateFertilizerCost().md",
-      "x": 220,
-      "y": 2140,
+      "file": "module.md",
+      "x": 8180,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_seed_calculateseedrequirement",
+      "id": "n_tsconfig_compileroptions_moduleresolution",
       "type": "file",
-      "file": "calculateSeedRequirement().md",
-      "x": 420,
-      "y": 2140,
+      "file": "moduleResolution.md",
+      "x": 7380,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_spray_calculatespraysolution",
+      "id": "n_tsconfig_compileroptions_noimplicitany",
       "type": "file",
-      "file": "calculateSpraySolution().md",
-      "x": 620,
-      "y": 2140,
+      "file": "noImplicitAny.md",
+      "x": 7580,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_tests_calculators_test",
+      "id": "n_ref_node_modules",
       "type": "file",
-      "file": "calculators.test.ts.md",
-      "x": 20,
-      "y": 2220,
+      "file": "node_modules.md",
+      "x": 7780,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_index",
+      "id": "n_tsconfig_compileroptions_paths",
       "type": "file",
-      "file": "calculatorsindex.ts.md",
-      "x": 220,
-      "y": 2220,
+      "file": "paths.md",
+      "x": 7980,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_seed",
+      "id": "n_tsconfig_compileroptions_skiplibcheck",
       "type": "file",
-      "file": "seed.ts.md",
-      "x": 420,
-      "y": 2220,
+      "file": "skipLibCheck.md",
+      "x": 8180,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_spray",
+      "id": "n_ref_src_astro",
       "type": "file",
-      "file": "spray.ts.md",
-      "x": 620,
-      "y": 2220,
+      "file": "src.astro.md",
+      "x": 7380,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_src_ts",
+      "type": "file",
+      "file": "src.ts.md",
+      "x": 7580,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_src_tsx",
+      "type": "file",
+      "file": "src.tsx.md",
+      "x": 7780,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_strict",
+      "type": "file",
+      "file": "strict.md",
+      "x": 7980,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_target",
+      "type": "file",
+      "file": "target.md",
+      "x": 8180,
+      "y": 1420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_tests_ts",
+      "type": "file",
+      "file": "tests.ts.md",
+      "x": 7380,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig",
+      "type": "file",
+      "file": "tsconfig.json.md",
+      "x": 7580,
+      "y": 1500,
       "width": 180,
       "height": 60
     },
@@ -3552,181 +4254,81 @@
       "id": "g11",
       "type": "group",
       "label": "Community 11",
-      "x": 2060,
-      "y": 1900,
-      "width": 880,
-      "height": 520,
+      "x": 8980,
+      "y": 1100,
+      "width": 1100,
+      "height": 620,
       "color": "6"
-    },
-    {
-      "id": "n_src_contracts_agronomy_agroclimaticzone",
-      "type": "file",
-      "file": "AgroClimaticZone.md",
-      "x": 2080,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_calcerror",
-      "type": "file",
-      "file": "CalcError.md",
-      "x": 2280,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_costcalcoutput",
-      "type": "file",
-      "file": "CostCalcOutput.md",
-      "x": 2480,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_costcarriercomparisonrow",
-      "type": "file",
-      "file": "CostCarrierComparisonRow.md",
-      "x": 2680,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_agronomy_cropgroupid",
-      "type": "file",
-      "file": "CropGroupId.md",
-      "x": 2080,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_agronomy_cropstageguide",
-      "type": "file",
-      "file": "CropStageGuide.md",
-      "x": 2280,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_agronomy_karnatakazonenumber",
-      "type": "file",
-      "file": "KarnatakaZoneNumber.md",
-      "x": 2480,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_product_localizedtext",
-      "type": "file",
-      "file": "LocalizedText.md",
-      "x": 2680,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_agronomy_problemcategory",
-      "type": "file",
-      "file": "ProblemCategory.md",
-      "x": 2080,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_cost_statutory_benchmarks",
-      "type": "file",
-      "file": "STATUTORY_BENCHMARKS.md",
-      "x": 2280,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_agronomy_seasonid",
-      "type": "file",
-      "file": "SeasonId.md",
-      "x": 2480,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_store_storeprofile",
-      "type": "file",
-      "file": "StoreProfile.md",
-      "x": 2680,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_agronomy",
-      "type": "file",
-      "file": "agronomy.ts.md",
-      "x": 2080,
-      "y": 2220,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_cost",
-      "type": "file",
-      "file": "cost.ts.md",
-      "x": 2280,
-      "y": 2220,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_store",
-      "type": "file",
-      "file": "store.ts.md",
-      "x": 2480,
-      "y": 2220,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g12",
-      "type": "group",
-      "label": "Community 12",
-      "x": 3680,
-      "y": 1900,
-      "width": 880,
-      "height": 520,
-      "color": "1"
     },
     {
       "id": "n_src_contracts_calculator_areaunit",
       "type": "file",
       "file": "AreaUnit.md",
-      "x": 3700,
-      "y": 1980,
+      "x": 9000,
+      "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_islands_calculatorresultsisland_calculatorresultsisland",
+      "id": "n_src_contracts_calculator_calculatorcompatibilityoption",
       "type": "file",
-      "file": "CalculatorResultsIsland().md",
-      "x": 3900,
-      "y": 1980,
+      "file": "CalculatorCompatibilityOption.md",
+      "x": 9200,
+      "y": 1180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_islands_calculatorresultsisland",
+      "id": "n_src_contracts_calculator_calculatorpacksizeoption",
       "type": "file",
-      "file": "CalculatorResultsIsland.tsx.md",
-      "x": 4100,
-      "y": 1980,
+      "file": "CalculatorPackSizeOption.md",
+      "x": 9400,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_calculatorpesticideoption",
+      "type": "file",
+      "file": "CalculatorPesticideOption.md",
+      "x": 9600,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_compatibilitycheckinput",
+      "type": "file",
+      "file": "CompatibilityCheckInput.md",
+      "x": 9800,
+      "y": 1180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_compatibilitycheckresult",
+      "type": "file",
+      "file": "CompatibilityCheckResult.md",
+      "x": 9000,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_compatibilitychemclass",
+      "type": "file",
+      "file": "CompatibilityChemClass.md",
+      "x": 9200,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_compatibilityseverity",
+      "type": "file",
+      "file": "CompatibilitySeverity.md",
+      "x": 9400,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
@@ -3734,17 +4336,53 @@
       "id": "n_src_contracts_calculator_costcalcinput",
       "type": "file",
       "file": "CostCalcInput.md",
-      "x": 4300,
-      "y": 1980,
+      "x": 9600,
+      "y": 1260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_calculator_fertilizercalcoutput",
+      "id": "n_src_contracts_calculator_farmingcondition",
       "type": "file",
-      "file": "FertilizerCalcOutput.md",
-      "x": 3700,
-      "y": 2060,
+      "file": "FarmingCondition.md",
+      "x": 9800,
+      "y": 1260,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_fertilizercalcinput",
+      "type": "file",
+      "file": "FertilizerCalcInput.md",
+      "x": 9000,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_product_formulationcode",
+      "type": "file",
+      "file": "FormulationCode.md",
+      "x": 9200,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_product_labeldosagerow",
+      "type": "file",
+      "file": "LabelDosageRow.md",
+      "x": 9400,
+      "y": 1340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_pcarrierchoice",
+      "type": "file",
+      "file": "PCarrierChoice.md",
+      "x": 9600,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
@@ -3752,8 +4390,8 @@
       "id": "n_src_contracts_calculator_packmixrecommendation",
       "type": "file",
       "file": "PackMixRecommendation.md",
-      "x": 3900,
-      "y": 2060,
+      "x": 9800,
+      "y": 1340,
       "width": 180,
       "height": 60
     },
@@ -3761,17 +4399,8 @@
       "id": "n_src_contracts_calculator_pesticidecalcinput",
       "type": "file",
       "file": "PesticideCalcInput.md",
-      "x": 4100,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_pesticidecalcoutput",
-      "type": "file",
-      "file": "PesticideCalcOutput.md",
-      "x": 4300,
-      "y": 2060,
+      "x": 9000,
+      "y": 1420,
       "width": 180,
       "height": 60
     },
@@ -3779,26 +4408,26 @@
       "id": "n_src_contracts_calculator_pesticidemode",
       "type": "file",
       "file": "PesticideMode.md",
-      "x": 3700,
-      "y": 2140,
+      "x": 9200,
+      "y": 1420,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_calculator_seedcalcoutput",
+      "id": "n_src_contracts_calculator_sharedcalculatorresultsstate",
       "type": "file",
-      "file": "SeedCalcOutput.md",
-      "x": 3900,
-      "y": 2140,
+      "file": "SharedCalculatorResultsState.md",
+      "x": 9400,
+      "y": 1420,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_islands_calculatorresultsisland_storedcalcplan",
+      "id": "n_src_contracts_product_subcategoryid",
       "type": "file",
-      "file": "StoredCalcPlan.md",
-      "x": 4100,
-      "y": 2140,
+      "file": "SubcategoryId.md",
+      "x": 9600,
+      "y": 1420,
       "width": 180,
       "height": 60
     },
@@ -3806,8 +4435,8 @@
       "id": "n_src_contracts_product_toxicitycategory",
       "type": "file",
       "file": "ToxicityCategory.md",
-      "x": 4300,
-      "y": 2140,
+      "x": 9800,
+      "y": 1420,
       "width": 180,
       "height": 60
     },
@@ -3815,7 +4444,188 @@
       "id": "n_src_contracts_calculator",
       "type": "file",
       "file": "calculator.ts.md",
-      "x": 3700,
+      "x": 9000,
+      "y": 1500,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g12",
+      "type": "group",
+      "label": "Community 12",
+      "x": 0,
+      "y": 1900,
+      "width": 1100,
+      "height": 520,
+      "color": "1"
+    },
+    {
+      "id": "n_src_components_islands_adminstockisland_adminstockisland",
+      "type": "file",
+      "file": "AdminStockIsland().md",
+      "x": 20,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_adminstockisland",
+      "type": "file",
+      "file": "AdminStockIsland.tsx.md",
+      "x": 220,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy_cropprofile",
+      "type": "file",
+      "file": "CropProfile.md",
+      "x": 420,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_effectivestockview",
+      "type": "file",
+      "file": "EffectiveStockView.md",
+      "x": 620,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_product_locale",
+      "type": "file",
+      "file": "Locale_5.md",
+      "x": 820,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_stockfreshness_manual_cadence_note",
+      "type": "file",
+      "file": "MANUAL_CADENCE_NOTE.md",
+      "x": 20,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_packstockrecord",
+      "type": "file",
+      "file": "PackStockRecord.md",
+      "x": 220,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy_problemcard",
+      "type": "file",
+      "file": "ProblemCard.md",
+      "x": 420,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_product_productrecord",
+      "type": "file",
+      "file": "ProductRecord.md",
+      "x": 620,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_adminstockisland_props",
+      "type": "file",
+      "file": "Props.md",
+      "x": 820,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_searchbarisland_props",
+      "type": "file",
+      "file": "Props_3.md",
+      "x": 20,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_adminstockisland_statuses",
+      "type": "file",
+      "file": "STATUSES.md",
+      "x": 220,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_searchbarisland",
+      "type": "file",
+      "file": "SearchBarIsland.tsx.md",
+      "x": 420,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_searchbarisland_speechrecognitionlike",
+      "type": "file",
+      "file": "SpeechRecognitionLike.md",
+      "x": 620,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_adminstockisland_stockroweditor",
+      "type": "file",
+      "file": "StockRowEditor().md",
+      "x": 820,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_stockstatus",
+      "type": "file",
+      "file": "StockStatus.md",
+      "x": 20,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_stockfreshness_formatfreshnesstimestamp",
+      "type": "file",
+      "file": "formatFreshnessTimestamp().md",
+      "x": 220,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_stockfreshness_resolveeffectivestock",
+      "type": "file",
+      "file": "resolveEffectiveStock().md",
+      "x": 420,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_stockfreshness",
+      "type": "file",
+      "file": "stockFreshness.ts.md",
+      "x": 620,
       "y": 2220,
       "width": 180,
       "height": 60
@@ -3824,17 +4634,552 @@
       "id": "g13",
       "type": "group",
       "label": "Community 13",
-      "x": 5300,
+      "x": 2060,
+      "y": 1900,
+      "width": 880,
+      "height": 520,
+      "color": "2"
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_cache_dir",
+      "type": "file",
+      "file": "CACHE_DIR.md",
+      "x": 2080,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_cache_file",
+      "type": "file",
+      "file": "CACHE_FILE.md",
+      "x": 2280,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_ensurecachedir",
+      "type": "file",
+      "file": "ensureCacheDir().md",
+      "x": 2480,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_fs",
+      "type": "file",
+      "file": "fs_1.md",
+      "x": 2680,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_handleposttool",
+      "type": "file",
+      "file": "handlePostTool().md",
+      "x": 2080,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_handlepretool",
+      "type": "file",
+      "file": "handlePreTool().md",
+      "x": 2280,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_handlestop",
+      "type": "file",
+      "file": "handleStop().md",
+      "x": 2480,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer",
+      "type": "file",
+      "file": "lint-enforcer.js.md",
+      "x": 2680,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_loadcache",
+      "type": "file",
+      "file": "loadCache().md",
+      "x": 2080,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_main",
+      "type": "file",
+      "file": "main()_2.md",
+      "x": 2280,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_path",
+      "type": "file",
+      "file": "path_2.md",
+      "x": 2480,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_runprojectlinter",
+      "type": "file",
+      "file": "runProjectLinter().md",
+      "x": 2680,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_savecache",
+      "type": "file",
+      "file": "saveCache().md",
+      "x": 2080,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_validatefilesyntax",
+      "type": "file",
+      "file": "validateFileSyntax().md",
+      "x": 2280,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_validatetrackedfiles",
+      "type": "file",
+      "file": "validateTrackedFiles().md",
+      "x": 2480,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_execsync_execfilesync",
+      "type": "file",
+      "file": "{ execSync, execFileSync }_1.md",
+      "x": 2680,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "label": "Community 14",
+      "x": 3900,
+      "y": 1900,
+      "width": 880,
+      "height": 520,
+      "color": "3"
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_bio_tokens",
+      "type": "file",
+      "file": "BIO_TOKENS.md",
+      "x": 3920,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_chem_class_labels",
+      "type": "file",
+      "file": "CHEM_CLASS_LABELS.md",
+      "x": 4120,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_compatibility_rules",
+      "type": "file",
+      "file": "COMPATIBILITY_RULES.md",
+      "x": 4320,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_compatibilityrule",
+      "type": "file",
+      "file": "CompatibilityRule.md",
+      "x": 4520,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_phosphate_tokens",
+      "type": "file",
+      "file": "PHOSPHATE_TOKENS.md",
+      "x": 3920,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_standard_wales_mixing_order",
+      "type": "file",
+      "file": "STANDARD_WALES_MIXING_ORDER.md",
+      "x": 4120,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_sulphate_tokens",
+      "type": "file",
+      "file": "SULPHATE_TOKENS.md",
+      "x": 4320,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibility_checktankmixcompatibility",
+      "type": "file",
+      "file": "checkTankMixCompatibility().md",
+      "x": 4520,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_checktankmixcompatibilitywithcatalog",
+      "type": "file",
+      "file": "checkTankMixCompatibilityWithCatalog().md",
+      "x": 3920,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_classifyfertilizerorconditioner",
+      "type": "file",
+      "file": "classifyFertilizerOrConditioner().md",
+      "x": 4120,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_classifyproduct",
+      "type": "file",
+      "file": "classifyProduct().md",
+      "x": 4320,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibility",
+      "type": "file",
+      "file": "compatibility.ts.md",
+      "x": 4520,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure",
+      "type": "file",
+      "file": "compatibilityPure.ts.md",
+      "x": 3920,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_evaluateenvironmentcautions",
+      "type": "file",
+      "file": "evaluateEnvironmentCautions().md",
+      "x": 4120,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_compatibilitypure_getwalesbucket",
+      "type": "file",
+      "file": "getWalesBucket().md",
+      "x": 4320,
+      "y": 2220,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g15",
+      "type": "group",
+      "label": "Community 15",
+      "x": 5740,
       "y": 1900,
       "width": 880,
       "height": 420,
-      "color": "2"
+      "color": "4"
+    },
+    {
+      "id": "n_src_contracts_agronomy_agroclimaticzone",
+      "type": "file",
+      "file": "AgroClimaticZone.md",
+      "x": 5760,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_calculatorcropoption",
+      "type": "file",
+      "file": "CalculatorCropOption.md",
+      "x": 5960,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_costcalcoutput",
+      "type": "file",
+      "file": "CostCalcOutput.md",
+      "x": 6160,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_costcarriercomparisonrow",
+      "type": "file",
+      "file": "CostCarrierComparisonRow.md",
+      "x": 6360,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy_cropgroupid",
+      "type": "file",
+      "file": "CropGroupId.md",
+      "x": 5760,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy_cropstageguide",
+      "type": "file",
+      "file": "CropStageGuide.md",
+      "x": 5960,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_fertilizerlineresult",
+      "type": "file",
+      "file": "FertilizerLineResult.md",
+      "x": 6160,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy_karnatakazonenumber",
+      "type": "file",
+      "file": "KarnatakaZoneNumber.md",
+      "x": 6360,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_product_localizedtext",
+      "type": "file",
+      "file": "LocalizedText.md",
+      "x": 5760,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy_problemcategory",
+      "type": "file",
+      "file": "ProblemCategory.md",
+      "x": 5960,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy_seasonid",
+      "type": "file",
+      "file": "SeasonId.md",
+      "x": 6160,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_agronomy",
+      "type": "file",
+      "file": "agronomy.ts.md",
+      "x": 6360,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g16",
+      "type": "group",
+      "label": "Community 16",
+      "x": 7360,
+      "y": 1900,
+      "width": 880,
+      "height": 420,
+      "color": "5"
+    },
+    {
+      "id": "n_src_contracts_stock_farmerenquiry",
+      "type": "file",
+      "file": "FarmerEnquiry.md",
+      "x": 7380,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_farmerenquirycreateresult",
+      "type": "file",
+      "file": "FarmerEnquiryCreateResult.md",
+      "x": 7580,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_farmerenquiryinput",
+      "type": "file",
+      "file": "FarmerEnquiryInput.md",
+      "x": 7780,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_farmerenquirylistresult",
+      "type": "file",
+      "file": "FarmerEnquiryListResult.md",
+      "x": 7980,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_farmerenquirystatus",
+      "type": "file",
+      "file": "FarmerEnquiryStatus.md",
+      "x": 7380,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_farmerenquiryupdateresult",
+      "type": "file",
+      "file": "FarmerEnquiryUpdateResult.md",
+      "x": 7580,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_stockauditentry",
+      "type": "file",
+      "file": "StockAuditEntry.md",
+      "x": 7780,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_stockbulkupdateitem",
+      "type": "file",
+      "file": "StockBulkUpdateItem.md",
+      "x": 7980,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_stockbulkupdateresult",
+      "type": "file",
+      "file": "StockBulkUpdateResult.md",
+      "x": 7380,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_stockupdateinput",
+      "type": "file",
+      "file": "StockUpdateInput.md",
+      "x": 7580,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock_stockupdateresult",
+      "type": "file",
+      "file": "StockUpdateResult.md",
+      "x": 7780,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_stock",
+      "type": "file",
+      "file": "contractsstock.ts.md",
+      "x": 7980,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g17",
+      "type": "group",
+      "label": "Community 17",
+      "x": 8980,
+      "y": 1900,
+      "width": 880,
+      "height": 420,
+      "color": "6"
     },
     {
       "id": "n_src_contracts_product_brandrecord",
       "type": "file",
       "file": "BrandRecord.md",
-      "x": 5320,
+      "x": 9000,
       "y": 1980,
       "width": 180,
       "height": 60
@@ -3843,16 +5188,7 @@
       "id": "n_src_contracts_product_divisionid",
       "type": "file",
       "file": "DivisionId.md",
-      "x": 5520,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_product_formulationcode",
-      "type": "file",
-      "file": "FormulationCode.md",
-      "x": 5720,
+      "x": 9200,
       "y": 1980,
       "width": 180,
       "height": 60
@@ -3861,17 +5197,17 @@
       "id": "n_src_contracts_product_formulationguide",
       "type": "file",
       "file": "FormulationGuide.md",
-      "x": 5920,
+      "x": 9400,
       "y": 1980,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_product_labeldosagerow",
+      "id": "n_src_contracts_product_packvariant",
       "type": "file",
-      "file": "LabelDosageRow.md",
-      "x": 5320,
-      "y": 2060,
+      "file": "PackVariant.md",
+      "x": 9600,
+      "y": 1980,
       "width": 180,
       "height": 60
     },
@@ -3879,7 +5215,7 @@
       "id": "n_src_contracts_product_ppeitem",
       "type": "file",
       "file": "PpeItem.md",
-      "x": 5520,
+      "x": 9000,
       "y": 2060,
       "width": 180,
       "height": 60
@@ -3888,35 +5224,17 @@
       "id": "n_src_contracts_product_regulatoryframework",
       "type": "file",
       "file": "RegulatoryFramework.md",
-      "x": 5720,
+      "x": 9200,
       "y": 2060,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_product_seedmetadata",
+      "id": "n_src_contracts_store_storeprofile",
       "type": "file",
-      "file": "SeedMetadata.md",
-      "x": 5920,
+      "file": "StoreProfile.md",
+      "x": 9400,
       "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_product_seedtagcolor",
-      "type": "file",
-      "file": "SeedTagColor.md",
-      "x": 5320,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_product_subcategoryid",
-      "type": "file",
-      "file": "SubcategoryId.md",
-      "x": 5520,
-      "y": 2140,
       "width": 180,
       "height": 60
     },
@@ -3924,7 +5242,16 @@
       "id": "n_src_contracts_product_subcategorymeta",
       "type": "file",
       "file": "SubcategoryMeta.md",
-      "x": 5720,
+      "x": 9600,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_index",
+      "type": "file",
+      "file": "contractsindex.ts.md",
+      "x": 9000,
       "y": 2140,
       "width": 180,
       "height": 60
@@ -3933,193 +5260,129 @@
       "id": "n_src_contracts_product",
       "type": "file",
       "file": "product.ts.md",
-      "x": 5920,
+      "x": 9200,
       "y": 2140,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g14",
+      "id": "n_src_contracts_store",
+      "type": "file",
+      "file": "store.ts.md",
+      "x": 9400,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g18",
       "type": "group",
-      "label": "Community 14",
-      "x": 6920,
-      "y": 1900,
-      "width": 660,
-      "height": 420,
-      "color": "3"
-    },
-    {
-      "id": "n_src_core_calculators_fertilizer_carrierspec",
-      "type": "file",
-      "file": "CarrierSpec.md",
-      "x": 6940,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_fertilizercalcinput",
-      "type": "file",
-      "file": "FertilizerCalcInput.md",
-      "x": 7140,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_fertilizerlineresult",
-      "type": "file",
-      "file": "FertilizerLineResult.md",
-      "x": 7340,
-      "y": 1980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_fertilizer_p_carrier_specs",
-      "type": "file",
-      "file": "P_CARRIER_SPECS.md",
-      "x": 6940,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_fertilizer_round2",
-      "type": "file",
-      "file": "ROUND2()_2.md",
-      "x": 7140,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_fertilizer_buildline",
-      "type": "file",
-      "file": "buildLine().md",
-      "x": 7340,
-      "y": 2060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_fertilizer_calculatefertilizerrequirement",
-      "type": "file",
-      "file": "calculateFertilizerRequirement().md",
-      "x": 6940,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_fertilizer",
-      "type": "file",
-      "file": "fertilizer.ts.md",
-      "x": 7140,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_core_calculators_fertilizer_getstageshares",
-      "type": "file",
-      "file": "getStageShares().md",
-      "x": 7340,
-      "y": 2140,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g15",
-      "type": "group",
-      "label": "Community 15",
+      "label": "Community 18",
       "x": 0,
       "y": 2500,
-      "width": 660,
+      "width": 880,
       "height": 420,
-      "color": "4"
+      "color": "1"
     },
     {
-      "id": "n_src_core_calculators_shc_round2",
+      "id": "n_tests_e2e_run_e2e_dirname",
       "type": "file",
-      "file": "ROUND2()_5.md",
+      "file": "__dirname.md",
       "x": 20,
       "y": 2580,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_calculator_shccalcinput",
+      "id": "n_tests_e2e_run_e2e_filename",
       "type": "file",
-      "file": "ShcCalcInput.md",
+      "file": "__filename.md",
       "x": 220,
       "y": 2580,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_contracts_calculator_shccalcoutput",
+      "id": "n_tests_e2e_run_e2e_forwardedargs",
       "type": "file",
-      "file": "ShcCalcOutput.md",
+      "file": "forwardedArgs.md",
       "x": 420,
       "y": 2580,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_shc_calculateshcnutrients",
+      "id": "n_tests_e2e_run_e2e_hasskipbuildflag",
       "type": "file",
-      "file": "calculateShcNutrients().md",
+      "file": "hasSkipBuildFlag.md",
+      "x": 620,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_run_e2e_rawargs",
+      "type": "file",
+      "file": "rawArgs.md",
       "x": 20,
       "y": 2660,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_shc_ratek2o",
+      "id": "n_tests_e2e_run_e2e_reporoot",
       "type": "file",
-      "file": "rateK2O().md",
+      "file": "repoRoot.md",
       "x": 220,
       "y": 2660,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_shc_raten",
+      "id": "n_tests_e2e_run_e2e",
       "type": "file",
-      "file": "rateN().md",
+      "file": "run-e2e.mjs.md",
       "x": 420,
       "y": 2660,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_shc_ratep2o5",
+      "id": "n_tests_e2e_run_e2e_serverentrypath",
       "type": "file",
-      "file": "rateP2O5().md",
+      "file": "serverEntryPath.md",
+      "x": 620,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_e2e_run_e2e_testresult",
+      "type": "file",
+      "file": "testResult.md",
       "x": 20,
       "y": 2740,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_core_calculators_shc",
+      "id": "n_tests_e2e_run_e2e_tierfiles",
       "type": "file",
-      "file": "shc.ts.md",
+      "file": "tierFiles.md",
       "x": 220,
       "y": 2740,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g16",
+      "id": "g19",
       "type": "group",
-      "label": "Community 16",
+      "label": "Community 19",
       "x": 2060,
       "y": 2500,
       "width": 660,
       "height": 420,
-      "color": "5"
+      "color": "2"
     },
     {
       "id": "n_docs_adr_obsidian_app",
@@ -4185,20 +5448,20 @@
       "height": 60
     },
     {
-      "id": "g17",
+      "id": "g20",
       "type": "group",
-      "label": "Community 17",
-      "x": 3680,
+      "label": "Community 20",
+      "x": 3900,
       "y": 2500,
       "width": 660,
       "height": 420,
-      "color": "6"
+      "color": "3"
     },
     {
       "id": "n_scripts_graphify_cli_fs",
       "type": "file",
       "file": "fs_3.md",
-      "x": 3700,
+      "x": 3920,
       "y": 2580,
       "width": 180,
       "height": 60
@@ -4207,7 +5470,7 @@
       "id": "n_scripts_graphify_cli",
       "type": "file",
       "file": "graphify-cli.js.md",
-      "x": 3900,
+      "x": 4120,
       "y": 2580,
       "width": 180,
       "height": 60
@@ -4216,7 +5479,7 @@
       "id": "n_scripts_graphify_cli_main",
       "type": "file",
       "file": "main()_6.md",
-      "x": 4100,
+      "x": 4320,
       "y": 2580,
       "width": 180,
       "height": 60
@@ -4225,7 +5488,7 @@
       "id": "n_scripts_graphify_cli_parseargs",
       "type": "file",
       "file": "parseArgs().md",
-      "x": 3700,
+      "x": 3920,
       "y": 2660,
       "width": 180,
       "height": 60
@@ -4234,7 +5497,7 @@
       "id": "n_scripts_graphify_cli_path",
       "type": "file",
       "file": "path_6.md",
-      "x": 3900,
+      "x": 4120,
       "y": 2660,
       "width": 180,
       "height": 60
@@ -4243,7 +5506,7 @@
       "id": "n_scripts_graphify_cli_runpython",
       "type": "file",
       "file": "runPython().md",
-      "x": 4100,
+      "x": 4320,
       "y": 2660,
       "width": 180,
       "height": 60
@@ -4252,99 +5515,90 @@
       "id": "n_scripts_graphify_cli_spawnsync",
       "type": "file",
       "file": "{ spawnSync }.md",
-      "x": 3700,
+      "x": 3920,
       "y": 2740,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g18",
+      "id": "g21",
       "type": "group",
-      "label": "Community 18",
-      "x": 5300,
-      "y": 2500,
-      "width": 660,
-      "height": 420,
-      "color": "1"
-    },
-    {
-      "id": "n_src_components_islands_calculatorsuiteisland_areacompoundfields",
-      "type": "file",
-      "file": "AreaCompoundFields().md",
-      "x": 5320,
-      "y": 2580,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_calculatorsuiteisland",
-      "type": "file",
-      "file": "CalculatorSuiteIsland.tsx.md",
-      "x": 5520,
-      "y": 2580,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_calculatorsuiteisland_calculatortoolid",
-      "type": "file",
-      "file": "CalculatorToolId.md",
-      "x": 5720,
-      "y": 2580,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_farmingcondition",
-      "type": "file",
-      "file": "FarmingCondition.md",
-      "x": 5320,
-      "y": 2660,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_pcarrierchoice",
-      "type": "file",
-      "file": "PCarrierChoice.md",
-      "x": 5520,
-      "y": 2660,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_contracts_calculator_shcrating",
-      "type": "file",
-      "file": "ShcRating.md",
-      "x": 5720,
-      "y": 2660,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_islands_calculatorsuiteisland_tool_tabs",
-      "type": "file",
-      "file": "TOOL_TABS.md",
-      "x": 5320,
-      "y": 2740,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g19",
-      "type": "group",
-      "label": "Community 19",
-      "x": 6920,
+      "label": "Community 21",
+      "x": 5740,
       "y": 2500,
       "width": 660,
       "height": 400,
-      "color": "2"
+      "color": "4"
+    },
+    {
+      "id": "n_src_contracts_calculator_calcerror",
+      "type": "file",
+      "file": "CalcError.md",
+      "x": 5760,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_spray_round2",
+      "type": "file",
+      "file": "ROUND2()_1.md",
+      "x": 5960,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_spraycalcinput",
+      "type": "file",
+      "file": "SprayCalcInput.md",
+      "x": 6160,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_spraycalcoutput",
+      "type": "file",
+      "file": "SprayCalcOutput.md",
+      "x": 5760,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_spray_calculatespraysolution",
+      "type": "file",
+      "file": "calculateSpraySolution().md",
+      "x": 5960,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_core_calculators_spray",
+      "type": "file",
+      "file": "spray.ts.md",
+      "x": 6160,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g22",
+      "type": "group",
+      "label": "Community 22",
+      "x": 7360,
+      "y": 2500,
+      "width": 660,
+      "height": 400,
+      "color": "5"
     },
     {
       "id": "n_src_contracts_calculator_landareainput",
       "type": "file",
       "file": "LandAreaInput.md",
-      "x": 6940,
+      "x": 7380,
       "y": 2580,
       "width": 180,
       "height": 60
@@ -4353,7 +5607,7 @@
       "id": "n_src_contracts_calculator_landconversionresult",
       "type": "file",
       "file": "LandConversionResult.md",
-      "x": 7140,
+      "x": 7580,
       "y": 2580,
       "width": 180,
       "height": 60
@@ -4362,7 +5616,7 @@
       "id": "n_src_core_calculators_area_round2",
       "type": "file",
       "file": "ROUND2().md",
-      "x": 7340,
+      "x": 7780,
       "y": 2580,
       "width": 180,
       "height": 60
@@ -4371,7 +5625,7 @@
       "id": "n_src_core_calculators_area_round4",
       "type": "file",
       "file": "ROUND4().md",
-      "x": 6940,
+      "x": 7380,
       "y": 2660,
       "width": 180,
       "height": 60
@@ -4380,7 +5634,7 @@
       "id": "n_src_core_calculators_area",
       "type": "file",
       "file": "area.ts.md",
-      "x": 7140,
+      "x": 7580,
       "y": 2660,
       "width": 180,
       "height": 60
@@ -4389,20 +5643,75 @@
       "id": "n_src_core_calculators_area_convertlandarea",
       "type": "file",
       "file": "convertLandArea().md",
-      "x": 7340,
+      "x": 7780,
       "y": 2660,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g20",
+      "id": "g23",
       "type": "group",
-      "label": "Community 20",
+      "label": "Community 23",
+      "x": 8980,
+      "y": 2500,
+      "width": 660,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_src_components_islands_calculatorresultsisland",
+      "type": "file",
+      "file": "CalculatorResultsIsland.tsx.md",
+      "x": 9000,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_fertilizercalcoutput",
+      "type": "file",
+      "file": "FertilizerCalcOutput.md",
+      "x": 9200,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_contracts_calculator_pesticidecalcoutput",
+      "type": "file",
+      "file": "PesticideCalcOutput.md",
+      "x": 9400,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_calculatorresultsisland_props",
+      "type": "file",
+      "file": "Props_1.md",
+      "x": 9000,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_islands_calculatorresultsisland_storedcalcplan",
+      "type": "file",
+      "file": "StoredCalcPlan.md",
+      "x": 9200,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g24",
+      "type": "group",
+      "label": "Community 24",
       "x": 0,
       "y": 3000,
       "width": 600,
       "height": 400,
-      "color": "3"
+      "color": "1"
     },
     {
       "id": "n_antigravity_scripts_knowledge_injector_fs",
@@ -4441,14 +5750,14 @@
       "height": 60
     },
     {
-      "id": "g21",
+      "id": "g25",
       "type": "group",
-      "label": "Community 21",
+      "label": "Community 25",
       "x": 2060,
       "y": 3000,
       "width": 600,
       "height": 400,
-      "color": "4"
+      "color": "2"
     },
     {
       "id": "n_public_sw_precache_urls",
@@ -4469,20 +5778,20 @@
       "height": 60
     },
     {
-      "id": "g22",
+      "id": "g26",
       "type": "group",
-      "label": "Community 22",
-      "x": 3680,
+      "label": "Community 26",
+      "x": 3900,
       "y": 3000,
       "width": 600,
       "height": 400,
-      "color": "5"
+      "color": "3"
     },
     {
       "id": "n_src_pages_api_health_get",
       "type": "file",
       "file": "GET().md",
-      "x": 3700,
+      "x": 3920,
       "y": 3080,
       "width": 180,
       "height": 60
@@ -4491,36 +5800,74 @@
       "id": "n_src_pages_api_health",
       "type": "file",
       "file": "health.ts.md",
-      "x": 3900,
+      "x": 4120,
       "y": 3080,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g23",
+      "id": "g27",
       "type": "group",
-      "label": "Community 23",
-      "x": 5300,
+      "label": "Community 27",
+      "x": 5740,
+      "y": 3000,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_astro_config",
+      "type": "file",
+      "file": "astro.config.mjs.md",
+      "x": 5760,
+      "y": 3080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g28",
+      "type": "group",
+      "label": "Community 28",
+      "x": 7360,
+      "y": 3000,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_components_stockbadge_astro",
+      "type": "file",
+      "file": ".StockBadge.astro.md",
+      "x": 7380,
+      "y": 3080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g29",
+      "type": "group",
+      "label": "Community 29",
+      "x": 8980,
       "y": 3000,
       "width": 600,
       "height": 400,
       "color": "6"
     },
     {
-      "id": "n_astro_config",
+      "id": "n_c_users_vinyas_g_m_onedrive_desktop_pragathi_fertiliser_src_styles_global_css",
       "type": "file",
-      "file": "astro.config.mjs.md",
-      "x": 5320,
+      "file": "..stylesglobal.css.md",
+      "x": 9000,
       "y": 3080,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g24",
+      "id": "g30",
       "type": "group",
-      "label": "Community 24",
-      "x": 6920,
-      "y": 3000,
+      "label": "Community 30",
+      "x": 0,
+      "y": 3480,
       "width": 600,
       "height": 400,
       "color": "1"
@@ -4529,8 +5876,27 @@
       "id": "n_src_pages_calculators_index",
       "type": "file",
       "file": "calculatorsindex.astro.md",
-      "x": 6940,
-      "y": 3080,
+      "x": 20,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g31",
+      "type": "group",
+      "label": "Community 31",
+      "x": 2060,
+      "y": 3480,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_tests_e2e_harness_extractanchorlinks",
+      "type": "file",
+      "file": "extractAnchorLinks.md",
+      "x": 2080,
+      "y": 3560,
       "width": 180,
       "height": 60
     }

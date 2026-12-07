@@ -27,11 +27,11 @@ export const KARNATAKA_ZONES: readonly AgroClimaticZone[] = [
   },
   {
     zoneNumber: 4,
-    name: { en: 'Central Dry Zone', kn: 'ಮಧ್ಯ ಒಣ ವಲಯ' },
-    districts: ['Chitradurga', 'Davanagere (part)', 'Tumakuru (part)'],
-    rainfallMm: '455–717 mm',
-    dominantSoils: { en: 'Red sandy loam & mixed black soils', kn: 'ಕೆಂಪು ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣು' },
-    guardrails: [{ en: 'Groundnut/Ragi moisture conservation; apply Gypsum at pegging (35–40 DAS) without disturbing pegs.', kn: 'ನೆಲಗಡಲೆಯಲ್ಲಿ 35–40 ದಿನಕ್ಕೆ ಜಿಪ್ಸಂ ಹಾಕಿ; 45 ದಿನಗಳ ನಂತರ ಕಳೆ ಗುದ್ದಲಿ ಬೇಡ.' }],
+    name: { en: 'Central Dry Zone (Ajjampura–Kadur East)', kn: 'ಮಧ್ಯ ಒಣ ವಲಯ (ಅಜ್ಜಂಪುರ–ಕಡೂರು ಪೂರ್ವ)' },
+    districts: ['Kadur–Ajjampura East', 'Chitradurga', 'Davanagere (part)', 'Tumakuru (part)'],
+    rainfallMm: '455–717 mm (60% Kharif, 33% Rabi, 6% Summer)',
+    dominantSoils: { en: 'Kappu Mannu (alkaline black valleys) & Mishra gravelly ridges', kn: 'ಕಪ್ಪು ಮಣ್ಣು (ಕ್ಷಾರ) ಮತ್ತು ಮಿಶ್ರ ಗರಸು ಮಣ್ಣು' },
+    guardrails: [{ en: 'Tamatadahalli/Kadur stretch: >65% alkaline (pH > 7.5). NEVER apply lime; use Gypsum/Bentonite Sulphur + PSB + Zn-EDTA/Fe-EDTA.', kn: 'ತಮ್ಮಟದಹಳ್ಳಿ–ಕಡೂರು ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ಸುಣ್ಣ ಹಾಕಬೇಡಿ; ಜಿಪ್ಸಂ/ಬೆಂಟೋನೈಟ್ ಗಂಧಕ + PSB + Zn-EDTA/Fe-EDTA ಬಳಸಿ.' }],
   },
   {
     zoneNumber: 5,
@@ -51,11 +51,11 @@ export const KARNATAKA_ZONES: readonly AgroClimaticZone[] = [
   },
   {
     zoneNumber: 7,
-    name: { en: 'Southern Transition Zone', kn: 'ದಕ್ಷಿಣ ಪರಿವರ್ತನಾ ವಲಯ' },
-    districts: ['Shivamogga (part)', 'Hassan', 'Chikkamagaluru (part)'],
-    rainfallMm: '610–1,050 mm',
-    dominantSoils: { en: 'Red sandy loam to clay loam', kn: 'ಕೆಂಪು ಮಿಶ್ರಿತ ಜೇಡಿ ಮಣ್ಣು' },
-    guardrails: [{ en: 'Monitor Maize Downy Mildew and Arecanut spindle bug ahead of Mungaru.', kn: 'ಮುಂಗಾರು ಪೂರ್ವದಲ್ಲಿ ಮೆಕ್ಕೆಜೋಳ ತುಪ್ಪಳ ರೋಗ ಮತ್ತು ಅಡಿಕೆ ಸುಳಿ ತಿಗಣೆ ಗಮನಿಸಿ.' }],
+    name: { en: 'Southern Transition Zone (Ajjampura–Tarikere Belt)', kn: 'ದಕ್ಷಿಣ ಪರಿವರ್ತನಾ ವಲಯ (ಅಜ್ಜಂಪುರ–ತರೀಕೆರೆ)' },
+    districts: ['Ajjampura', 'Tarikere', 'Shivamogga (part)', 'Hassan'],
+    rainfallMm: '610–1,050 mm (60% May–Aug, 33% Sep–Dec, 6% Jan–Apr)',
+    dominantSoils: { en: 'Kempu Mannu (red sandy/clay loam) & Kappu Mannu valleys', kn: 'ಕೆಂಪು ಮಣ್ಣು ಮತ್ತು ಕಪ್ಪು ಮಣ್ಣು' },
+    guardrails: [{ en: 'Hebburu/Beguru watersheds: 78.85% Zn-deficient & severely low Sulphur (0.26–9.51 mg/kg). Shift orchards to drip (borewells drop 11 m → 45.5 m).', kn: 'ಹೆಬ್ಬೂರು/ಬೇಗೂರು: 79% ಜಿಂಕ್ ಮತ್ತು ಗಂಧಕ ಕೊರತೆ; ಬೇಸಿಗೆಯಲ್ಲಿ ಬೋರ್‌ವೆಲ್ 45.5 ಮೀ ಇಳಿಯುವುದರಿಂದ ಹನಿ ನೀರಾವರಿ ಬಳಸಿ.' }],
   },
   {
     zoneNumber: 8,
